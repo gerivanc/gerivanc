@@ -38,11 +38,21 @@ Here you'll find projects that blend innovation with purpose, always focused on 
 [![MTA-STS](https://img.shields.io/badge/Protocol-MTA--STS%20(RFC%208461)-00ffff?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8461) [![TLS-RPT](https://img.shields.io/badge/Reporting-TLS--RPT%20(RFC%208460)-ffcc00?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8460) [![Domain X-Ray](https://img.shields.io/badge/Domain%20X--Ray-A%2B%20·%2099%2F100-00ff9d?style=for-the-badge&labelColor=0d001a)](https://url-status.gerivan.me/)
 
 
+> [!TIP]
+> **🧩 Reborn: [XPhrase Generation v2.0.0](https://xphrase.gerivan.me/xphrase.html)** — meaningful, grammatically correct and memorable phrases in 🇧🇷 Portuguese, 🇬🇧 English and 🇩🇪 German. Instead of random words, 18 semantic frames and a rule-based grammar per language (agreement, contractions, German cases, V2 word order) produce 109,953 sentences per language, drawn with a cryptographically secure RNG and with **exact entropy** — 16.75 bits per sentence, 80+ bits in XPhrase style. Python CLI with `--translate`, `--entropy` and interactive menu, plus an **installable PWA that works 100% offline**.
+>
+> `PT` Toda grande descoberta começa com uma pergunta. · `EN` Every great discovery begins with a question. · `DE` Jede große Entdeckung beginnt mit einer Frage.
+
+[![XPhrase v2.0.0](https://img.shields.io/badge/XPhrase-v2.0.0-00ff66?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/xphrase/blob/main/RELEASE.md) [![CI](https://img.shields.io/github/actions/workflow/status/gerivanc/xphrase/python-app.yml?branch=main&style=for-the-badge&label=CI&labelColor=0d001a)](https://github.com/gerivanc/xphrase/actions/workflows/python-app.yml) [![Entropy](https://img.shields.io/badge/entropy-16.75%20bits%20%2F%20sentence-00ffff?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/xphrase/blob/main/XPHRASECALCULATION.md) [![PWA](https://img.shields.io/badge/PWA-offline%20ready-ffcc00?style=for-the-badge&labelColor=0d001a)](https://xphrase.gerivan.me/xphrase.html)
+
+<a href="https://xphrase.gerivan.me/xphrase.html"><img src="https://raw.githubusercontent.com/gerivanc/xphrase/main/docs/xphrase-banner.png" alt="XPhrase Generation v2.0.0" width="720"></a>
+
+
 | Project | Description | Demo | Repo |
 |---------|-------------|------|------|
 | **🛰️DOMAIN X-RAY - url-status** | Personal satellite for any domain: live X-Ray of registration, servers, email security, certificates, attack surface and DNS propagation, with an A+ to F security grade, plus a 24/7 monitor of the gerivan.me fleet | [Live Demo](https://url-status.gerivan.me/) — [24/7 Monitor](https://gerivan.me/status.html#NS/gerivan.me) | [Repo](https://github.com/gerivanc/url-status) |
 | **🔐 MTA-STS · gerivan.me** | MTA-STS policy (RFC 8461) and TLS-RPT (RFC 8460) that force every email to @gerivan.me through an encrypted tunnel, blocking STARTTLS downgrade attacks | [Gateway](https://mta-sts.gerivan.me/) — [Live policy](https://mta-sts.gerivan.me/.well-known/mta-sts.txt) | [Repo](https://github.com/gerivanc/mta-sts.gerivan.me) |
-| **XPhrase** | Multilingual phrase generator with cryptographic randomness | [Live Demo](https://xphrase.gerivan.me/xphrase.html) | [Repo](https://github.com/gerivanc/xphrase) |
+| **🧩 XPhrase Generation v2.0.0** | Meaningful, grammatical phrases in Portuguese, English and German with exact entropy (16.75 bits per sentence, 80+ bits in XPhrase style); Python CLI and installable offline PWA | [Live Demo](https://xphrase.gerivan.me/xphrase.html) — [Interactive Docs](https://xphrase.gerivan.me/) | [Repo](https://github.com/gerivanc/xphrase) |
 | **Cyber Neural Network & Transformers** | Interactive visualization of neural networks | [Demo transformers](https://transformers.gerivan.me/transformers.html) —  [Cyber Neural](https://transformers.gerivan.me/neural.html) | [Repo](https://github.com/gerivanc/transformers) |
 | **DNAPass** | Genetic password generator using DNA sequences | [Demo](https://dnapass.gerivan.me/dnapass.html) | [Repo](https://github.com/gerivanc/dnapass-password-generator) |
 | **EntroPy Web** | Browser-based entropy password generator | [Demo](https://entropy.gerivan.me/entropyweb.html) | [Repo](https://github.com/gerivanc/entropy-password-web) |
