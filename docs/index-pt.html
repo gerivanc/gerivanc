@@ -2758,7 +2758,7 @@
 
 			<p style="text-align: justify;">Descubra o <strong>ecossistema EntroPy Password Generator</strong>, com versões em Python via linha de comando para Windows/Linux e implementações web responsivas. O modelo de segurança baseado em entropia garante máxima aleatoriedade e resistência a ataques de força bruta ao utilizar fontes reais de entropia em vez de algoritmos pseudoaleatórios previsíveis.</p>
 
-			<p style="text-align: justify;"><strong>XPhrase Generation</strong> é um gerador de frases expressivas que <strong>utiliza 4.000 palavras específicas selecionadas de três idiomas — inglês, português e alemão</strong> — para criar sentenças. O projeto permite gerar uma única frase ou múltiplas frases, sempre com comprimento entre 3 e 21 palavras. No modo de frase única, o sistema solicita a quantidade desejada de palavras e produz uma sentença correspondente. No modo de múltiplas frases, primeiro é definida a quantidade de palavras por frase e depois o número de frases, entre 5 e 10, garantindo consistência no tamanho. Cada palavra deve conter ao menos um caractere especial e um dígito, e a última palavra precisa terminar com letra maiúscula. A ordem dos idiomas é aleatória, tornando o resultado variado e dinâmico.</p>
+			<p style="text-align: justify;"><strong>🧩 XPhrase Generation v2.0.0</strong> foi reconstruído do zero para criar <strong>frases com sentido, gramaticalmente corretas e fáceis de memorizar em português, inglês e alemão</strong> — como <em>"O conhecimento abre novas oportunidades"</em> ou <em>"Dank des Internets ist die Entfernung keine Barriere mehr"</em>. Em vez de juntar palavras aleatórias, ele combina <strong>18 modelos semânticos</strong> com uma gramática de regras para cada idioma (concordância de gênero e número, contrações, casos do alemão, ordem V2 e verbos separáveis), produzindo <strong>109.953 frases por idioma</strong>. Cada frase é sorteada por um <strong>gerador aleatório criptograficamente seguro</strong> e sua <strong>entropia é exata — 16,75 bits por frase</strong>, passando de 80 bits no estilo XPhrase (símbolo + dígito aleatórios entre as palavras). Funciona como CLI em Python, com menu interativo e modo tradução, e como <strong>PWA instalável que funciona 100% offline</strong>, cujo motor em JavaScript gera frases idênticas às do Python.</p>
 
 			<p style="text-align: justify;"><strong>🛰️DOMAIN X-RAY - url-status</strong> é um dos meus projetos mais recentes: um satélite pessoal para qualquer domínio da Internet. Estacionado em órbita e sempre em standby, ele desperta quando você digita um nome de domínio, consulta seis estações terrestres em paralelo — <strong>DNS-over-HTTPS, registros RDAP, Team Cymru (BGP), geolocalização de IP, logs de Certificate Transparency e WebCrypto</strong> — e devolve o registro do domínio, servidores, redes, segurança de e-mail (SPF, DKIM, DMARC, MTA-STS, TLS-RPT, BIMI), certificados, superfície de ataque, propagação global de DNS e uma <strong>nota de segurança de A+ a F</strong> com correções prontas para copiar. Sem backend, sem chaves de API, apenas o seu navegador. Em uma segunda órbita, um monitor no GitHub Actions vigia toda a frota <strong>gerivan.me</strong> a cada 15 minutos, com histórico, uptime e alertas por e-mail.</p>
 
@@ -2866,25 +2866,48 @@
             </blockquote>
         </div>
 
-        <!-- XPHRASE project card -->
-        <div class="project-card" data-categories="security cpp">
-            <h3>🚀 XPHRASE GERAÇÃO — Gerador de frases expressivas — forte, moderno e minimalista</h3>
-            <p>XPhrase Generation é um gerador de frases multilíngue projetado para uso em interfaces de linha de comando (CLI) e na versão navegador web. Ele cria frases expressivas e aleatórias usando palavras em português, inglês e alemão, interligadas com caracteres especiais e dígitos.</p>
-            <p>O princípio da aleatoriedade permite a geração de mais de <strong>12,6 trilhões de combinações únicas</strong>, interligando palavras de três idiomas, além da inclusão de caracteres especiais e dígitos numéricos.</p>			            
+        <!-- XPHRASE project card (v2.0.0) -->
+        <div class="project-card" id="xphrase" data-categories="security python web">
+            <div class="center"><img src="https://raw.githubusercontent.com/gerivanc/xphrase/main/docs/icon-192.png" alt="Logo do XPhrase Generation" width="72" height="72" loading="lazy" style="border-radius:16px;"></div>
+            <h3>🧩 XPHRASE GENERATION v2.0.0 — Frases com sentido em português, inglês e alemão</h3>
+            <p><em>Fácil de lembrar para você, aleatória para todo o resto. Frases reais com gramática real, sorteadas por um gerador criptograficamente seguro — com entropia medida até a casa decimal.</em></p>
+            <p>O XPhrase não junta mais palavras soltas: cada frase é uma sentença gramatical construída a partir de um modelo semântico e escrita em português, inglês ou alemão com a gramática própria de cada idioma. A mesma ideia pode ser exibida nos três idiomas ao mesmo tempo:</p>
+            <ul>
+                <li>🇧🇷 <strong>PT</strong> — Toda grande descoberta começa com uma pergunta.</li>
+                <li>🇬🇧 <strong>EN</strong> — Every great discovery begins with a question.</li>
+                <li>🇩🇪 <strong>DE</strong> — Jede große Entdeckung beginnt mit einer Frage.</li>
+            </ul>
+            <h4>Como nasce uma frase:</h4>
+            <div class="center">
+                <span style="display:inline-block;margin:3px;padding:4px 10px;border:1px solid currentColor;border-radius:14px;font-size:0.85em;opacity:0.9;">🎲 CSPRNG</span> → <span style="display:inline-block;margin:3px;padding:4px 10px;border:1px solid currentColor;border-radius:14px;font-size:0.85em;opacity:0.9;">🧩 Modelo semântico</span> → <span style="display:inline-block;margin:3px;padding:4px 10px;border:1px solid currentColor;border-radius:14px;font-size:0.85em;opacity:0.9;">🗣️ Gramática PT · EN · DE</span> → <span style="display:inline-block;margin:3px;padding:4px 10px;border:1px solid currentColor;border-radius:14px;font-size:0.85em;opacity:0.9;">🔐 Estilo</span> → <span style="display:inline-block;margin:3px;padding:4px 10px;border:1px solid currentColor;border-radius:14px;font-size:0.85em;opacity:0.9;">📐 Entropia exata</span>
+            </div>
             <h4>Características Principais:</h4>
             <ul>
-			<li>💯 <strong>Contém 4.000 palavras específicas e únicas</strong>: selecionadas do vocabulário de três idiomas diferentes.</li>
-			<li>🖥️ <strong>Saída Única e Complexa</strong>: Este projeto foi criado selecionando palavras para gerar frases em três idiomas: inglês, português e alemão.</li>
-			<li>🌐 <strong>Inovação Interdisciplinar</strong>: As palavras são selecionadas aleatoriamente e misturadas entre os idiomas.</li>
-            </ul>           
+                <li>🗣️ <strong>Gramática de verdade</strong>: concordância de gênero e número, posição do adjetivo, contrações (<em>do/da, ao/à</em>), casos do alemão (<em>des Internets, zur Weisheit, keinen Erfolg</em>), ordem V2 e verbos separáveis.</li>
+                <li>🧩 <strong>18 modelos semânticos · 109.953 frases por idioma</strong>: toda combinação dentro de um modelo faz sentido — <em>“X abre novas portas”</em>, <em>“Sem X não há Y”</em>, <em>“Graças a X, as pessoas podem…”</em>.</li>
+                <li>🔁 <strong>A mesma ideia em três idiomas</strong> com <code>--translate</code>.</li>
+                <li>📐 <strong>Entropia exata</strong>: sorteio uniforme com <code>secrets</code> / <code>crypto.getRandomValues()</code>; <code>--entropy</code> mostra os bits e o tempo estimado de quebra.</li>
+                <li>🔐 <strong>Dois estilos</strong>: frase natural ou estilo XPhrase (<code>A1#tecnologia2~pode(9abrir;0horizontes6=sem7}fronteiraS</code>), de 16,8 a 278 bits.</li>
+                <li>📲 <strong>PWA instalável</strong> no computador e no celular, funcionando 100% offline — nenhuma frase sai do aparelho.</li>
+                <li>✅ <strong>Verificado</strong>: 30 testes automatizados e checagem automática de paridade Python ↔ JavaScript no CI.</li>
+            </ul>
+            <h4>Início rápido (CLI):</h4>
+            <p class="center"><code>git clone https://github.com/gerivanc/xphrase.git &amp;&amp; cd xphrase &amp;&amp; python3 run.py --translate</code></p>
+            <h4>Status do projeto:</h4>
             <div class="center">
-				<a href="https://xphrase.gerivan.me/xphrase.html" class="btn">🌍 Demo Ao Vivo - XPhrase Generation</a>	
-                <a href="https://xphrase.gerivan.me/" class="btn btn-secondary">📚 Documentação Interativa</a>		
-                <a href="https://github.com/gerivanc/xphrase/" class="btn">📦 Repository</a>
-                <a href="https://github.com/gerivanc/xphrase/tree/main/data" class="btn btn-secondary">💾 Veja o código</a>
-            </div>            
+                <a href="https://github.com/gerivanc/xphrase/blob/main/RELEASE.md" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/version-v2.0.0-00ff66?style=for-the-badge&labelColor=0d001a" alt="XPhrase version 2.0.0" loading="lazy"></a>
+                <a href="https://github.com/gerivanc/xphrase/actions/workflows/python-app.yml" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/actions/workflow/status/gerivanc/xphrase/python-app.yml?branch=main&style=for-the-badge&label=CI&labelColor=0d001a" alt="XPhrase CI status" loading="lazy"></a>
+                <a href="https://github.com/gerivanc/xphrase/blob/main/XPHRASECALCULATION.md" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/entropy-16.75%20bits%20%2F%20sentence-00ffff?style=for-the-badge&labelColor=0d001a" alt="16.75 bits per sentence" loading="lazy"></a>
+                <a href="https://xphrase.gerivan.me/xphrase.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PWA-offline%20ready-ffcc00?style=for-the-badge&labelColor=0d001a" alt="Installable PWA, offline ready" loading="lazy"></a>
+            </div>
+            <div class="center">
+                <a href="https://xphrase.gerivan.me/xphrase.html" class="btn" target="_blank" rel="noopener noreferrer">📲 Demo Ao Vivo · Instalar o app</a>
+                <a href="https://xphrase.gerivan.me/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📚 Documentação Interativa</a>
+                <a href="https://github.com/gerivanc/xphrase" class="btn" target="_blank" rel="noopener noreferrer">📦 Repositório</a>
+                <a href="https://github.com/gerivanc/xphrase/blob/main/src/xphrase/grammar.py" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 Veja o código</a>
+            </div>
             <blockquote>
-                <p>"Liberte a sua criatividade — Gere frases únicas com XPhrase!."</p>
+                <p>"Fácil de lembrar para você · aleatória para todo o resto 🧩"</p>
             </blockquote>
         </div>
 
@@ -3174,7 +3197,7 @@
                 <div>drwxr-xr-x 1 user user | 2534 Oct 22  2023 | .encryptpad</div>
                 <div>drwxr-xr-x 1 user user | 288 Oct  5 01:41 | dnapass-password-generator</div>
                 <div>drwxr-xr-x 1 user user | 366 Oct  5 01:32 | entropy-password-generator</div>												
-                <div>drwxr-xr-x 8 user user | 4096 Nov 8 02:45 | xphrase</div>
+                <div>drwxr-xr-x 9 user user | 4096 Nov 29 2026 | xphrase</div>
                 <div>drwxr-xr-x 1 user user | 4096 Nov 24 2026 | url-status</div>
                 <div>drwxr-xr-x 1 user user | 4096 Nov 27 2026 | mta-sts.gerivan.me</div>
                 <br>
@@ -3538,10 +3561,10 @@
             },
             {
                 date: "Novembro 2025 - Presente",
-                title: "XPHRASE GENERATION",
-                description: "Gerador de frases expressivo — forte, moderno e minimalista.",
+                title: "🧩 XPHRASE GENERATION v2.0.0",
+                description: "Frases com sentido e fáceis de lembrar em português, inglês e alemão: 18 modelos semânticos, gramática real, CSPRNG e entropia exata. CLI em Python e PWA instalável offline.",
                 link: "https://github.com/gerivanc/xphrase",
-                icon: "🚀"
+                icon: "🧩"
             },
             {
                 date: "Novembro 2026 - Presente",
