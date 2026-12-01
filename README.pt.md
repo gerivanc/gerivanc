@@ -1,5 +1,7 @@
 # 👋 Bem-vindo ao Meu Universo Digital
 
+> 🇺🇸 Prefere inglês? [English version](https://github.com/gerivanc/gerivanc/blob/main/README.md)  
+
 Eu sou **Gerivan Costa** — desenvolvedor apaixonado por **segurança, ciência e criatividade**.  
 Aqui você encontrará projetos que unem inovação e propósito, sempre com foco em **aprendizado contínuo** e **contribuições para o código aberto**.  
 
@@ -22,39 +24,276 @@ Aqui você encontrará projetos que unem inovação e propósito, sempre com foc
 
 ---
 
-## 🔐 Projetos em Destaque  
+## 🔐 Projetos em Destaque
 
-> [!TIP]
-> **🛰️ Novo em órbita: [DOMAIN X-RAY - url-status](https://url-status.gerivan.me/)** — um satélite pessoal para qualquer domínio da Internet. Digite um domínio e ele consulta seis estações terrestres (DNS-over-HTTPS, RDAP, Team Cymru BGP, geolocalização de IP, Certificate Transparency, WebCrypto) e devolve registro, servidores, segurança de e-mail (SPF · DKIM · DMARC · MTA-STS · TLS-RPT · BIMI), certificados, superfície de ataque, propagação global de DNS e uma nota de segurança de A+ a F com correções prontas para copiar. Sem backend. Sem chaves de API. Apenas o seu navegador.
-> Uma segunda órbita — um monitor no GitHub Actions — vigia toda a frota `gerivan.me` a cada 15 minutos:
+> **Oito projetos de código aberto · quatro órbitas · um só padrão.** Todos os projetos abaixo seguem a mesma anatomia — *o que é, como funciona, destaques e um jeito de experimentar agora*.
 
-[![gerivan.me live status](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgerivanc%2Furl-status%2Fdata%2Fstatus.json&query=%24.overall&label=gerivan.me&style=for-the-badge&color=00BFFF&labelColor=0d001a&logo=statuspage&logoColor=00f0ff)](https://gerivan.me/status.html#NS/gerivan.me) [![Uptime 30d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgerivanc%2Furl-status%2Fdata%2Fstatus.json&query=%24.uptime.d30&suffix=%25&label=uptime%2030d&style=for-the-badge&color=39ff14&labelColor=0d001a)](https://gerivan.me/status.html#NS/gerivan.me) [![DNS monitor](https://github.com/gerivanc/url-status/actions/workflows/dns-monitor.yml/badge.svg)](https://github.com/gerivanc/url-status/actions/workflows/dns-monitor.yml)
+<a id="project-map"></a>
 
-> [!NOTE]
-> **🔐 Recém-publicado: [MTA-STS · gerivan.me](https://mta-sts.gerivan.me/)** — o porteiro invisível que obriga todo e-mail destinado a `@gerivan.me` a viajar dentro de um túnel criptografado. O repositório publica a política MTA-STS (RFC 8461) do domínio: os servidores de e-mail do mundo todo devem entregar somente via TLS, somente para os servidores MX aprovados e somente com certificado válido, o que bloqueia ataques de downgrade do STARTTLS e de intermediário (man-in-the-middle). Com os relatórios TLS-RPT (RFC 8460), SPF `-all`, DKIM, DMARC `p=reject`, DNSSEC e CAA, ele concluiu o endurecimento que levou o domínio da nota **C (70/100) para A+ (99/100)** no DOMAIN X-RAY. [Política ao vivo](https://mta-sts.gerivan.me/.well-known/mta-sts.txt) · [Repositório](https://github.com/gerivanc/mta-sts.gerivan.me)
+### 🗺️ Mapa dos Projetos
 
-[![MTA-STS](https://img.shields.io/badge/Protocol-MTA--STS%20(RFC%208461)-00ffff?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8461) [![TLS-RPT](https://img.shields.io/badge/Reporting-TLS--RPT%20(RFC%208460)-ffcc00?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8460) [![Domain X-Ray](https://img.shields.io/badge/Domain%20X--Ray-A%2B%20·%2099%2F100-00ff9d?style=for-the-badge&labelColor=0d001a)](https://url-status.gerivan.me/)
+| | Projeto | O que entrega | Tecnologia | Experimente | Repo |
+|:--:|---|---|---|---|---|
+| 📅 | **[Salve aí na sua Agenda](#salveai)** 🆕 | Do “marca aí” ao Google Agenda em segundos, numa folhinha que mostra o compromisso ao vivo. | JavaScript · PWA · 🇧🇷 PT-BR | [Ao vivo](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
+| 🛰️ | **[DOMAIN X-RAY · url-status](#domain-xray)** | Um satélite pessoal que faz o raio-X de qualquer domínio e dá nota de segurança de A+ a F. | JavaScript · GitHub Actions | [Ao vivo](https://url-status.gerivan.me/) | [Repo](https://github.com/gerivanc/url-status) |
+| 🔐 | **[MTA-STS · gerivan.me](#mta-sts)** | O porteiro invisível que obriga todo e-mail para @gerivan.me a viajar num túnel criptografado. | RFC 8461 · RFC 8460 | [Ao vivo](https://mta-sts.gerivan.me/) | [Repo](https://github.com/gerivanc/mta-sts.gerivan.me) |
+| 🧩 | **[XPhrase Generation v2.0.0](#xphrase)** | Frases-senha com sentido em português, inglês e alemão — com entropia medida até a casa decimal. | Python · JavaScript · PWA | [Ao vivo](https://xphrase.gerivan.me/xphrase.html) | [Repo](https://github.com/gerivanc/xphrase) |
+| 🧬 | **[DNAPass Password Generator](#dnapass)** | Senhas inspiradas em sequências de nucleotídeos do DNA, escritas em C++ moderno — únicas como cada ser vivo. | C++ · CMake · PWA | [Ao vivo](https://dnapass.gerivan.me/dnapass.html) | [Repo](https://github.com/gerivanc/dnapass-password-generator) |
+| 🌐 | **[EntroPy Password Generator · Web](#entropy-web)** | O EntroPy no navegador: 20 modos prontos, tamanho personalizado e medidor de entropia ao vivo. | JavaScript · Web | [Ao vivo](https://entropy.gerivan.me/entropyweb.html) | [Repo](https://github.com/gerivanc/entropy-password-web) |
+| 🔒 | **[EntroPy Password Generator · CLI](#entropy-cli)** | O projeto que deu início a tudo: gerador de senhas seguro e personalizável em Python, para o terminal. | Python · CLI · PyPI | [CLI · PyPI](https://pypi.org/project/entropy-password-generator/) | [Repo](https://github.com/gerivanc/entropy-password-generator) |
+| 🧠 | **[Transformers & Cyber Neural Network](#neural-network)** | Dois visualizadores interativos para ver uma rede neural aprendendo, ao vivo no navegador. | JavaScript · TensorFlow.js | [Ao vivo](https://transformers.gerivan.me/) | [Repo](https://github.com/gerivanc/transformers) |
 
+---
 
-> [!TIP]
-> **🧩 Renascido: [XPhrase Generation v2.0.0](https://xphrase.gerivan.me/xphrase.html)** — frases com sentido, gramaticalmente corretas e fáceis de lembrar em 🇧🇷 português, 🇬🇧 inglês e 🇩🇪 alemão. Em vez de palavras aleatórias, 18 modelos semânticos e uma gramática de regras para cada idioma (concordância, contrações, casos do alemão, ordem V2) produzem 109.953 frases por idioma, sorteadas por um gerador criptograficamente seguro e com **entropia exata** — 16,75 bits por frase, mais de 80 bits no estilo XPhrase. CLI em Python com `--translate`, `--entropy` e menu interativo, além de um **PWA instalável que funciona 100% offline**.
->
-> `PT` Toda grande descoberta começa com uma pergunta. · `EN` Every great discovery begins with a question. · `DE` Jede große Entdeckung beginnt mit einer Frage.
+### 📅 Órbita · Produtividade no Dia a Dia
 
-[![XPhrase v2.0.0](https://img.shields.io/badge/XPhrase-v2.0.0-00ff66?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/xphrase/blob/main/RELEASE.md) [![CI](https://img.shields.io/github/actions/workflow/status/gerivanc/xphrase/python-app.yml?branch=main&style=for-the-badge&label=CI&labelColor=0d001a)](https://github.com/gerivanc/xphrase/actions/workflows/python-app.yml) [![Entropy](https://img.shields.io/badge/entropy-16.75%20bits%20%2F%20sentence-00ffff?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/xphrase/blob/main/XPHRASECALCULATION.md) [![PWA](https://img.shields.io/badge/PWA-offline%20ready-ffcc00?style=for-the-badge&labelColor=0d001a)](https://xphrase.gerivan.me/xphrase.html)
+<a id="salveai"></a>
 
-<a href="https://xphrase.gerivan.me/xphrase.html"><img src="https://raw.githubusercontent.com/gerivanc/xphrase/main/docs/xphrase-banner.png" alt="XPhrase Generation v2.0.0" width="720"></a>
+#### 📅 Salve aí na sua Agenda &nbsp;![🆕 NOVO](https://img.shields.io/badge/NOVO-Dez%202026-FFCF3A?style=flat-square&labelColor=E3242B)
 
+> *Do “marca aí” ao Google Agenda em segundos — numa folhinha de parede que mostra o compromisso enquanto você digita.*
 
-| Projeto | Descrição | Demo | Repositório |
-|---------|-----------|------|-------------|
-| **🛰️DOMAIN X-RAY - url-status** | Satélite pessoal para qualquer domínio: raio-X ao vivo de registro, servidores, segurança de e-mail, certificados, superfície de ataque e propagação de DNS, com nota de segurança de A+ a F, além de um monitor 24/7 da frota gerivan.me | [Demo](https://url-status.gerivan.me/) — [Monitor 24/7](https://gerivan.me/status.html#NS/gerivan.me) | [Repo](https://github.com/gerivanc/url-status) |
-| **🔐 MTA-STS · gerivan.me** | Política MTA-STS (RFC 8461) e TLS-RPT (RFC 8460) que obrigam todo e-mail para @gerivan.me a passar por um túnel criptografado, bloqueando ataques de downgrade do STARTTLS | [Portal](https://mta-sts.gerivan.me/) — [Política ao vivo](https://mta-sts.gerivan.me/.well-known/mta-sts.txt) | [Repo](https://github.com/gerivanc/mta-sts.gerivan.me) |
-| **🧩 XPhrase Generation v2.0.0** | Frases com sentido e gramaticalmente corretas em português, inglês e alemão, com entropia exata (16,75 bits por frase, mais de 80 bits no estilo XPhrase); CLI em Python e PWA instalável offline | [Demo](https://xphrase.gerivan.me/xphrase.html) — [Documentação](https://xphrase.gerivan.me/) | [Repo](https://github.com/gerivanc/xphrase) |
-| **Cyber Neural Network & Transformers** | Visualização interativa de redes neurais e Transformers | [Demo transformers](https://transformers.gerivan.me/transformers.html) —  [Cyber Neural](https://transformers.gerivan.me/neural.html) | [Repo](https://github.com/gerivanc/transformers) |
-| **DNAPass** | Gera senhas complexas a partir de sequências de DNA | [Demo](https://dnapass.gerivan.me/dnapass.html) | [Repo](https://github.com/gerivanc/dnapass-password-generator) |
-| **EntroPy Web** | Gerador de senhas baseado em entropia no navegador | [Demo](https://entropy.gerivan.me/entropyweb.html) | [Repo](https://github.com/gerivanc/entropy-password-web) |
-| **EntroPy (Python)** | Gerador de senhas com entropia real | — | [Repo](https://github.com/gerivanc/entropy-password-generator) |
+Meu **primeiro projeto criado exclusivamente em português do Brasil**. Aqui, compromisso nasce falado — *“marca aí pra quinta, às duas”* — e se perde entre a conversa e a agenda. Este aplicativo web gratuito encurta esse caminho: você preenche o que, quando, onde e como quer ser avisado, uma *folhinha de parede* mostra o evento ao vivo e um clique leva tudo para o Google Agenda — sem precisar abrir o Google Agenda antes.
+
+**Como funciona:** `✍️ Preencha o formulário` → `🗓️ Folhinha ao vivo` → `🔗 Link do Google Agenda` → `🔔 Avisos pela Calendar API` → `📄 .ics para qualquer agenda`
+
+**Destaques:**
+- 💾 **Três jeitos de salvar**: link pré-preenchido do Google Agenda (sem login), “Salvar com notificações” via OAuth + Calendar API, ou arquivo `.ics` (RFC 5545) para Outlook, Apple Calendar e Thunderbird.
+- ⏱️ **Feito para ser rápido**: durações de 15 min a 4 h, até 5 notificações (app ou e-mail), repetição, fuso horário com busca e horário de verão, e contagem regressiva ao vivo.
+- 🔗 **Atalhos por endereço**: qualquer campo pode vir pronto na URL, ideal para compromissos que se repetem com o mesmo título, local e duração.
+- 🛡️ **Privacidade desde a concepção**: sem conta, sem servidor, sem analytics, sem cookies e zero código inline sob CSP rígida; o token OAuth fica só na memória da aba, com o escopo mínimo `calendar.events`.
+- 📲 **PWA instalável**: funciona offline, tema dia e noite e tipografia acessível (Atkinson Hyperlegible, contraste AA, navegação completa por teclado).
+
+**⌨️ Num relance**
+
+```text
+https://salveai.gerivan.me/?titulo=Plantão&local=Biblioteca&hora=14:00&duracao=120
+```
+
+[![salveai.gerivan.me](https://img.shields.io/badge/site-salveai.gerivan.me-FFCF3A?style=for-the-badge&labelColor=0d001a)](https://salveai.gerivan.me/) [![CI](https://img.shields.io/github/actions/workflow/status/gerivanc/salveai.gerivan.me/ci.yml?branch=main&label=CI&style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/salveai.gerivan.me/actions/workflows/ci.yml) [![PWA](https://img.shields.io/badge/PWA-installable%20%26%20offline-E3242B?style=for-the-badge&labelColor=0d001a)](https://salveai.gerivan.me/)
+
+**[🌍 Demo ao vivo](https://salveai.gerivan.me/)** · **[📚 Documentação](https://github.com/gerivanc/salveai.gerivan.me#readme)** · **[📦 Repositório](https://github.com/gerivanc/salveai.gerivan.me)** · **[💾 Ver o código](https://github.com/gerivanc/salveai.gerivan.me/blob/main/docs/core.js)**
+
+<sub>[⬆️ Voltar ao mapa](#project-map)</sub>
+
+---
+
+### 🛡️ Órbita · Defesa de Domínio e E-mail
+
+<a id="domain-xray"></a>
+
+#### 🛰️ DOMAIN X-RAY · url-status &nbsp;<sub>`desde Nov 2026`</sub>
+
+> *Um satélite pessoal para qualquer domínio da Internet — sem backend, sem chaves de API, apenas o seu navegador.*
+
+Digite qualquer domínio e pressione **X-RAY**: a página consulta seis estações terrestres em paralelo — **DNS-over-HTTPS, registros RDAP, Team Cymru (BGP), geolocalização de IP, logs de Certificate Transparency e WebCrypto** — e devolve registro, servidores, segurança de e-mail, certificados, superfície de ataque e propagação global de DNS, fechando com uma **nota de segurança de A+ a F** e correções prontas para copiar. Numa segunda órbita, um monitor no GitHub Actions vigia toda a frota **gerivan.me** a cada 15 minutos.
+
+**Como funciona:** `💤 Standby` → `📡 Uplink` → `🛰️ Aquisição` → `🧠 Processamento` → `📶 Downlink`
+
+**Destaques:**
+- 🛡️ **Nota de segurança de A+ a F** com correções de DNS prontas para copiar — a sugestão de CAA é montada a partir das CAs do próprio histórico de certificados do domínio.
+- ✉️ **Segurança de e-mail**: SPF com contagem recursiva de consultas, DMARC com política herdada, DKIM em 38 seletores comuns, MTA-STS, TLS-RPT, BIMI e Null MX.
+- 🔏 **Superfície de ataque**: todo hostname já publicado em Certificate Transparency, resolvido ao vivo, com CNAMEs órfãos sinalizados como possível **sequestro de subdomínio**.
+- 🧬 **DNA do domínio e propagação global**: impressão digital SHA-256 dos registros-chave que denuncia qualquer mutação, e o mesmo registro visto de 21 cidades e 5 resolvedores públicos.
+- 📡 **Telemetria 24/7**: histórico, uptime de 30 dias e alertas por e-mail via GitHub Issues — sem cookies, analytics ou contas em lugar nenhum.
+
+**⌨️ Num relance**
+
+```text
+X-RAY gerivan.me  →  DNS · RDAP · BGP · GeoIP · CT · WebCrypto  →  Grade A+ (99/100)
+```
+
+[![gerivan.me live status](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgerivanc%2Furl-status%2Fdata%2Fstatus.json&query=%24.overall&label=gerivan.me&color=00BFFF&logo=statuspage&logoColor=00f0ff&style=for-the-badge&labelColor=0d001a)](https://gerivan.me/status.html#NS/gerivan.me) [![Uptime 30d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgerivanc%2Furl-status%2Fdata%2Fstatus.json&query=%24.uptime.d30&suffix=%25&label=uptime%2030d&color=39ff14&style=for-the-badge&labelColor=0d001a)](https://gerivan.me/status.html#NS/gerivan.me) [![DNS monitor](https://img.shields.io/github/actions/workflow/status/gerivanc/url-status/dns-monitor.yml?label=DNS%20monitor&style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/url-status/actions/workflows/dns-monitor.yml)
+
+**[🛰️ Abrir o satélite](https://url-status.gerivan.me/)** · **[📡 Monitor 24/7](https://gerivan.me/status.html#NS/gerivan.me)** · **[📦 Repositório](https://github.com/gerivanc/url-status)** · **[💾 Ver o código](https://github.com/gerivanc/url-status/blob/main/docs/index.html)**
+
+<sub>[⬆️ Voltar ao mapa](#project-map)</sub>
+
+<a id="mta-sts"></a>
+
+#### 🔐 MTA-STS · gerivan.me &nbsp;<sub>`desde Nov 2026`</sub>
+
+> *O porteiro invisível que obriga todo e-mail destinado a @gerivan.me a viajar dentro de um túnel criptografado.*
+
+O SMTP nasceu em texto puro (1982) e a criptografia STARTTLS é apenas **oportunista**: um atacante entre dois servidores de e-mail pode removê-la sem que nenhum dos lados perceba. Este repositório publica a **política MTA-STS** do domínio, que orienta os servidores de e-mail do mundo todo (Gmail, Outlook/Microsoft 365, Proton e outros) a entregar somente via **TLS**, somente para os servidores MX aprovados e somente com **certificado válido**. Quem abre o endereço no navegador vê um portal em estilo cyber que leva ao DOMAIN X-RAY.
+
+**Como funciona:** `🔎 Descoberta via DNS` → `📥 Política via HTTPS` → `🧭 MX fixados` → `🔒 TLS + certificado válido` → `📊 Relatório TLS-RPT`
+
+**Destaques:**
+- 📜 **Política MTA-STS (RFC 8461)**: `STSv1` com os servidores MX da Proton fixados, servida em `/.well-known/mta-sts.txt` (atualmente em modo `testing`).
+- ☠️ **Bloqueia o downgrade do STARTTLS**: impede ataques de intermediário, a volta ao texto puro e a entrega a servidores MX falsos.
+- 📊 **TLS-RPT (RFC 8460)**: relatórios diários em JSON sobre sessões criptografadas e falhas tornam a passagem para `enforce` uma decisão baseada em evidências.
+- 🏰 **Pilha completa de defesa de e-mail**: SPF `-all`, DKIM, DMARC `p=reject`, MTA-STS, TLS-RPT, DNSSEC e CAA restrito à Let's Encrypt.
+- 📈 **Da nota C para A+**: o passo final que levou o gerivan.me de 70/100 para 99/100 no DOMAIN X-RAY.
+
+**⌨️ Num relance**
+
+```text
+version: STSv1 · mode: testing · mx: mail.protonmail.ch · mx: mailsec.protonmail.ch
+```
+
+[![MTA-STS RFC 8461](https://img.shields.io/badge/Protocol-MTA--STS%20(RFC%208461)-00ffff?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8461) [![TLS-RPT RFC 8460](https://img.shields.io/badge/Reporting-TLS--RPT%20(RFC%208460)-ffcc00?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8460) [![Domain X-Ray A+ 99/100](https://img.shields.io/badge/Domain%20X--Ray-A%2B%20·%2099%2F100-00ff9d?style=for-the-badge&labelColor=0d001a)](https://url-status.gerivan.me/)
+
+**[🔐 Abrir o portal](https://mta-sts.gerivan.me/)** · **[📜 Política ao vivo](https://mta-sts.gerivan.me/.well-known/mta-sts.txt)** · **[📦 Repositório](https://github.com/gerivanc/mta-sts.gerivan.me)** · **[💾 Ver o código](https://github.com/gerivanc/mta-sts.gerivan.me/blob/main/docs/.well-known/mta-sts.txt)**
+
+<sub>[⬆️ Voltar ao mapa](#project-map)</sub>
+
+---
+
+### 🔑 Órbita · Laboratório de Senhas e Frases
+
+<a id="xphrase"></a>
+
+#### 🧩 XPhrase Generation v2.0.0 &nbsp;<sub>`desde Nov 2025`</sub>
+
+> *Fácil de lembrar para você, aleatória para todo o resto — frases reais com gramática de verdade em português, inglês e alemão, com entropia medida até a casa decimal.*
+
+Em vez de colar palavras aleatórias, o XPhrase combina **18 modelos semânticos** com uma gramática de regras para cada idioma — concordância de gênero e número, contrações, casos do alemão, ordem V2 e verbos separáveis — e produz **109.953 frases com sentido por idioma**. Cada frase é sorteada por um **gerador criptograficamente seguro** e tem **entropia exata**, seja na CLI em Python, seja no aplicativo web instalável.
+
+**Como funciona:** `🎲 CSPRNG` → `🧩 Modelo semântico` → `🗣️ Gramática PT · EN · DE` → `🔐 Estilo` → `📐 Entropia exata`
+
+**Destaques:**
+- 🗣️ **Gramática real em três idiomas**: concordância, posição do adjetivo, contrações (*do/da, ao/à*), casos do alemão (*des Internets, zur Weisheit*) e ordem V2.
+- 📐 **Entropia exata**: 16,75 bits por frase e mais de 80 bits no estilo XPhrase (até 278 bits); `--entropy` mostra os bits e estimativas de tempo de quebra.
+- 🔁 **A mesma ideia em três idiomas** de uma vez com `--translate`, além de menu interativo.
+- 📲 **PWA instalável, 100% offline**: nenhuma frase sai do aparelho, e o motor em JavaScript gera frases idênticas byte a byte.
+- ✅ **Verificado**: 30 testes unitários e checagem automática de paridade Python ↔ JavaScript no CI.
+
+**⌨️ Num relance**
+
+```text
+PT  Toda grande descoberta começa com uma pergunta.
+EN  Every great discovery begins with a question.
+DE  Jede große Entdeckung beginnt mit einer Frage.
+```
+
+[![XPhrase v2.0.0](https://img.shields.io/badge/XPhrase-v2.0.0-00ff66?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/xphrase/blob/main/RELEASE.md) [![CI](https://img.shields.io/github/actions/workflow/status/gerivanc/xphrase/python-app.yml?branch=main&label=CI&style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/xphrase/actions/workflows/python-app.yml) [![Entropy](https://img.shields.io/badge/entropy-16.75%20bits%20%2F%20sentence-00ffff?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/xphrase/blob/main/XPHRASECALCULATION.md)
+
+**[📲 Demo · Instalar o app](https://xphrase.gerivan.me/xphrase.html)** · **[📚 Documentação interativa](https://xphrase.gerivan.me/)** · **[📦 Repositório](https://github.com/gerivanc/xphrase)** · **[💾 Ver o código](https://github.com/gerivanc/xphrase/blob/main/src/xphrase/grammar.py)**
+
+<sub>[⬆️ Voltar ao mapa](#project-map)</sub>
+
+<a id="dnapass"></a>
+
+#### 🧬 DNAPass Password Generator &nbsp;<sub>`desde Jul 2025`</sub>
+
+> *Assim como cada sequência de DNA é única para cada ser vivo, cada senha do DNAPass é exclusiva.*
+
+Escrito em **C++ moderno** e inspirado em **sequências de nucleotídeos do DNA**, o DNAPass cria senhas de alta entropia de **8 a 128 caracteres** a partir de conjuntos primários e secundários de sequências de DNA, com cada decisão aleatória vinda do **CSPRNG** do sistema operacional. Está disponível como ferramenta de linha de comando sem dependências e como aplicativo web instalável que gera as senhas localmente com a Web Crypto API — unindo biologia e segurança digital.
+
+**Como funciona:** `🧬 Conjuntos de DNA` → `🎲 CSPRNG do sistema` → `🔀 Variações tipo DNA` → `✅ Regras de composição` → `🔐 Senha exclusiva`
+
+**Destaques:**
+- 🎲 **Aleatoriedade de nível de sistema**: `BCryptGenRandom` no Windows, `getentropy()` no Linux/macOS/BSD e `crypto.getRandomValues()` na web.
+- ✅ **Composição garantida**: no mínimo 4 caracteres especiais, 2–3 dígitos, 10% de maiúsculas e 1 minúscula, assegurados por construção e cobertos por testes automatizados.
+- 🎛️ **Controle total**: de 8 a 128 caracteres e cada classe de caractere pode ser desligada (`--no-uppercase`, `--no-digits`…), no modo interativo, por pipe ou por opções.
+- 📲 **PWA instalável**: banner de instalação bilíngue, funciona offline e as senhas nunca saem do navegador.
+- 📦 **Zero dependências externas**: apenas a biblioteca padrão do C++ e a fonte aleatória do sistema, compilado com CMake, g++ ou Clang.
+
+**⌨️ Num relance**
+
+```text
+$ ./dnapass_generator --length 45
+$ ./dnapass_generator -l 32 --no-special
+```
+
+[![Modern C++](https://img.shields.io/badge/C%2B%2B-modern-00599C?logo=c%2B%2B&logoColor=white&style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/dnapass-password-generator) [![DNAPass v0.1.5](https://img.shields.io/badge/version-v0.1.5-39ff14?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/dnapass-password-generator/releases) [![PWA offline ready](https://img.shields.io/badge/PWA-offline%20ready-ffcc00?style=for-the-badge&labelColor=0d001a)](https://dnapass.gerivan.me/dnapass.html)
+
+**[🌍 Demo ao vivo](https://dnapass.gerivan.me/dnapass.html)** · **[📚 Documentação interativa](https://dnapass.gerivan.me/)** · **[📦 Repositório](https://github.com/gerivanc/dnapass-password-generator)** · **[💾 Ver o código](https://github.com/gerivanc/dnapass-password-generator/blob/main/dnapass_password_generator/dnapass_generator.cpp)**
+
+<sub>[⬆️ Voltar ao mapa](#project-map)</sub>
+
+<a id="entropy-web"></a>
+
+#### 🌐 EntroPy Password Generator · Web &nbsp;<sub>`desde Ago 2025`</sub>
+
+> *Todo o poder do EntroPy no seu navegador — 20 modos prontos e medidor de entropia ao vivo, em qualquer aparelho.*
+
+A edição para navegador do **EntroPy Password Generator**. Ela mantém todas as regras de segurança do projeto original em Python numa interface intuitiva e responsiva: senhas de **15 a 128 caracteres** com entropia entre **97,62 e 833,00 bits** — acima do mínimo de 75 bits recomendado pela Proton e alinhadas às boas práticas criptográficas do **NIST SP 800-63B e SP 800-132**.
+
+**Como funciona:** `⚙️ Escolha um modo` → `🎲 Geração segura` → `📐 Entropia em bits` → `🚦 Veredito de força` → `📋 Copiar`
+
+**Destaques:**
+- 🧩 **Bloco I (modos 1–10)**: 24 caracteres fixos, incluindo caracteres ambíguos para máxima entropia.
+- 🌀 **Bloco II (modos 11–20)**: de 15 a 128 caracteres, sem caracteres ambíguos para melhor leitura.
+- ⚙️ **Bloco III (personalizado)**: escolha qualquer tamanho de 15 a 128 e os conjuntos de caracteres que precisar.
+- 📐 **Entropia em tempo real**: indicador visual de força e alertas de segurança abaixo de 75 bits.
+- ⚡ **Instantâneo e responsivo**: geração no próprio navegador, igual no computador e no celular.
+
+**⌨️ Num relance**
+
+```text
+Mode 20 · 128 characters · no ambiguous characters → 833.00 bits of entropy
+```
+
+[![20 modes plus custom](https://img.shields.io/badge/modes-20%20%2B%20custom-00ffff?style=for-the-badge&labelColor=0d001a)](https://entropy.gerivan.me/entropyweb.html) [![Entropy 97.62 to 833 bits](https://img.shields.io/badge/entropy-97.62%E2%86%92833%20bits-39ff14?style=for-the-badge&labelColor=0d001a)](https://proton.me/blog/what-is-password-entropy) [![Hosted on GitHub Pages](https://img.shields.io/badge/hosted-GitHub%20Pages-2088FF?logo=github&logoColor=white&style=for-the-badge&labelColor=0d001a)](https://entropy.gerivan.me/)
+
+**[🌍 Demo ao vivo](https://entropy.gerivan.me/entropyweb.html)** · **[📚 Documentação interativa](https://entropy.gerivan.me/)** · **[📦 Repositório](https://github.com/gerivanc/entropy-password-web)**
+
+<sub>[⬆️ Voltar ao mapa](#project-map)</sub>
+
+<a id="entropy-cli"></a>
+
+#### 🔒 EntroPy Password Generator · CLI &nbsp;<sub>`desde Abr 2025`</sub>
+
+> *Um gerador de senhas seguro e personalizável escrito em Python — direto do seu terminal Linux ou Windows.*
+
+**O projeto que deu início a tudo.** Uma ferramenta de linha de comando que gera senhas fortes com conjuntos de caracteres configuráveis e calcula a entropia de cada uma para avaliar a força: **mais de 20 modos** de **15 a 128 caracteres**, com entropia entre **97,62 e 833,00 bits** — acima do mínimo de 75 bits da Proton e alinhada ao **NIST SP 800-63B e SP 800-132**. Instalável pelo PyPI com um único comando.
+
+**Como funciona:** `📦 pip install` → `⌨️ --mode / --length` → `🎲 Módulo secrets` → `📐 Entropia em bits` → `⚠️ Alerta abaixo de 75 bits`
+
+**Destaques:**
+- 🔒 **Criptograficamente seguro**: toda senha vem do módulo `secrets` do Python.
+- 🧩 **20 modos prontos + configuração livre**: `--length 15–128`, `--no-uppercase`, `--no-digits`, `--no-special`, `--with-ambiguous`.
+- 📐 **Entropia para cada senha**, com alerta e dicas de melhoria sempre que fica abaixo de 75 bits.
+- 👓 **Opção de legibilidade**: exclui caracteres visualmente ambíguos como `I`, `l`, `O` e `0`.
+- 🖥️ **Linux e Windows**: publicado no PyPI, com guia passo a passo para quem usa Windows.
+
+**⌨️ Num relance**
+
+```text
+$ pip install entropy-password-generator
+$ entropy-password-generator --mode 20     # 128 chars · 833.00 bits
+```
+
+[![PyPI](https://img.shields.io/pypi/v/entropy-password-generator?label=PyPI&logo=pypi&logoColor=white&style=for-the-badge&labelColor=0d001a)](https://pypi.org/project/entropy-password-generator/) [![CI](https://img.shields.io/github/actions/workflow/status/gerivanc/entropy-password-generator/python-app.yml?label=CI&style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/entropy-password-generator/actions/workflows/python-app.yml) [![Proton and NIST compliant](https://img.shields.io/badge/entropy-Proton%20%26%20NIST-239120?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/entropy-password-generator/blob/main/PASSWORDENTROPYCALCULATION.md)
+
+**[📥 Instalar pelo PyPI](https://pypi.org/project/entropy-password-generator/)** · **[📚 Guia para Windows](https://github.com/gerivanc/entropy-password-generator/blob/main/GETTING_STARTED_WINDOWS.md)** · **[📦 Repositório](https://github.com/gerivanc/entropy-password-generator)** · **[💾 Ver o código](https://github.com/gerivanc/entropy-password-generator/blob/main/entropy_password_generator/password_generator.py)**
+
+<sub>[⬆️ Voltar ao mapa](#project-map)</sub>
+
+---
+
+### 🧠 Órbita · Visualização de IA
+
+<a id="neural-network"></a>
+
+#### 🧠 Transformers & Cyber Neural Network &nbsp;<sub>`desde Out 2025`</sub>
+
+> *Veja a inteligência nascer — dois visualizadores interativos que transformam redes neurais em algo que você pode ver, tocar e treinar.*
+
+Um laboratório de IA em modo duplo que roda inteiramente no navegador. O **🧠 visualizador Transformers** implementa a arquitetura apresentada em *“Attention Is All You Need”* (Vaswani et al., 2017) — a base do BERT e do GPT — com treinamento real em TensorFlow.js. A **🤖 Cyber Neural Network** é uma visão artística, guiada por física, dos princípios do Perceptron Multicamadas, inspirada no *AIive* (Lyu, Li e Wang, 2021).
+
+**Como funciona:** `🔤 Tokens` → `📍 Codificação posicional` → `🎯 Atenção multi-cabeça` → `🔁 Ida e volta (backprop)` → `📊 Embeddings em 2D`
+
+**Destaques:**
+- 🎯 **Treinamento real no navegador**: atenção por produto escalar, codificação posicional e fluxo de gradientes com TensorFlow.js.
+- 🔍 **Duas arquiteturas**: somente decodificador (estilo GPT) e codificador-decodificador (estilo T5), lado a lado.
+- 📊 **Veja a atenção**: mapas de atenção multi-cabeça coloridos e projeção ao vivo dos embeddings em 2D.
+- 🤖 **Cyber Neural Network**: motor de física com repulsão entre nós, amostragem de Poisson, particionamento espacial e brilho em várias camadas.
+- 📚 **Metodologia aberta**: a matemática dos dois visualizadores está documentada passo a passo no repositório.
+
+**⌨️ Num relance**
+
+```text
+Attention(Q, K, V) = softmax( Q·Kᵀ / √dₖ ) · V
+```
+
+[![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-in%20the%20browser-FF6F00?logo=tensorflow&logoColor=white&style=for-the-badge&labelColor=0d001a)](https://transformers.gerivan.me/transformers.html) [![GPT and T5 architectures](https://img.shields.io/badge/architectures-GPT%20·%20T5-00ffff?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/transformers/blob/main/Transformers_Calculation_Methodology.md) [![Documented methodology](https://img.shields.io/badge/methodology-documented-ff00aa?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/transformers/blob/main/Neural_Calculation_Methodology.md)
+
+**[🧠 Demo · Transformers](https://transformers.gerivan.me/transformers.html)** · **[🤖 Demo · Cyber Neural](https://transformers.gerivan.me/neural.html)** · **[📚 Documentação interativa](https://transformers.gerivan.me/)** · **[📦 Repositório](https://github.com/gerivanc/transformers)**
+
+<sub>[⬆️ Voltar ao mapa](#project-map)</sub>
 
 ---
 
