@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -33,26 +33,25 @@
 
     <!-- Meta tags for PWA -->
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
-    <meta name="description" content="Gerivan Costa - Desenvolvedor apaixonado por segurança, ciência e criatividade">
-    <link rel="canonical" href="https://gerivan.me/index-pt.html">
-    <title>Gerivan Costa - Construindo ferramentas seguras com código aberto</title>
+    <meta name="description" content="Gerivan Costa - Developer passionate about security, science, and creativity">
+    <link rel="canonical" href="https://gerivan.me/">
+    <title>Gerivan Costa - Building secure tools with open source</title>
 
-    <!-- Open Graph / Twitter Card (pré-visualização de link em redes sociais e apps de chat) -->
+    <!-- Open Graph / Twitter Card (link previews on social and chat apps) -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Gerivan Costa">
-    <meta property="og:url" content="https://gerivan.me/index-pt.html">
-    <meta property="og:title" content="Gerivan Costa - Construindo ferramentas seguras com código aberto">
-    <meta property="og:description" content="Gerivan Costa - Desenvolvedor apaixonado por segurança, ciência e criatividade">
+    <meta property="og:url" content="https://gerivan.me/">
+    <meta property="og:title" content="Gerivan Costa - Building secure tools with open source">
+    <meta property="og:description" content="Gerivan Costa - Developer passionate about security, science, and creativity">
     <meta property="og:image" content="https://gerivan.me/g3.ico">
-    <meta property="og:locale" content="pt_BR">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Gerivan Costa - Construindo ferramentas seguras com código aberto">
-    <meta name="twitter:description" content="Gerivan Costa - Desenvolvedor apaixonado por segurança, ciência e criatividade">
+    <meta name="twitter:title" content="Gerivan Costa - Building secure tools with open source">
+    <meta name="twitter:description" content="Gerivan Costa - Developer passionate about security, science, and creativity">
     <meta name="twitter:image" content="https://gerivan.me/g3.ico">
 
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
-        /* CSS Variables for consistent theming - Portuguese version */
+        /* CSS Variables for consistent theming */
         :root {
             --primary-color: #00f0ff;
             --secondary-color: #ffcc00;
@@ -2681,18 +2680,18 @@
     <div class="particles-container" id="particles"></div>
 
     <!-- Theme Switcher -->
-    <div class="theme-switcher" role="group" aria-label="Seletor de tema">
-        <div class="theme-btn theme-cyber" data-theme="cyber" title="Tema Cyber" role="button" tabindex="0" aria-pressed="false" aria-label="Tema Cyber">🔷</div>
-        <div class="theme-btn theme-light" data-theme="light" title="Tema Claro" role="button" tabindex="0" aria-pressed="false" aria-label="Tema Claro">☀️</div>
-        <div class="theme-btn theme-matrix" data-theme="matrix" title="Tema Matrix" role="button" tabindex="0" aria-pressed="false" aria-label="Tema Matrix">🟩</div>
-        <div class="theme-btn theme-christmas active" data-theme="christmas" title="Tema de Natal" role="button" tabindex="0" aria-pressed="true" aria-label="Tema de Natal">🎄</div>
+    <div class="theme-switcher" role="group" aria-label="Theme switcher">
+        <div class="theme-btn theme-cyber" data-theme="cyber" title="Cyber Theme" role="button" tabindex="0" aria-pressed="false" aria-label="Cyber Theme">🔷</div>
+        <div class="theme-btn theme-light" data-theme="light" title="Light Theme" role="button" tabindex="0" aria-pressed="false" aria-label="Light Theme">☀️</div>
+        <div class="theme-btn theme-matrix" data-theme="matrix" title="Matrix Theme" role="button" tabindex="0" aria-pressed="false" aria-label="Matrix Theme">🟩</div>
+        <div class="theme-btn theme-christmas active" data-theme="christmas" title="Christmas Theme" role="button" tabindex="0" aria-pressed="true" aria-label="Christmas Theme">🎄</div>
     </div>
 
     <!-- Install Prompt -->
     <div class="install-prompt" id="installPrompt">
-        <p>Instalar este aplicativo para melhor experiência?</p>
-        <button class="btn" id="installBtn">Instalar</button>
-        <button class="btn btn-secondary" id="dismissBtn">Dispensar</button>
+        <p>Install this app for better experience?</p>
+        <button class="btn" id="installBtn">Install</button>
+        <button class="btn btn-secondary" id="dismissBtn">Dismiss</button>
     </div>
 
     <div class="container">
@@ -2702,24 +2701,24 @@
             <!-- TV Marquee Title - UPDATED: New impactful phrase -->
             <div class="marquee-container">
                 <div class="marquee-content">
-                    A segurança das suas credenciais é uma escolha! Qual caminho você vai escolher?
+                    The security of your credentials is a choice! Which path will you choose?
                 </div>
             </div>
             
             <!-- 🎄 Christmas 2026: countdown + 12 Days of Secure Christmas -->
             <div class="xmas-panel xmas-only">
-                <div class="xmas-countdown">🎅 Contagem regressiva ao vivo</div>
+                <div class="xmas-countdown">🎅 Live countdown</div>
                 <div class="xmas-timers">
                     <div class="xmas-timer" id="xmasTimerXmas">
-                        <div class="xmas-timer-label">🎄 Natal <span class="xmas-timer-date"></span></div>
+                        <div class="xmas-timer-label">🎄 Christmas <span class="xmas-timer-date"></span></div>
                         <div class="xmas-timer-clock" role="timer" aria-live="off"></div>
                     </div>
                     <div class="xmas-timer" id="xmasTimerNY">
-                        <div class="xmas-timer-label">🎆 Ano Novo <span class="xmas-timer-date"></span></div>
+                        <div class="xmas-timer-label">🎆 New Year <span class="xmas-timer-date"></span></div>
                         <div class="xmas-timer-clock" role="timer" aria-live="off"></div>
                     </div>
                 </div>
-                <button type="button" class="xmas-gift-btn" id="xmasGiftBtn" aria-controls="xmasTip" aria-expanded="false">🎁 Abrir o presente de segurança do dia</button>
+                <button type="button" class="xmas-gift-btn" id="xmasGiftBtn" aria-controls="xmasTip" aria-expanded="false">🎁 Open today's security gift</button>
                 <div class="xmas-tip" id="xmasTip" hidden aria-live="polite"></div>
             </div>
 
@@ -2729,8 +2728,8 @@
             <!-- CORRECTION APPLIED: Link always visible on all screens -->
             <div style="text-align: center; margin-top: 20px;">
                 <div style="display: inline-block; padding: 10px 20px; background: rgba(0, 191, 255, 0.1); border-radius: 8px; border: 1px solid var(--neon-green);">
-                    <p style="margin: 0; font-size: 0.9em; color: var(--text-muted);">💡 <strong>Observação:</strong> Para a experiência interativa completa, visite | <a href="https://gerivan.me/typing-animation.html">Frases constantes</a></p>
-                    <p style="margin: 0; font-size: 0.9em; color: var(--text-muted);">🌍 <strong>Suporte de idiomas para esta página:</strong> Português (Você está aqui!) , visite | <a href="https://gerivan.me">Inglês</a></p>
+                    <p style="margin: 0; font-size: 0.9em; color: var(--text-muted);">💡 <strong>Note:</strong> For the full interactive experience, visit | <a href="https://gerivan.me/typing-animation.html">Constant phrases</a></p>
+                    <p style="margin: 0; font-size: 0.9em; color: var(--text-muted);">🌍 <strong>Language support for this page:</strong> English (You're here!) , visit | <a href="https://gerivan.me/index-pt.html">Portuguese</a></p>
                 </div>
             </div>
         </header>
@@ -2747,96 +2746,96 @@
             <img src="https://img.shields.io/badge/git-E44C30?style=flat-square&logo=git&logoColor=white" alt="Git">
             <img src="https://img.shields.io/badge/cmake-0288D1?style=flat-square&logo=cmake&logoColor=white" alt="CMake">
             <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square&logo=balance-scale&logoColor=white" alt="License">
-            <img src="https://komarev.com/ghpvc/?username=gerivanc&style=flat-square" alt="Visualizações do Perfil">
+            <img src="https://komarev.com/ghpvc/?username=gerivanc&style=flat-square" alt="Profile Views">
         </div>
 
         <!-- Typing animation project card - UPDATED: Moved 204 phrases description here -->
-        <h2>🔒Animação de digitação — Por que é incrível:</h2>
+        <h2>🔒Typing Animation — Why it's awesome:</h2>
         <div class="project-card" data-categories="web security">
-            <p style="text-align: justify;">Experimente minha <strong>animação de digitação</strong> — um módulo de conscientização sobre segurança de alto desempenho em HTML/CSS/JavaScript. Com <strong>204 frases selecionadas</strong> que desafiam suposições sobre higiene de senhas e autenticação de dois fatores (2FA), esta ferramenta transforma a educação em segurança em uma experiência visual envolvente.</p>
-            <p style="text-align: justify;">Ao combinar impacto visual com fricção comportamental, ela incentiva os usuários a repensarem suas práticas de senha antes de digitarem padrões previsíveis como "123456" novamente. Isso não é apenas estética — é uma experiência de usuário inteligente em segurança que torna seu ambiente digital mais resiliente.</p>			
-            <p style="text-align: justify;">Apresenta impacto visual com atrito comportamental, ele transforma a educação em segurança em uma experiência envolvente que incentiva os usuários a repensarem suas práticas de senhas.</p>
+            <p style="text-align: justify;">Experience my <strong>Typing Animation</strong> - a high-performance HTML/CSS/JavaScript security awareness module. Featuring <strong>204 curated phrases</strong> that challenge assumptions about password hygiene and 2FA, this tool transforms security education into an engaging visual experience.</p>
+            <p style="text-align: justify;">By combining visual impact with behavioral friction, it encourages users to rethink password practices before typing predictable patterns like "123456" again. This isn't just aesthetics—it's smart security UX that makes your digital environment more resilient.</p>			
+            <p style="text-align: justify;">It presents a visual impact combined with behavioral friction, transforming security education into an engaging experience that encourages users to rethink their password practices.</p>
             <ul>
-                <li>Destaca a segurança de senhas com um toque de humor, misturando frases em inglês e português.</li>
-                <li>Apresenta um efeito de digitação dinâmico em uma interface estilo terminal.</li>
-                <li>Combina perfeitamente com a estética neon da Matrix de Atividade do CyberSnake.</li>
-            </ul>           
+                <li>Highlights password security with a dash of humor, mixing phrases in English and Portuguese.</li>
+                <li>Features a dynamic typing effect in a terminal-style interface.</li>
+                <li>Perfectly matches the neon aesthetic of the CyberSnake Activity Matrix.</li>
+            </ul>            
             <div class="center">
-                <a href="https://gerivan.me/typing-animation.html" class="btn">📸 Assista ao vivo</a>
-                <a href="https://github.com/gerivanc/gerivanc/blob/main/docs/typing-animation.html" class="btn btn-secondary">📂 Código fonte</a>
+                <a href="https://gerivan.me/typing-animation.html" class="btn">📸 Watch it live</a>
+                <a href="https://github.com/gerivanc/gerivanc/blob/main/docs/typing-animation.html" class="btn btn-secondary">📂 Source code</a>
             </div>            
-            <p style="text-align: center; margin-top: 15px;"><em>Aprimore seus conhecimentos com as 204 frases animadas, proteja suas contas com senhas fortes, biometria e 2FA, e reveja suas práticas de segurança.</em></p>
+            <p style="text-align: center; margin-top: 15px;"><em>Enhance your knowledge with 204 animated phrases, protect your accounts with strong passwords, biometrics, and 2FA, and review your security practices.</em></p>
         </div>
 
         <!-- 🎄 Christmas 2026: Matrix "Decrypting Christmas" (embedded page) -->
-        <h2 id="matrix-christmas">🎄 Matrix — Decifrando o Natal</h2>
+        <h2 id="matrix-christmas">🎄 Matrix — Decrypting Christmas</h2>
         <div class="project-card xmas-matrix-card" data-categories="web security">
-            <p style="text-align: justify;">A clássica chuva de código da Matrix virou um <strong>processo de descriptografia</strong>: cada gota que passa sobre uma célula escondida a decifra, revelando aos poucos uma árvore de Natal feita de caracteres, com enfeites que piscam e uma estrela dourada. Enquanto isso, a mensagem <strong>FELIZ NATAL / MERRY CHRISTMAS</strong> é decifrada letra por letra até a tela exibir <strong>ACCESS GRANTED</strong>.</p>
+            <p style="text-align: justify;">The classic Matrix code rain turned into a <strong>decryption process</strong>: every drop that passes over a hidden cell decrypts it, slowly revealing a Christmas tree made of glyphs, with twinkling ornaments and a golden star. Meanwhile, the message <strong>FELIZ NATAL / MERRY CHRISTMAS</strong> is decrypted letter by letter until the screen says <strong>ACCESS GRANTED</strong>.</p>
             <div class="xmas-matrix-frame">
-                <iframe id="xmasMatrixFrame" src="https://gerivan.me/matrix.html" title="Matrix — Decifrando o Natal" loading="lazy"></iframe>
+                <iframe id="xmasMatrixFrame" src="https://gerivan.me/matrix.html" title="Matrix — Decrypting Christmas" loading="lazy"></iframe>
             </div>
             <ul>
-                <li>Passe o mouse sobre a chuva para acelerar as gotas.</li>
-                <li>Use os controles para pausar, mudar a velocidade e trocar a paleta de cores.</li>
-                <li>Respeita a configuração de movimento reduzido do seu sistema.</li>
+                <li>Move the mouse over the rain to speed up the drops.</li>
+                <li>Use the controls to pause, change speed and switch color palettes.</li>
+                <li>Respects the reduced-motion setting of your system.</li>
             </ul>
             <div class="center">
-                <a href="https://gerivan.me/matrix.html" class="btn" target="_blank" rel="noopener">🖥️ Abrir em tela cheia</a>
+                <a href="https://gerivan.me/matrix.html" class="btn" target="_blank" rel="noopener">🖥️ Open in full screen</a>
             </div>
         </div>
 
         <!-- Welcome section — standardized: same anatomy for every project -->
-        <h2 id="welcome">👋 Bem-vindo ao Meu Universo Digital</h2>
+        <h2 id="welcome">👋 Welcome to My Digital Universe</h2>
         <div class="welcome-card">
             <div class="welcome-quote">
-                <p>"Se sua segurança depende só da digital e do código por SMS, parabéns: você já perdeu para o hacker e para a tia curiosa que viu você desbloquear o celular."</p>
+                <p>"If your security relies solely on fingerprints and SMS codes, congrats — you've already lost to the hacker and the nosy aunt who watched you unlock your phone."</p>
             </div>
-            <p style="text-align: justify;">Eu sou <strong>Gerivan Costa</strong> — desenvolvedor apaixonado por <strong>segurança, ciência e criatividade</strong>. Aqui você encontrará projetos que unem inovação e propósito, sempre com foco em aprendizado contínuo e em contribuições relevantes para a comunidade de código aberto.</p>
-            <p style="text-align: justify;">Meu trabalho gira em torno de uma ideia: <strong>segurança que você pode ver, executar e auditar</strong>. Todos os projetos abaixo seguem a mesma anatomia — <em>o que é, como funciona, destaques e um jeito de experimentar agora</em> — para você encontrar a ferramenta certa em segundos. Escolha uma órbita e mergulhe:</p>
+            <p style="text-align: justify;">I'm <strong>Gerivan Costa</strong> — a developer passionate about <strong>security, science and creativity</strong>. Here you'll find projects that blend innovation with purpose, always focused on continuous learning and meaningful contributions to the open-source community.</p>
+            <p style="text-align: justify;">My work orbits one idea: <strong>security you can see, run and audit</strong>. Every project below follows the same anatomy — <em>what it is, how it works, highlights and a way to try it now</em> — so you can find the right tool in seconds. Pick an orbit and jump straight in:</p>
             <div class="pj-stats">
-                <div class="pj-stat"><strong>8</strong>projetos de código aberto</div>
-                <div class="pj-stat"><strong>4</strong>órbitas</div>
-                <div class="pj-stat"><strong>7</strong>aplicativos web no ar</div>
-                <div class="pj-stat"><strong>3</strong>linguagens: Python · C++ · JavaScript</div>
+                <div class="pj-stat"><strong>8</strong>open-source projects</div>
+                <div class="pj-stat"><strong>4</strong>orbits</div>
+                <div class="pj-stat"><strong>7</strong>live web apps</div>
+                <div class="pj-stat"><strong>3</strong>languages: Python · C++ · JavaScript</div>
             </div>
             <div class="pj-orbit">
-                <div class="pj-orbit-title">📅 Órbita · Produtividade no Dia a Dia</div>
+                <div class="pj-orbit-title">📅 Orbit · Everyday Productivity</div>
                 <div class="pj-grid">
-                    <a class="pj-tile" href="#salveai"><span class="pj-tile-new">🆕 NOVO</span><span class="pj-tile-icon" aria-hidden="true">📅</span><span class="pj-tile-name">Salve aí na sua Agenda</span><span class="pj-tile-desc">Do “marca aí” ao Google Agenda em segundos, numa folhinha que mostra o compromisso ao vivo.</span><span class="pj-tile-tags">JavaScript · PWA · 🇧🇷 PT-BR</span></a>
+                    <a class="pj-tile" href="#salveai"><span class="pj-tile-new">🆕 NEW</span><span class="pj-tile-icon" aria-hidden="true">📅</span><span class="pj-tile-name">Salve aí na sua Agenda</span><span class="pj-tile-desc">From a spoken “marca aí” to Google Calendar in seconds, on a live wall-calendar sheet.</span><span class="pj-tile-tags">JavaScript · PWA · 🇧🇷 PT-BR</span></a>
                 </div>
             </div>
             <div class="pj-orbit">
-                <div class="pj-orbit-title">🛡️ Órbita · Defesa de Domínio e E-mail</div>
+                <div class="pj-orbit-title">🛡️ Orbit · Domain & Email Defense</div>
                 <div class="pj-grid">
-                    <a class="pj-tile" href="#domain-xray"><span class="pj-tile-icon" aria-hidden="true">🛰️</span><span class="pj-tile-name">DOMAIN X-RAY · url-status</span><span class="pj-tile-desc">Um satélite pessoal que faz o raio-X de qualquer domínio e dá nota de segurança de A+ a F.</span><span class="pj-tile-tags">JavaScript · GitHub Actions</span></a>
-                    <a class="pj-tile" href="#mta-sts"><span class="pj-tile-icon" aria-hidden="true">🔐</span><span class="pj-tile-name">MTA-STS · gerivan.me</span><span class="pj-tile-desc">O porteiro invisível que obriga todo e-mail para @gerivan.me a viajar num túnel criptografado.</span><span class="pj-tile-tags">RFC 8461 · RFC 8460</span></a>
+                    <a class="pj-tile" href="#domain-xray"><span class="pj-tile-icon" aria-hidden="true">🛰️</span><span class="pj-tile-name">DOMAIN X-RAY · url-status</span><span class="pj-tile-desc">A personal satellite that X-rays any domain and grades its security from A+ to F.</span><span class="pj-tile-tags">JavaScript · GitHub Actions</span></a>
+                    <a class="pj-tile" href="#mta-sts"><span class="pj-tile-icon" aria-hidden="true">🔐</span><span class="pj-tile-name">MTA-STS · gerivan.me</span><span class="pj-tile-desc">The invisible gatekeeper that forces every email to @gerivan.me through an encrypted tunnel.</span><span class="pj-tile-tags">RFC 8461 · RFC 8460</span></a>
                 </div>
             </div>
             <div class="pj-orbit">
-                <div class="pj-orbit-title">🔑 Órbita · Laboratório de Senhas e Frases</div>
+                <div class="pj-orbit-title">🔑 Orbit · Password & Passphrase Lab</div>
                 <div class="pj-grid">
-                    <a class="pj-tile" href="#xphrase"><span class="pj-tile-icon" aria-hidden="true">🧩</span><span class="pj-tile-name">XPhrase Generation v2.0.0</span><span class="pj-tile-desc">Frases-senha com sentido em português, inglês e alemão — com entropia medida até a casa decimal.</span><span class="pj-tile-tags">Python · JavaScript · PWA</span></a>
-                    <a class="pj-tile" href="#dnapass"><span class="pj-tile-icon" aria-hidden="true">🧬</span><span class="pj-tile-name">DNAPass Password Generator</span><span class="pj-tile-desc">Senhas inspiradas em sequências de nucleotídeos do DNA, escritas em C++ moderno — únicas como cada ser vivo.</span><span class="pj-tile-tags">C++ · CMake · PWA</span></a>
-                    <a class="pj-tile" href="#entropy-web"><span class="pj-tile-icon" aria-hidden="true">🌐</span><span class="pj-tile-name">EntroPy Password Generator · Web</span><span class="pj-tile-desc">O EntroPy no navegador: 20 modos prontos, tamanho personalizado e medidor de entropia ao vivo.</span><span class="pj-tile-tags">JavaScript · Web</span></a>
-                    <a class="pj-tile" href="#entropy-cli"><span class="pj-tile-icon" aria-hidden="true">🔒</span><span class="pj-tile-name">EntroPy Password Generator · CLI</span><span class="pj-tile-desc">O projeto que deu início a tudo: gerador de senhas seguro e personalizável em Python, para o terminal.</span><span class="pj-tile-tags">Python · CLI · PyPI</span></a>
+                    <a class="pj-tile" href="#xphrase"><span class="pj-tile-icon" aria-hidden="true">🧩</span><span class="pj-tile-name">XPhrase Generation v2.0.0</span><span class="pj-tile-desc">Meaningful passphrases in Portuguese, English and German — with entropy measured to the decimal.</span><span class="pj-tile-tags">Python · JavaScript · PWA</span></a>
+                    <a class="pj-tile" href="#dnapass"><span class="pj-tile-icon" aria-hidden="true">🧬</span><span class="pj-tile-name">DNAPass Password Generator</span><span class="pj-tile-desc">Passwords inspired by DNA nucleotide sequences, written in modern C++ — unique like every living being.</span><span class="pj-tile-tags">C++ · CMake · PWA</span></a>
+                    <a class="pj-tile" href="#entropy-web"><span class="pj-tile-icon" aria-hidden="true">🌐</span><span class="pj-tile-name">EntroPy Password Generator · Web</span><span class="pj-tile-desc">EntroPy in the browser: 20 ready-made modes, custom lengths and a live entropy meter.</span><span class="pj-tile-tags">JavaScript · Web</span></a>
+                    <a class="pj-tile" href="#entropy-cli"><span class="pj-tile-icon" aria-hidden="true">🔒</span><span class="pj-tile-name">EntroPy Password Generator · CLI</span><span class="pj-tile-desc">The project that started it all: a secure, customizable Python password generator for the terminal.</span><span class="pj-tile-tags">Python · CLI · PyPI</span></a>
                 </div>
             </div>
             <div class="pj-orbit">
-                <div class="pj-orbit-title">🧠 Órbita · Visualização de IA</div>
+                <div class="pj-orbit-title">🧠 Orbit · AI Visualization</div>
                 <div class="pj-grid">
-                    <a class="pj-tile" href="#neural-network"><span class="pj-tile-icon" aria-hidden="true">🧠</span><span class="pj-tile-name">Transformers & Cyber Neural Network</span><span class="pj-tile-desc">Dois visualizadores interativos para ver uma rede neural aprendendo, ao vivo no navegador.</span><span class="pj-tile-tags">JavaScript · TensorFlow.js</span></a>
+                    <a class="pj-tile" href="#neural-network"><span class="pj-tile-icon" aria-hidden="true">🧠</span><span class="pj-tile-name">Transformers & Cyber Neural Network</span><span class="pj-tile-desc">Two interactive visualizers that let you watch a neural network learn, live in the browser.</span><span class="pj-tile-tags">JavaScript · TensorFlow.js</span></a>
                 </div>
             </div>
-            <p class="pj-outro">⭐ Se um projeto te ajudou, deixe uma estrela — isso mantém as ideias fluindo!</p>
+            <p class="pj-outro">⭐ If a project helps you, give it a star — it keeps ideas flowing!</p>
         </div>
 
         <!-- Table of Contents -->
-        <h2>📑 Índice</h2>
+        <h2>📑 Table of Contents</h2>
         <div class="toc">
             <ul>
-                <li><a href="#matrix-christmas">🎄 Matrix — Decifrando o Natal</a></li>
-                <li><a href="#welcome">👋 Bem-vindo ao Meu Universo Digital</a></li>
-                <li><a href="#featured-projects">🔐 Projetos em Destaque</a>
+                <li><a href="#matrix-christmas">🎄 Matrix — Decrypting Christmas</a></li>
+                <li><a href="#welcome">👋 Welcome to My Digital Universe</a></li>
+                <li><a href="#featured-projects">🔐 Featured Projects</a>
                     <ul class="toc-sub">
                         <li><a href="#salveai">📅 Salve aí na sua Agenda</a></li>
                         <li><a href="#domain-xray">🛰️ DOMAIN X-RAY · url-status</a></li>
@@ -2848,23 +2847,23 @@
                         <li><a href="#neural-network">🧠 Transformers & Cyber Neural Network</a></li>
                     </ul>
                 </li>
-                <li><a href="#skills">💻 Habilidades & Tecnologias</a></li>
+                <li><a href="#skills">💻 Skills & Technologies</a></li>
                 <li><a href="#cyber-interface">👾 Axon Connect</a></li>
-                <li><a href="#project-timeline">📅 Linha do Tempo do Projeto</a></li>
-                <li><a href="#terminal-session">📟 Sessão Terminal [gerivan@digital-universe:~]</a></li>
-                <li><a href="#github-stats">📊 Estatísticas do GitHub</a></li>
-                <li><a href="#profile-summary">🎯 Resumo do Perfil</a></li>
-                <li><a href="#contact">📬 Informações de Contato</a></li>
-                <li><a href="#license">📜 Licença</a></li>
-                <li><a href="#language-support">🌐 Suporte de Idiomas</a></li>
+                <li><a href="#project-timeline">📅 Project Timeline</a></li>
+                <li><a href="#terminal-session">📟 Terminal Session [gerivan@digital-universe:~]</a></li>
+                <li><a href="#github-stats">📊 GitHub Statistics</a></li>
+                <li><a href="#profile-summary">🎯 Profile Summary</a></li>
+                <li><a href="#contact">📬 Contact Information</a></li>
+                <li><a href="#license">📜 License</a></li>
+                <li><a href="#language-support">🌐 Language Support</a></li>
             </ul>
         </div>
 
         <!-- Featured projects section — standardized cards -->
-        <h2 id="featured-projects">🔐 Projetos em Destaque</h2>
-        <p class="pj-intro">Oito projetos, quatro órbitas, um só padrão: cada card mostra <strong>o que é</strong>, <strong>como funciona</strong>, os <strong>destaques</strong> e um jeito de <strong>experimentar agora</strong>.</p>
+        <h2 id="featured-projects">🔐 Featured Projects</h2>
+        <p class="pj-intro">Eight projects, four orbits, one standard: each card shows <strong>what it is</strong>, <strong>how it works</strong>, its <strong>highlights</strong> and a way to <strong>try it now</strong>.</p>
 
-        <div class="pj-orbit-divider">📅 Órbita · Produtividade no Dia a Dia</div>
+        <div class="pj-orbit-divider">📅 Orbit · Everyday Productivity</div>
 
         <!-- ═══ 📅 Salve aí na sua Agenda ═══ -->
         <div class="project-card pj-card" id="salveai" data-categories="productivity web">
@@ -2872,40 +2871,40 @@
                 <span class="pj-icon" aria-hidden="true">📅</span>
                 <div class="pj-title">
                     <h3>Salve aí na sua Agenda</h3>
-                    <p class="pj-tagline"><em>Do “marca aí” ao Google Agenda em segundos — numa folhinha de parede que mostra o compromisso enquanto você digita.</em></p>
+                    <p class="pj-tagline"><em>From a spoken “marca aí” to Google Calendar in seconds — on a wall-calendar sheet that shows the appointment while you type.</em></p>
                 </div>
-                <span class="pj-date pj-new">🆕 NOVO · Dez 2026</span>
+                <span class="pj-date pj-new">🆕 NEW · Dec 2026</span>
             </div>
-            <div class="pj-chips"><span class="pj-chip">🇧🇷 App 100% em português</span><span class="pj-chip">JavaScript puro</span><span class="pj-chip">PWA · offline</span><span class="pj-chip">Sem servidor</span><span class="pj-chip">Sem cadastro</span></div>
-            <p>Meu <strong>primeiro projeto criado exclusivamente em português do Brasil</strong>. Aqui, compromisso nasce falado — <em>“marca aí pra quinta, às duas”</em> — e se perde entre a conversa e a agenda. Este aplicativo web gratuito encurta esse caminho: você preenche o que, quando, onde e como quer ser avisado, uma <em>folhinha de parede</em> mostra o evento ao vivo e um clique leva tudo para o Google Agenda — sem precisar abrir o Google Agenda antes.</p>
-            <h4>Como funciona:</h4>
-            <div class="pj-flow"><span class="pj-step">✍️ Preencha o formulário</span> <span class="pj-arrow">→</span> <span class="pj-step">🗓️ Folhinha ao vivo</span> <span class="pj-arrow">→</span> <span class="pj-step">🔗 Link do Google Agenda</span> <span class="pj-arrow">→</span> <span class="pj-step">🔔 Avisos pela Calendar API</span> <span class="pj-arrow">→</span> <span class="pj-step">📄 .ics para qualquer agenda</span></div>
-            <h4>Destaques:</h4>
+            <div class="pj-chips"><span class="pj-chip">🇧🇷 Portuguese-only app</span><span class="pj-chip">Vanilla JavaScript</span><span class="pj-chip">PWA · offline</span><span class="pj-chip">No server</span><span class="pj-chip">No account</span></div>
+            <p>My <strong>first project built exclusively in Brazilian Portuguese</strong>. In Brazil, appointments are born spoken — <em>“marca aí pra quinta, às duas”</em> — and get lost between the conversation and the calendar. This free web app closes that gap: fill in what, when, where and how you want to be reminded, watch a live <em>folhinha</em> (the classic Brazilian tear-off wall calendar) preview the event, and send it to Google Calendar with one click — without opening Google Calendar first.</p>
+            <h4>How it works:</h4>
+            <div class="pj-flow"><span class="pj-step">✍️ Fill in the form</span> <span class="pj-arrow">→</span> <span class="pj-step">🗓️ Live wall-calendar preview</span> <span class="pj-arrow">→</span> <span class="pj-step">🔗 Google Calendar link</span> <span class="pj-arrow">→</span> <span class="pj-step">🔔 Reminders via Calendar API</span> <span class="pj-arrow">→</span> <span class="pj-step">📄 .ics for any calendar</span></div>
+            <h4>Highlights:</h4>
             <ul>
-                <li>💾 <strong>Três jeitos de salvar</strong>: link pré-preenchido do Google Agenda (sem login), “Salvar com notificações” via OAuth + Calendar API, ou arquivo <code>.ics</code> (RFC 5545) para Outlook, Apple Calendar e Thunderbird.</li>
-                <li>⏱️ <strong>Feito para ser rápido</strong>: durações de 15 min a 4 h, até 5 notificações (app ou e-mail), repetição, fuso horário com busca e horário de verão, e contagem regressiva ao vivo.</li>
-                <li>🔗 <strong>Atalhos por endereço</strong>: qualquer campo pode vir pronto na URL, ideal para compromissos que se repetem com o mesmo título, local e duração.</li>
-                <li>🛡️ <strong>Privacidade desde a concepção</strong>: sem conta, sem servidor, sem analytics, sem cookies e zero código inline sob CSP rígida; o token OAuth fica só na memória da aba, com o escopo mínimo <code>calendar.events</code>.</li>
-                <li>📲 <strong>PWA instalável</strong>: funciona offline, tema dia e noite e tipografia acessível (Atkinson Hyperlegible, contraste AA, navegação completa por teclado).</li>
+                <li>💾 <strong>Three ways to save</strong>: a pre-filled Google Calendar link (no login), “Save with notifications” via OAuth + Calendar API, or an RFC 5545 <code>.ics</code> file for Outlook, Apple Calendar and Thunderbird.</li>
+                <li>⏱️ <strong>Built for speed</strong>: quick durations (15 min to 4 h), up to 5 reminders (app or e-mail), recurrence rules, searchable time zones with daylight-saving handling and a live countdown.</li>
+                <li>🔗 <strong>Address shortcuts</strong>: any field can come pre-filled in the URL, perfect for appointments that repeat with the same title, place and duration.</li>
+                <li>🛡️ <strong>Privacy by design</strong>: no account, no server, no analytics, no cookies, zero inline code under a strict CSP; the OAuth token lives only in tab memory with the minimal <code>calendar.events</code> scope.</li>
+                <li>📲 <strong>Installable PWA</strong>: works offline, day/night theme and accessible typography (Atkinson Hyperlegible, AA contrast, full keyboard navigation).</li>
             </ul>
-            <div class="pj-sample"><span class="pj-sample-label">⌨️ Num relance</span><pre>https://salveai.gerivan.me/?titulo=Plantão&amp;local=Biblioteca&amp;hora=14:00&amp;duracao=120</pre></div>
+            <div class="pj-sample"><span class="pj-sample-label">⌨️ At a glance</span><pre>https://salveai.gerivan.me/?titulo=Plantão&amp;local=Biblioteca&amp;hora=14:00&amp;duracao=120</pre></div>
             <div class="center pj-badges">
                 <a href="https://salveai.gerivan.me/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/site-salveai.gerivan.me-FFCF3A?style=for-the-badge&amp;labelColor=0d001a" alt="salveai.gerivan.me" loading="lazy"></a>
                 <a href="https://github.com/gerivanc/salveai.gerivan.me/actions/workflows/ci.yml" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/actions/workflow/status/gerivanc/salveai.gerivan.me/ci.yml?branch=main&amp;label=CI&amp;style=for-the-badge&amp;labelColor=0d001a" alt="CI" loading="lazy"></a>
                 <a href="https://salveai.gerivan.me/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PWA-installable%20%26%20offline-E3242B?style=for-the-badge&amp;labelColor=0d001a" alt="PWA" loading="lazy"></a>
             </div>
             <div class="center">
-                <a href="https://salveai.gerivan.me/" class="btn" target="_blank" rel="noopener noreferrer">🌍 Demo ao vivo</a>
-                <a href="https://github.com/gerivanc/salveai.gerivan.me#readme" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📚 Documentação</a>
-                <a href="https://github.com/gerivanc/salveai.gerivan.me" class="btn" target="_blank" rel="noopener noreferrer">📦 Repositório</a>
-                <a href="https://github.com/gerivanc/salveai.gerivan.me/blob/main/docs/core.js" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 Ver o código</a>
+                <a href="https://salveai.gerivan.me/" class="btn" target="_blank" rel="noopener noreferrer">🌍 Live Demo</a>
+                <a href="https://github.com/gerivanc/salveai.gerivan.me#readme" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📚 Docs (PT-BR)</a>
+                <a href="https://github.com/gerivanc/salveai.gerivan.me" class="btn" target="_blank" rel="noopener noreferrer">📦 Repository</a>
+                <a href="https://github.com/gerivanc/salveai.gerivan.me/blob/main/docs/core.js" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 View the code</a>
             </div>
             <blockquote>
-                <p>"Do “marca aí” à sua agenda — antes que o compromisso se perca. 📅"</p>
+                <p>"From “marca aí” to your calendar — before the appointment gets lost. 📅"</p>
             </blockquote>
         </div>
 
-        <div class="pj-orbit-divider">🛡️ Órbita · Defesa de Domínio e E-mail</div>
+        <div class="pj-orbit-divider">🛡️ Orbit · Domain & Email Defense</div>
 
         <!-- ═══ 🛰️ DOMAIN X-RAY · url-status ═══ -->
         <div class="project-card pj-card" id="domain-xray" data-categories="security web">
@@ -2913,36 +2912,36 @@
                 <span class="pj-icon" aria-hidden="true">🛰️</span>
                 <div class="pj-title">
                     <h3>DOMAIN X-RAY · url-status</h3>
-                    <p class="pj-tagline"><em>Um satélite pessoal para qualquer domínio da Internet — sem backend, sem chaves de API, apenas o seu navegador.</em></p>
+                    <p class="pj-tagline"><em>A personal satellite for any domain on the Internet — no backend, no API keys, nothing but your browser.</em></p>
                 </div>
-                <span class="pj-date">Desde Nov 2026</span>
+                <span class="pj-date">Since Nov 2026</span>
             </div>
-            <div class="pj-chips"><span class="pj-chip">JavaScript</span><span class="pj-chip">GitHub Actions</span><span class="pj-chip">Sem backend</span><span class="pj-chip">Zero chaves de API</span><span class="pj-chip">Monitor 24/7</span></div>
-            <p>Digite qualquer domínio e pressione <strong>X-RAY</strong>: a página consulta seis estações terrestres em paralelo — <strong>DNS-over-HTTPS, registros RDAP, Team Cymru (BGP), geolocalização de IP, logs de Certificate Transparency e WebCrypto</strong> — e devolve registro, servidores, segurança de e-mail, certificados, superfície de ataque e propagação global de DNS, fechando com uma <strong>nota de segurança de A+ a F</strong> e correções prontas para copiar. Numa segunda órbita, um monitor no GitHub Actions vigia toda a frota <strong>gerivan.me</strong> a cada 15 minutos.</p>
-            <h4>Como funciona:</h4>
-            <div class="pj-flow"><span class="pj-step">💤 Standby</span> <span class="pj-arrow">→</span> <span class="pj-step">📡 Uplink</span> <span class="pj-arrow">→</span> <span class="pj-step">🛰️ Aquisição</span> <span class="pj-arrow">→</span> <span class="pj-step">🧠 Processamento</span> <span class="pj-arrow">→</span> <span class="pj-step">📶 Downlink</span></div>
-            <h4>Destaques:</h4>
+            <div class="pj-chips"><span class="pj-chip">JavaScript</span><span class="pj-chip">GitHub Actions</span><span class="pj-chip">No backend</span><span class="pj-chip">Zero API keys</span><span class="pj-chip">24/7 monitor</span></div>
+            <p>Type any domain and press <strong>X-RAY</strong>: the page interrogates six ground stations in parallel — <strong>DNS-over-HTTPS, RDAP registries, Team Cymru (BGP), IP geolocation, Certificate Transparency logs and WebCrypto</strong> — and relays back registration, servers, email security, certificates, attack surface and global DNS propagation, closing with an <strong>A+ to F security grade</strong> and copy-paste fixes. In a second orbit, a GitHub Actions monitor watches the whole <strong>gerivan.me</strong> fleet every 15 minutes.</p>
+            <h4>How it works:</h4>
+            <div class="pj-flow"><span class="pj-step">💤 Standby</span> <span class="pj-arrow">→</span> <span class="pj-step">📡 Uplink</span> <span class="pj-arrow">→</span> <span class="pj-step">🛰️ Acquisition</span> <span class="pj-arrow">→</span> <span class="pj-step">🧠 Processing</span> <span class="pj-arrow">→</span> <span class="pj-step">📶 Downlink</span></div>
+            <h4>Highlights:</h4>
             <ul>
-                <li>🛡️ <strong>Nota de segurança de A+ a F</strong> com correções de DNS prontas para copiar — a sugestão de CAA é montada a partir das CAs do próprio histórico de certificados do domínio.</li>
-                <li>✉️ <strong>Segurança de e-mail</strong>: SPF com contagem recursiva de consultas, DMARC com política herdada, DKIM em 38 seletores comuns, MTA-STS, TLS-RPT, BIMI e Null MX.</li>
-                <li>🔏 <strong>Superfície de ataque</strong>: todo hostname já publicado em Certificate Transparency, resolvido ao vivo, com CNAMEs órfãos sinalizados como possível <strong>sequestro de subdomínio</strong>.</li>
-                <li>🧬 <strong>DNA do domínio e propagação global</strong>: impressão digital SHA-256 dos registros-chave que denuncia qualquer mutação, e o mesmo registro visto de 21 cidades e 5 resolvedores públicos.</li>
-                <li>📡 <strong>Telemetria 24/7</strong>: histórico, uptime de 30 dias e alertas por e-mail via GitHub Issues — sem cookies, analytics ou contas em lugar nenhum.</li>
+                <li>🛡️ <strong>Security grade A+ to F</strong> with copy-paste DNS fixes — the CAA suggestion is built from the CAs in the domain's own certificate history.</li>
+                <li>✉️ <strong>Email security</strong>: SPF with recursive lookup count, DMARC with inherited policy, DKIM across 38 common selectors, MTA-STS, TLS-RPT, BIMI and Null MX.</li>
+                <li>🔏 <strong>Attack surface</strong>: every hostname ever published in Certificate Transparency, resolved live, with dangling CNAMEs flagged as possible <strong>subdomain takeover</strong>.</li>
+                <li>🧬 <strong>Domain DNA &amp; global propagation</strong>: a SHA-256 fingerprint of the key records that reports any mutation, plus the same record seen from 21 cities and 5 public resolvers.</li>
+                <li>📡 <strong>24/7 telemetry</strong>: history, 30-day uptime and e-mail alerts through GitHub Issues — with no cookies, analytics or accounts anywhere.</li>
             </ul>
-            <div class="pj-sample"><span class="pj-sample-label">⌨️ Num relance</span><pre>X-RAY gerivan.me  →  DNS · RDAP · BGP · GeoIP · CT · WebCrypto  →  Grade A+ (99/100)</pre></div>
+            <div class="pj-sample"><span class="pj-sample-label">⌨️ At a glance</span><pre>X-RAY gerivan.me  →  DNS · RDAP · BGP · GeoIP · CT · WebCrypto  →  Grade A+ (99/100)</pre></div>
             <div class="center pj-badges">
                 <a href="https://gerivan.me/status.html#NS/gerivan.me" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgerivanc%2Furl-status%2Fdata%2Fstatus.json&amp;query=%24.overall&amp;label=gerivan.me&amp;color=00BFFF&amp;logo=statuspage&amp;logoColor=00f0ff&amp;style=for-the-badge&amp;labelColor=0d001a" alt="gerivan.me live status" loading="lazy"></a>
                 <a href="https://gerivan.me/status.html#NS/gerivan.me" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgerivanc%2Furl-status%2Fdata%2Fstatus.json&amp;query=%24.uptime.d30&amp;suffix=%25&amp;label=uptime%2030d&amp;color=39ff14&amp;style=for-the-badge&amp;labelColor=0d001a" alt="Uptime 30d" loading="lazy"></a>
                 <a href="https://github.com/gerivanc/url-status/actions/workflows/dns-monitor.yml" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/actions/workflow/status/gerivanc/url-status/dns-monitor.yml?label=DNS%20monitor&amp;style=for-the-badge&amp;labelColor=0d001a" alt="DNS monitor" loading="lazy"></a>
             </div>
             <div class="center">
-                <a href="https://url-status.gerivan.me/" class="btn" target="_blank" rel="noopener noreferrer">🛰️ Abrir o satélite</a>
-                <a href="https://gerivan.me/status.html#NS/gerivan.me" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📡 Monitor 24/7</a>
-                <a href="https://github.com/gerivanc/url-status" class="btn" target="_blank" rel="noopener noreferrer">📦 Repositório</a>
-                <a href="https://github.com/gerivanc/url-status/blob/main/docs/index.html" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 Ver o código</a>
+                <a href="https://url-status.gerivan.me/" class="btn" target="_blank" rel="noopener noreferrer">🛰️ Open the satellite</a>
+                <a href="https://gerivan.me/status.html#NS/gerivan.me" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📡 24/7 Monitor</a>
+                <a href="https://github.com/gerivanc/url-status" class="btn" target="_blank" rel="noopener noreferrer">📦 Repository</a>
+                <a href="https://github.com/gerivanc/url-status/blob/main/docs/index.html" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 View the code</a>
             </div>
             <blockquote>
-                <p>"Em standby na órbita · desperto quando chamado · retransmitindo tudo o que ouve 🛰️"</p>
+                <p>"Standby in orbit · awake on call · relaying everything it hears 🛰️"</p>
             </blockquote>
         </div>
 
@@ -2952,40 +2951,40 @@
                 <span class="pj-icon" aria-hidden="true">🔐</span>
                 <div class="pj-title">
                     <h3>MTA-STS · gerivan.me</h3>
-                    <p class="pj-tagline"><em>O porteiro invisível que obriga todo e-mail destinado a @gerivan.me a viajar dentro de um túnel criptografado.</em></p>
+                    <p class="pj-tagline"><em>The invisible gatekeeper that forces every email headed for @gerivan.me to travel inside an encrypted tunnel.</em></p>
                 </div>
-                <span class="pj-date">Desde Nov 2026</span>
+                <span class="pj-date">Since Nov 2026</span>
             </div>
-            <div class="pj-chips"><span class="pj-chip">MTA-STS · RFC 8461</span><span class="pj-chip">TLS-RPT · RFC 8460</span><span class="pj-chip">DNS</span><span class="pj-chip">GitHub Pages</span><span class="pj-chip">Nota A+</span></div>
-            <p>O SMTP nasceu em texto puro (1982) e a criptografia STARTTLS é apenas <strong>oportunista</strong>: um atacante entre dois servidores de e-mail pode removê-la sem que nenhum dos lados perceba. Este repositório publica a <strong>política MTA-STS</strong> do domínio, que orienta os servidores de e-mail do mundo todo (Gmail, Outlook/Microsoft 365, Proton e outros) a entregar somente via <strong>TLS</strong>, somente para os servidores MX aprovados e somente com <strong>certificado válido</strong>. Quem abre o endereço no navegador vê um portal em estilo cyber que leva ao DOMAIN X-RAY.</p>
-            <h4>Como funciona:</h4>
-            <div class="pj-flow"><span class="pj-step">🔎 Descoberta via DNS</span> <span class="pj-arrow">→</span> <span class="pj-step">📥 Política via HTTPS</span> <span class="pj-arrow">→</span> <span class="pj-step">🧭 MX fixados</span> <span class="pj-arrow">→</span> <span class="pj-step">🔒 TLS + certificado válido</span> <span class="pj-arrow">→</span> <span class="pj-step">📊 Relatório TLS-RPT</span></div>
-            <h4>Destaques:</h4>
+            <div class="pj-chips"><span class="pj-chip">MTA-STS · RFC 8461</span><span class="pj-chip">TLS-RPT · RFC 8460</span><span class="pj-chip">DNS</span><span class="pj-chip">GitHub Pages</span><span class="pj-chip">Grade A+</span></div>
+            <p>SMTP was born in plain text (1982), and STARTTLS encryption is only <strong>opportunistic</strong>: an attacker between two mail servers can strip it and neither side will notice. This repository publishes the domain's <strong>MTA-STS policy</strong>, which tells mail servers around the world (Gmail, Outlook/Microsoft 365, Proton and others) to deliver only over <strong>TLS</strong>, only to the approved MX servers and only with a <strong>valid certificate</strong>. Anyone who opens the host in a browser sees a cyber-styled gateway page that leads to DOMAIN X-RAY.</p>
+            <h4>How it works:</h4>
+            <div class="pj-flow"><span class="pj-step">🔎 DNS discovery</span> <span class="pj-arrow">→</span> <span class="pj-step">📥 HTTPS policy fetch</span> <span class="pj-arrow">→</span> <span class="pj-step">🧭 MX pinned</span> <span class="pj-arrow">→</span> <span class="pj-step">🔒 TLS + valid certificate</span> <span class="pj-arrow">→</span> <span class="pj-step">📊 TLS-RPT report</span></div>
+            <h4>Highlights:</h4>
             <ul>
-                <li>📜 <strong>Política MTA-STS (RFC 8461)</strong>: <code>STSv1</code> com os servidores MX da Proton fixados, servida em <code>/.well-known/mta-sts.txt</code> (atualmente em modo <code>testing</code>).</li>
-                <li>☠️ <strong>Bloqueia o downgrade do STARTTLS</strong>: impede ataques de intermediário, a volta ao texto puro e a entrega a servidores MX falsos.</li>
-                <li>📊 <strong>TLS-RPT (RFC 8460)</strong>: relatórios diários em JSON sobre sessões criptografadas e falhas tornam a passagem para <code>enforce</code> uma decisão baseada em evidências.</li>
-                <li>🏰 <strong>Pilha completa de defesa de e-mail</strong>: SPF <code>-all</code>, DKIM, DMARC <code>p=reject</code>, MTA-STS, TLS-RPT, DNSSEC e CAA restrito à Let's Encrypt.</li>
-                <li>📈 <strong>Da nota C para A+</strong>: o passo final que levou o gerivan.me de 70/100 para 99/100 no DOMAIN X-RAY.</li>
+                <li>📜 <strong>MTA-STS policy (RFC 8461)</strong>: <code>STSv1</code> with the Proton MX servers pinned, served at <code>/.well-known/mta-sts.txt</code> (currently in <code>testing</code> mode).</li>
+                <li>☠️ <strong>Stops STARTTLS downgrade</strong>: blocks man-in-the-middle attacks, plain-text fallback and delivery to rogue MX servers.</li>
+                <li>📊 <strong>TLS-RPT (RFC 8460)</strong>: daily JSON reports on encrypted sessions and failures turn the move to <code>enforce</code> into an evidence-based decision.</li>
+                <li>🏰 <strong>Complete email defense stack</strong>: SPF <code>-all</code>, DKIM, DMARC <code>p=reject</code>, MTA-STS, TLS-RPT, DNSSEC and CAA restricted to Let's Encrypt.</li>
+                <li>📈 <strong>From grade C to A+</strong>: the final step that took gerivan.me from 70/100 to 99/100 in DOMAIN X-RAY.</li>
             </ul>
-            <div class="pj-sample"><span class="pj-sample-label">⌨️ Num relance</span><pre>version: STSv1 · mode: testing · mx: mail.protonmail.ch · mx: mailsec.protonmail.ch</pre></div>
+            <div class="pj-sample"><span class="pj-sample-label">⌨️ At a glance</span><pre>version: STSv1 · mode: testing · mx: mail.protonmail.ch · mx: mailsec.protonmail.ch</pre></div>
             <div class="center pj-badges">
                 <a href="https://datatracker.ietf.org/doc/html/rfc8461" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Protocol-MTA--STS%20(RFC%208461)-00ffff?style=for-the-badge&amp;labelColor=0d001a" alt="MTA-STS RFC 8461" loading="lazy"></a>
                 <a href="https://datatracker.ietf.org/doc/html/rfc8460" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Reporting-TLS--RPT%20(RFC%208460)-ffcc00?style=for-the-badge&amp;labelColor=0d001a" alt="TLS-RPT RFC 8460" loading="lazy"></a>
                 <a href="https://url-status.gerivan.me/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Domain%20X--Ray-A%2B%20·%2099%2F100-00ff9d?style=for-the-badge&amp;labelColor=0d001a" alt="Domain X-Ray A+ 99/100" loading="lazy"></a>
             </div>
             <div class="center">
-                <a href="https://mta-sts.gerivan.me/" class="btn" target="_blank" rel="noopener noreferrer">🔐 Abrir o portal</a>
-                <a href="https://mta-sts.gerivan.me/.well-known/mta-sts.txt" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📜 Política ao vivo</a>
-                <a href="https://github.com/gerivanc/mta-sts.gerivan.me" class="btn" target="_blank" rel="noopener noreferrer">📦 Repositório</a>
-                <a href="https://github.com/gerivanc/mta-sts.gerivan.me/blob/main/docs/.well-known/mta-sts.txt" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 Ver o código</a>
+                <a href="https://mta-sts.gerivan.me/" class="btn" target="_blank" rel="noopener noreferrer">🔐 Open the gateway</a>
+                <a href="https://mta-sts.gerivan.me/.well-known/mta-sts.txt" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📜 Live policy</a>
+                <a href="https://github.com/gerivanc/mta-sts.gerivan.me" class="btn" target="_blank" rel="noopener noreferrer">📦 Repository</a>
+                <a href="https://github.com/gerivanc/mta-sts.gerivan.me/blob/main/docs/.well-known/mta-sts.txt" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 View the code</a>
             </div>
             <blockquote>
-                <p>"Protegido por MTA-STS e TLS-RPT 🔐"</p>
+                <p>"Secured by MTA-STS & TLS-RPT 🔐"</p>
             </blockquote>
         </div>
 
-        <div class="pj-orbit-divider">🔑 Órbita · Laboratório de Senhas e Frases</div>
+        <div class="pj-orbit-divider">🔑 Orbit · Password & Passphrase Lab</div>
 
         <!-- ═══ 🧩 XPhrase Generation v2.0.0 ═══ -->
         <div class="project-card pj-card" id="xphrase" data-categories="security python web">
@@ -2993,23 +2992,23 @@
                 <span class="pj-icon" aria-hidden="true">🧩</span>
                 <div class="pj-title">
                     <h3>XPhrase Generation v2.0.0</h3>
-                    <p class="pj-tagline"><em>Fácil de lembrar para você, aleatória para todo o resto — frases reais com gramática de verdade em português, inglês e alemão, com entropia medida até a casa decimal.</em></p>
+                    <p class="pj-tagline"><em>Memorable to you, random to everyone else — real sentences with real grammar in Portuguese, English and German, with an entropy you can measure to the decimal.</em></p>
                 </div>
-                <span class="pj-date">Desde Nov 2025</span>
+                <span class="pj-date">Since Nov 2025</span>
             </div>
-            <div class="pj-chips"><span class="pj-chip">CLI em Python</span><span class="pj-chip">JavaScript</span><span class="pj-chip">PWA · offline</span><span class="pj-chip">CSPRNG</span><span class="pj-chip">🇧🇷 🇬🇧 🇩🇪</span></div>
-            <p>Em vez de colar palavras aleatórias, o XPhrase combina <strong>18 modelos semânticos</strong> com uma gramática de regras para cada idioma — concordância de gênero e número, contrações, casos do alemão, ordem V2 e verbos separáveis — e produz <strong>109.953 frases com sentido por idioma</strong>. Cada frase é sorteada por um <strong>gerador criptograficamente seguro</strong> e tem <strong>entropia exata</strong>, seja na CLI em Python, seja no aplicativo web instalável.</p>
-            <h4>Como funciona:</h4>
-            <div class="pj-flow"><span class="pj-step">🎲 CSPRNG</span> <span class="pj-arrow">→</span> <span class="pj-step">🧩 Modelo semântico</span> <span class="pj-arrow">→</span> <span class="pj-step">🗣️ Gramática PT · EN · DE</span> <span class="pj-arrow">→</span> <span class="pj-step">🔐 Estilo</span> <span class="pj-arrow">→</span> <span class="pj-step">📐 Entropia exata</span></div>
-            <h4>Destaques:</h4>
+            <div class="pj-chips"><span class="pj-chip">Python CLI</span><span class="pj-chip">JavaScript</span><span class="pj-chip">PWA · offline</span><span class="pj-chip">CSPRNG</span><span class="pj-chip">🇧🇷 🇬🇧 🇩🇪</span></div>
+            <p>Instead of gluing random words together, XPhrase combines <strong>18 semantic frames</strong> with a rule-based grammar for each language — gender and number agreement, contractions, German cases, V2 word order and separable verbs — producing <strong>109,953 meaningful sentences per language</strong>. Every sentence is drawn by a <strong>cryptographically secure RNG</strong> and its entropy is <strong>exact</strong>, whether you use the Python CLI or the installable web app.</p>
+            <h4>How it works:</h4>
+            <div class="pj-flow"><span class="pj-step">🎲 CSPRNG</span> <span class="pj-arrow">→</span> <span class="pj-step">🧩 Semantic frame</span> <span class="pj-arrow">→</span> <span class="pj-step">🗣️ Grammar PT · EN · DE</span> <span class="pj-arrow">→</span> <span class="pj-step">🔐 Style</span> <span class="pj-arrow">→</span> <span class="pj-step">📐 Exact entropy</span></div>
+            <h4>Highlights:</h4>
             <ul>
-                <li>🗣️ <strong>Gramática real em três idiomas</strong>: concordância, posição do adjetivo, contrações (<em>do/da, ao/à</em>), casos do alemão (<em>des Internets, zur Weisheit</em>) e ordem V2.</li>
-                <li>📐 <strong>Entropia exata</strong>: 16,75 bits por frase e mais de 80 bits no estilo XPhrase (até 278 bits); <code>--entropy</code> mostra os bits e estimativas de tempo de quebra.</li>
-                <li>🔁 <strong>A mesma ideia em três idiomas</strong> de uma vez com <code>--translate</code>, além de menu interativo.</li>
-                <li>📲 <strong>PWA instalável, 100% offline</strong>: nenhuma frase sai do aparelho, e o motor em JavaScript gera frases idênticas byte a byte.</li>
-                <li>✅ <strong>Verificado</strong>: 30 testes unitários e checagem automática de paridade Python ↔ JavaScript no CI.</li>
+                <li>🗣️ <strong>Real grammar in three languages</strong>: agreement, adjective position, contractions (<em>do/da, ao/à</em>), German cases (<em>des Internets, zur Weisheit</em>) and V2 word order.</li>
+                <li>📐 <strong>Exact entropy</strong>: 16.75 bits per sentence and 80+ bits in XPhrase style (up to 278 bits); <code>--entropy</code> shows bits and crack-time estimates.</li>
+                <li>🔁 <strong>Same idea in three languages</strong> at once with <code>--translate</code>, plus an interactive menu.</li>
+                <li>📲 <strong>Installable PWA, 100% offline</strong>: no phrase ever leaves the device, and the JavaScript engine produces byte-identical sentences.</li>
+                <li>✅ <strong>Verified</strong>: 30 unit tests and an automatic Python ↔ JavaScript parity check in CI.</li>
             </ul>
-            <div class="pj-sample"><span class="pj-sample-label">⌨️ Num relance</span><pre>PT  Toda grande descoberta começa com uma pergunta.
+            <div class="pj-sample"><span class="pj-sample-label">⌨️ At a glance</span><pre>PT  Toda grande descoberta começa com uma pergunta.
 EN  Every great discovery begins with a question.
 DE  Jede große Entdeckung beginnt mit einer Frage.</pre></div>
             <div class="center pj-badges">
@@ -3018,13 +3017,13 @@ DE  Jede große Entdeckung beginnt mit einer Frage.</pre></div>
                 <a href="https://github.com/gerivanc/xphrase/blob/main/XPHRASECALCULATION.md" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/entropy-16.75%20bits%20%2F%20sentence-00ffff?style=for-the-badge&amp;labelColor=0d001a" alt="Entropy" loading="lazy"></a>
             </div>
             <div class="center">
-                <a href="https://xphrase.gerivan.me/xphrase.html" class="btn" target="_blank" rel="noopener noreferrer">📲 Demo · Instalar o app</a>
-                <a href="https://xphrase.gerivan.me/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📚 Documentação interativa</a>
-                <a href="https://github.com/gerivanc/xphrase" class="btn" target="_blank" rel="noopener noreferrer">📦 Repositório</a>
-                <a href="https://github.com/gerivanc/xphrase/blob/main/src/xphrase/grammar.py" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 Ver o código</a>
+                <a href="https://xphrase.gerivan.me/xphrase.html" class="btn" target="_blank" rel="noopener noreferrer">📲 Live Demo · Install</a>
+                <a href="https://xphrase.gerivan.me/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📚 Interactive Docs</a>
+                <a href="https://github.com/gerivanc/xphrase" class="btn" target="_blank" rel="noopener noreferrer">📦 Repository</a>
+                <a href="https://github.com/gerivanc/xphrase/blob/main/src/xphrase/grammar.py" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 View the code</a>
             </div>
             <blockquote>
-                <p>"Fácil de lembrar para você · aleatória para todo o resto 🧩"</p>
+                <p>"Memorable to you · random to everyone else 🧩"</p>
             </blockquote>
         </div>
 
@@ -3034,23 +3033,23 @@ DE  Jede große Entdeckung beginnt mit einer Frage.</pre></div>
                 <span class="pj-icon" aria-hidden="true">🧬</span>
                 <div class="pj-title">
                     <h3>DNAPass Password Generator</h3>
-                    <p class="pj-tagline"><em>Assim como cada sequência de DNA é única para cada ser vivo, cada senha do DNAPass é exclusiva.</em></p>
+                    <p class="pj-tagline"><em>Just as every DNA sequence is unique to each living being, every DNAPass password is one of a kind.</em></p>
                 </div>
-                <span class="pj-date">Desde Jul 2025</span>
+                <span class="pj-date">Since Jul 2025</span>
             </div>
-            <div class="pj-chips"><span class="pj-chip">C++ moderno</span><span class="pj-chip">CMake · g++ · Clang</span><span class="pj-chip">CLI</span><span class="pj-chip">PWA · offline</span><span class="pj-chip">Sem dependências</span></div>
-            <p>Escrito em <strong>C++ moderno</strong> e inspirado em <strong>sequências de nucleotídeos do DNA</strong>, o DNAPass cria senhas de alta entropia de <strong>8 a 128 caracteres</strong> a partir de conjuntos primários e secundários de sequências de DNA, com cada decisão aleatória vinda do <strong>CSPRNG</strong> do sistema operacional. Está disponível como ferramenta de linha de comando sem dependências e como aplicativo web instalável que gera as senhas localmente com a Web Crypto API — unindo biologia e segurança digital.</p>
-            <h4>Como funciona:</h4>
-            <div class="pj-flow"><span class="pj-step">🧬 Conjuntos de DNA</span> <span class="pj-arrow">→</span> <span class="pj-step">🎲 CSPRNG do sistema</span> <span class="pj-arrow">→</span> <span class="pj-step">🔀 Variações tipo DNA</span> <span class="pj-arrow">→</span> <span class="pj-step">✅ Regras de composição</span> <span class="pj-arrow">→</span> <span class="pj-step">🔐 Senha exclusiva</span></div>
-            <h4>Destaques:</h4>
+            <div class="pj-chips"><span class="pj-chip">Modern C++</span><span class="pj-chip">CMake · g++ · Clang</span><span class="pj-chip">CLI</span><span class="pj-chip">PWA · offline</span><span class="pj-chip">No dependencies</span></div>
+            <p>Written in <strong>modern C++</strong> and inspired by <strong>DNA nucleotide sequences</strong>, DNAPass builds high-entropy passwords from <strong>8 to 128 characters</strong> out of primary and secondary DNA sequence sets, with every random decision taken from the operating system's <strong>CSPRNG</strong>. It ships as a dependency-free command-line tool and as an installable web app that generates passwords locally with the Web Crypto API — bridging biology and digital security.</p>
+            <h4>How it works:</h4>
+            <div class="pj-flow"><span class="pj-step">🧬 DNA sequence sets</span> <span class="pj-arrow">→</span> <span class="pj-step">🎲 OS CSPRNG</span> <span class="pj-arrow">→</span> <span class="pj-step">🔀 DNA-like variations</span> <span class="pj-arrow">→</span> <span class="pj-step">✅ Composition rules</span> <span class="pj-arrow">→</span> <span class="pj-step">🔐 Unique password</span></div>
+            <h4>Highlights:</h4>
             <ul>
-                <li>🎲 <strong>Aleatoriedade de nível de sistema</strong>: <code>BCryptGenRandom</code> no Windows, <code>getentropy()</code> no Linux/macOS/BSD e <code>crypto.getRandomValues()</code> na web.</li>
-                <li>✅ <strong>Composição garantida</strong>: no mínimo 4 caracteres especiais, 2–3 dígitos, 10% de maiúsculas e 1 minúscula, assegurados por construção e cobertos por testes automatizados.</li>
-                <li>🎛️ <strong>Controle total</strong>: de 8 a 128 caracteres e cada classe de caractere pode ser desligada (<code>--no-uppercase</code>, <code>--no-digits</code>…), no modo interativo, por pipe ou por opções.</li>
-                <li>📲 <strong>PWA instalável</strong>: banner de instalação bilíngue, funciona offline e as senhas nunca saem do navegador.</li>
-                <li>📦 <strong>Zero dependências externas</strong>: apenas a biblioteca padrão do C++ e a fonte aleatória do sistema, compilado com CMake, g++ ou Clang.</li>
+                <li>🎲 <strong>OS-grade randomness</strong>: <code>BCryptGenRandom</code> on Windows, <code>getentropy()</code> on Linux/macOS/BSD and <code>crypto.getRandomValues()</code> on the web.</li>
+                <li>✅ <strong>Guaranteed composition</strong>: at least 4 special characters, 2–3 digits, 10% uppercase and 1 lowercase, enforced by construction and covered by automated tests.</li>
+                <li>🎛️ <strong>Full control</strong>: 8–128 characters and every character class can be switched off (<code>--no-uppercase</code>, <code>--no-digits</code>…), interactive, piped or by options.</li>
+                <li>📲 <strong>Installable PWA</strong>: bilingual install banner, works offline and passwords never leave the browser.</li>
+                <li>📦 <strong>Zero external dependencies</strong>: only the C++ standard library and the OS random source, built with CMake, g++ or Clang.</li>
             </ul>
-            <div class="pj-sample"><span class="pj-sample-label">⌨️ Num relance</span><pre>$ ./dnapass_generator --length 45
+            <div class="pj-sample"><span class="pj-sample-label">⌨️ At a glance</span><pre>$ ./dnapass_generator --length 45
 $ ./dnapass_generator -l 32 --no-special</pre></div>
             <div class="center pj-badges">
                 <a href="https://github.com/gerivanc/dnapass-password-generator" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/C%2B%2B-modern-00599C?logo=c%2B%2B&amp;logoColor=white&amp;style=for-the-badge&amp;labelColor=0d001a" alt="Modern C++" loading="lazy"></a>
@@ -3058,13 +3057,13 @@ $ ./dnapass_generator -l 32 --no-special</pre></div>
                 <a href="https://dnapass.gerivan.me/dnapass.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PWA-offline%20ready-ffcc00?style=for-the-badge&amp;labelColor=0d001a" alt="PWA offline ready" loading="lazy"></a>
             </div>
             <div class="center">
-                <a href="https://dnapass.gerivan.me/dnapass.html" class="btn" target="_blank" rel="noopener noreferrer">🌍 Demo ao vivo</a>
-                <a href="https://dnapass.gerivan.me/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📚 Documentação interativa</a>
-                <a href="https://github.com/gerivanc/dnapass-password-generator" class="btn" target="_blank" rel="noopener noreferrer">📦 Repositório</a>
-                <a href="https://github.com/gerivanc/dnapass-password-generator/blob/main/dnapass_password_generator/dnapass_generator.cpp" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 Ver o código</a>
+                <a href="https://dnapass.gerivan.me/dnapass.html" class="btn" target="_blank" rel="noopener noreferrer">🌍 Live Demo</a>
+                <a href="https://dnapass.gerivan.me/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📚 Interactive Docs</a>
+                <a href="https://github.com/gerivanc/dnapass-password-generator" class="btn" target="_blank" rel="noopener noreferrer">📦 Repository</a>
+                <a href="https://github.com/gerivanc/dnapass-password-generator/blob/main/dnapass_password_generator/dnapass_generator.cpp" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 View the code</a>
             </div>
             <blockquote>
-                <p>"Onde a biologia encontra a cibersegurança — e a inovação começa. 🧬"</p>
+                <p>"Where biology meets cybersecurity — and innovation begins. 🧬"</p>
             </blockquote>
         </div>
 
@@ -3074,35 +3073,35 @@ $ ./dnapass_generator -l 32 --no-special</pre></div>
                 <span class="pj-icon" aria-hidden="true">🌐</span>
                 <div class="pj-title">
                     <h3>EntroPy Password Generator · Web</h3>
-                    <p class="pj-tagline"><em>Todo o poder do EntroPy no seu navegador — 20 modos prontos e medidor de entropia ao vivo, em qualquer aparelho.</em></p>
+                    <p class="pj-tagline"><em>The full power of EntroPy in your browser — 20 ready-made modes and a live entropy meter, on any device.</em></p>
                 </div>
-                <span class="pj-date">Desde Ago 2025</span>
+                <span class="pj-date">Since Aug 2025</span>
             </div>
-            <div class="pj-chips"><span class="pj-chip">JavaScript</span><span class="pj-chip">Web responsiva</span><span class="pj-chip">No próprio navegador</span><span class="pj-chip">Proton e NIST</span><span class="pj-chip">GitHub Pages</span></div>
-            <p>A edição para navegador do <strong>EntroPy Password Generator</strong>. Ela mantém todas as regras de segurança do projeto original em Python numa interface intuitiva e responsiva: senhas de <strong>15 a 128 caracteres</strong> com entropia entre <strong>97,62 e 833,00 bits</strong> — acima do mínimo de 75 bits recomendado pela Proton e alinhadas às boas práticas criptográficas do <strong>NIST SP 800-63B e SP 800-132</strong>.</p>
-            <h4>Como funciona:</h4>
-            <div class="pj-flow"><span class="pj-step">⚙️ Escolha um modo</span> <span class="pj-arrow">→</span> <span class="pj-step">🎲 Geração segura</span> <span class="pj-arrow">→</span> <span class="pj-step">📐 Entropia em bits</span> <span class="pj-arrow">→</span> <span class="pj-step">🚦 Veredito de força</span> <span class="pj-arrow">→</span> <span class="pj-step">📋 Copiar</span></div>
-            <h4>Destaques:</h4>
+            <div class="pj-chips"><span class="pj-chip">JavaScript</span><span class="pj-chip">Responsive web</span><span class="pj-chip">Client-side</span><span class="pj-chip">Proton & NIST</span><span class="pj-chip">GitHub Pages</span></div>
+            <p>The browser edition of the <strong>EntroPy Password Generator</strong>. It keeps every security rule of the original Python project inside an intuitive, responsive interface: passwords from <strong>15 to 128 characters</strong> with entropies between <strong>97.62 and 833.00 bits</strong> — above the 75-bit minimum recommended by Proton and aligned with the cryptographic best practices of <strong>NIST SP 800-63B and SP 800-132</strong>.</p>
+            <h4>How it works:</h4>
+            <div class="pj-flow"><span class="pj-step">⚙️ Pick a mode</span> <span class="pj-arrow">→</span> <span class="pj-step">🎲 Secure generation</span> <span class="pj-arrow">→</span> <span class="pj-step">📐 Entropy in bits</span> <span class="pj-arrow">→</span> <span class="pj-step">🚦 Strength verdict</span> <span class="pj-arrow">→</span> <span class="pj-step">📋 Copy</span></div>
+            <h4>Highlights:</h4>
             <ul>
-                <li>🧩 <strong>Bloco I (modos 1–10)</strong>: 24 caracteres fixos, incluindo caracteres ambíguos para máxima entropia.</li>
-                <li>🌀 <strong>Bloco II (modos 11–20)</strong>: de 15 a 128 caracteres, sem caracteres ambíguos para melhor leitura.</li>
-                <li>⚙️ <strong>Bloco III (personalizado)</strong>: escolha qualquer tamanho de 15 a 128 e os conjuntos de caracteres que precisar.</li>
-                <li>📐 <strong>Entropia em tempo real</strong>: indicador visual de força e alertas de segurança abaixo de 75 bits.</li>
-                <li>⚡ <strong>Instantâneo e responsivo</strong>: geração no próprio navegador, igual no computador e no celular.</li>
+                <li>🧩 <strong>Block I (modes 1–10)</strong>: fixed 24 characters, including ambiguous characters for maximum entropy.</li>
+                <li>🌀 <strong>Block II (modes 11–20)</strong>: 15 to 128 characters, without ambiguous characters for better readability.</li>
+                <li>⚙️ <strong>Block III (custom)</strong>: choose any length from 15 to 128 and the character sets you need.</li>
+                <li>📐 <strong>Real-time entropy</strong>: visual strength indicator and security warnings below 75 bits.</li>
+                <li>⚡ <strong>Instant and responsive</strong>: client-side generation that works the same on desktop and mobile.</li>
             </ul>
-            <div class="pj-sample"><span class="pj-sample-label">⌨️ Num relance</span><pre>Mode 20 · 128 characters · no ambiguous characters → 833.00 bits of entropy</pre></div>
+            <div class="pj-sample"><span class="pj-sample-label">⌨️ At a glance</span><pre>Mode 20 · 128 characters · no ambiguous characters → 833.00 bits of entropy</pre></div>
             <div class="center pj-badges">
                 <a href="https://entropy.gerivan.me/entropyweb.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/modes-20%20%2B%20custom-00ffff?style=for-the-badge&amp;labelColor=0d001a" alt="20 modes plus custom" loading="lazy"></a>
                 <a href="https://proton.me/blog/what-is-password-entropy" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/entropy-97.62%E2%86%92833%20bits-39ff14?style=for-the-badge&amp;labelColor=0d001a" alt="Entropy 97.62 to 833 bits" loading="lazy"></a>
                 <a href="https://entropy.gerivan.me/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/hosted-GitHub%20Pages-2088FF?logo=github&amp;logoColor=white&amp;style=for-the-badge&amp;labelColor=0d001a" alt="Hosted on GitHub Pages" loading="lazy"></a>
             </div>
             <div class="center">
-                <a href="https://entropy.gerivan.me/entropyweb.html" class="btn" target="_blank" rel="noopener noreferrer">🌍 Demo ao vivo</a>
-                <a href="https://entropy.gerivan.me/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📚 Documentação interativa</a>
-                <a href="https://github.com/gerivanc/entropy-password-web" class="btn" target="_blank" rel="noopener noreferrer">📦 Repositório</a>
+                <a href="https://entropy.gerivan.me/entropyweb.html" class="btn" target="_blank" rel="noopener noreferrer">🌍 Live Demo</a>
+                <a href="https://entropy.gerivan.me/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📚 Interactive Docs</a>
+                <a href="https://github.com/gerivanc/entropy-password-web" class="btn" target="_blank" rel="noopener noreferrer">📦 Repository</a>
             </div>
             <blockquote>
-                <p>"Segurança de senhas de nível corporativo, agora no seu navegador. 🌐"</p>
+                <p>"Enterprise-grade password security, now in your browser. 🌐"</p>
             </blockquote>
         </div>
 
@@ -3112,23 +3111,23 @@ $ ./dnapass_generator -l 32 --no-special</pre></div>
                 <span class="pj-icon" aria-hidden="true">🔒</span>
                 <div class="pj-title">
                     <h3>EntroPy Password Generator · CLI</h3>
-                    <p class="pj-tagline"><em>Um gerador de senhas seguro e personalizável escrito em Python — direto do seu terminal Linux ou Windows.</em></p>
+                    <p class="pj-tagline"><em>A secure and customizable password generator written in Python — straight from your Linux or Windows terminal.</em></p>
                 </div>
-                <span class="pj-date">Desde Abr 2025</span>
+                <span class="pj-date">Since Apr 2025</span>
             </div>
-            <div class="pj-chips"><span class="pj-chip">Python</span><span class="pj-chip">CLI</span><span class="pj-chip">PyPI</span><span class="pj-chip">Linux · Windows</span><span class="pj-chip">Proton e NIST</span></div>
-            <p><strong>O projeto que deu início a tudo.</strong> Uma ferramenta de linha de comando que gera senhas fortes com conjuntos de caracteres configuráveis e calcula a entropia de cada uma para avaliar a força: <strong>mais de 20 modos</strong> de <strong>15 a 128 caracteres</strong>, com entropia entre <strong>97,62 e 833,00 bits</strong> — acima do mínimo de 75 bits da Proton e alinhada ao <strong>NIST SP 800-63B e SP 800-132</strong>. Instalável pelo PyPI com um único comando.</p>
-            <h4>Como funciona:</h4>
-            <div class="pj-flow"><span class="pj-step">📦 pip install</span> <span class="pj-arrow">→</span> <span class="pj-step">⌨️ --mode / --length</span> <span class="pj-arrow">→</span> <span class="pj-step">🎲 Módulo secrets</span> <span class="pj-arrow">→</span> <span class="pj-step">📐 Entropia em bits</span> <span class="pj-arrow">→</span> <span class="pj-step">⚠️ Alerta abaixo de 75 bits</span></div>
-            <h4>Destaques:</h4>
+            <div class="pj-chips"><span class="pj-chip">Python</span><span class="pj-chip">CLI</span><span class="pj-chip">PyPI</span><span class="pj-chip">Linux · Windows</span><span class="pj-chip">Proton & NIST</span></div>
+            <p><strong>The project that started it all.</strong> A command-line tool that generates strong passwords with configurable character sets and calculates the entropy of each one to evaluate its strength: <strong>20+ modes</strong> from <strong>15 to 128 characters</strong>, with entropies between <strong>97.62 and 833.00 bits</strong> — beyond Proton's 75-bit minimum and aligned with <strong>NIST SP 800-63B and SP 800-132</strong>. Installable from PyPI in one command.</p>
+            <h4>How it works:</h4>
+            <div class="pj-flow"><span class="pj-step">📦 pip install</span> <span class="pj-arrow">→</span> <span class="pj-step">⌨️ --mode / --length</span> <span class="pj-arrow">→</span> <span class="pj-step">🎲 secrets module</span> <span class="pj-arrow">→</span> <span class="pj-step">📐 Entropy in bits</span> <span class="pj-arrow">→</span> <span class="pj-step">⚠️ Alert below 75 bits</span></div>
+            <h4>Highlights:</h4>
             <ul>
-                <li>🔒 <strong>Criptograficamente seguro</strong>: toda senha vem do módulo <code>secrets</code> do Python.</li>
-                <li>🧩 <strong>20 modos prontos + configuração livre</strong>: <code>--length 15–128</code>, <code>--no-uppercase</code>, <code>--no-digits</code>, <code>--no-special</code>, <code>--with-ambiguous</code>.</li>
-                <li>📐 <strong>Entropia para cada senha</strong>, com alerta e dicas de melhoria sempre que fica abaixo de 75 bits.</li>
-                <li>👓 <strong>Opção de legibilidade</strong>: exclui caracteres visualmente ambíguos como <code>I</code>, <code>l</code>, <code>O</code> e <code>0</code>.</li>
-                <li>🖥️ <strong>Linux e Windows</strong>: publicado no PyPI, com guia passo a passo para quem usa Windows.</li>
+                <li>🔒 <strong>Cryptographically secure</strong>: every password comes from Python's <code>secrets</code> module.</li>
+                <li>🧩 <strong>20 predefined modes + custom setup</strong>: <code>--length 15–128</code>, <code>--no-uppercase</code>, <code>--no-digits</code>, <code>--no-special</code>, <code>--with-ambiguous</code>.</li>
+                <li>📐 <strong>Entropy for every password</strong>, with a warning and improvement tips whenever it falls below 75 bits.</li>
+                <li>👓 <strong>Readability option</strong>: exclude visually ambiguous characters such as <code>I</code>, <code>l</code>, <code>O</code> and <code>0</code>.</li>
+                <li>🖥️ <strong>Linux and Windows</strong>: published on PyPI, with a step-by-step guide for Windows users.</li>
             </ul>
-            <div class="pj-sample"><span class="pj-sample-label">⌨️ Num relance</span><pre>$ pip install entropy-password-generator
+            <div class="pj-sample"><span class="pj-sample-label">⌨️ At a glance</span><pre>$ pip install entropy-password-generator
 $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div>
             <div class="center pj-badges">
                 <a href="https://pypi.org/project/entropy-password-generator/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/pypi/v/entropy-password-generator?label=PyPI&amp;logo=pypi&amp;logoColor=white&amp;style=for-the-badge&amp;labelColor=0d001a" alt="PyPI" loading="lazy"></a>
@@ -3136,17 +3135,17 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 <a href="https://github.com/gerivanc/entropy-password-generator/blob/main/PASSWORDENTROPYCALCULATION.md" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/entropy-Proton%20%26%20NIST-239120?style=for-the-badge&amp;labelColor=0d001a" alt="Proton and NIST compliant" loading="lazy"></a>
             </div>
             <div class="center">
-                <a href="https://pypi.org/project/entropy-password-generator/" class="btn" target="_blank" rel="noopener noreferrer">📥 Instalar pelo PyPI</a>
-                <a href="https://github.com/gerivanc/entropy-password-generator/blob/main/GETTING_STARTED_WINDOWS.md" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📚 Guia para Windows</a>
-                <a href="https://github.com/gerivanc/entropy-password-generator" class="btn" target="_blank" rel="noopener noreferrer">📦 Repositório</a>
-                <a href="https://github.com/gerivanc/entropy-password-generator/blob/main/entropy_password_generator/password_generator.py" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 Ver o código</a>
+                <a href="https://pypi.org/project/entropy-password-generator/" class="btn" target="_blank" rel="noopener noreferrer">📥 Install from PyPI</a>
+                <a href="https://github.com/gerivanc/entropy-password-generator/blob/main/GETTING_STARTED_WINDOWS.md" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📚 Windows Guide</a>
+                <a href="https://github.com/gerivanc/entropy-password-generator" class="btn" target="_blank" rel="noopener noreferrer">📦 Repository</a>
+                <a href="https://github.com/gerivanc/entropy-password-generator/blob/main/entropy_password_generator/password_generator.py" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💾 View the code</a>
             </div>
             <blockquote>
-                <p>"Segurança não é só um recurso — é o alicerce. 🔒"</p>
+                <p>"Security isn't just a feature — it's the foundation. 🔒"</p>
             </blockquote>
         </div>
 
-        <div class="pj-orbit-divider">🧠 Órbita · Visualização de IA</div>
+        <div class="pj-orbit-divider">🧠 Orbit · AI Visualization</div>
 
         <!-- ═══ 🧠 Transformers & Cyber Neural Network ═══ -->
         <div class="project-card pj-card" id="neural-network" data-categories="ai web">
@@ -3154,52 +3153,52 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 <span class="pj-icon" aria-hidden="true">🧠</span>
                 <div class="pj-title">
                     <h3>Transformers & Cyber Neural Network</h3>
-                    <p class="pj-tagline"><em>Veja a inteligência nascer — dois visualizadores interativos que transformam redes neurais em algo que você pode ver, tocar e treinar.</em></p>
+                    <p class="pj-tagline"><em>See intelligence being born — two interactive visualizers that turn neural networks into something you can watch, touch and train.</em></p>
                 </div>
-                <span class="pj-date">Desde Out 2025</span>
+                <span class="pj-date">Since Oct 2025</span>
             </div>
-            <div class="pj-chips"><span class="pj-chip">JavaScript</span><span class="pj-chip">TensorFlow.js</span><span class="pj-chip">WebGL 2.0</span><span class="pj-chip">Educação em IA</span><span class="pj-chip">Sem instalação</span></div>
-            <p>Um laboratório de IA em modo duplo que roda inteiramente no navegador. O <strong>🧠 visualizador Transformers</strong> implementa a arquitetura apresentada em <em>“Attention Is All You Need”</em> (Vaswani et al., 2017) — a base do BERT e do GPT — com treinamento real em TensorFlow.js. A <strong>🤖 Cyber Neural Network</strong> é uma visão artística, guiada por física, dos princípios do Perceptron Multicamadas, inspirada no <em>AIive</em> (Lyu, Li e Wang, 2021). Experimente o minivisualizador aqui mesmo:</p>
+            <div class="pj-chips"><span class="pj-chip">JavaScript</span><span class="pj-chip">TensorFlow.js</span><span class="pj-chip">WebGL 2.0</span><span class="pj-chip">AI education</span><span class="pj-chip">No install</span></div>
+            <p>A dual-mode AI lab that runs entirely in the browser. The <strong>🧠 Transformers visualizer</strong> implements the architecture introduced in <em>“Attention Is All You Need”</em> (Vaswani et al., 2017) — the foundation of BERT and GPT — with real training in TensorFlow.js. The <strong>🤖 Cyber Neural Network</strong> is an artistic, physics-driven view of Multi-Layer Perceptron principles, inspired by <em>AIive</em> (Lyu, Li &amp; Wang, 2021). Try the mini visualizer right here:</p>
             <div class="neural-network" id="neuralNetwork">
                 <!-- Neural network will be generated by JavaScript -->
             </div>
             <div class="center">
-                <button class="btn" id="startTraining">Iniciar Visualização de Treinamento</button>
-                <button class="btn btn-secondary" id="resetNetwork">Reiniciar Rede</button>
+                <button class="btn" id="startTraining">Start Training Visualization</button>
+                <button class="btn btn-secondary" id="resetNetwork">Reset Network</button>
             </div>
-            <h4>Como funciona:</h4>
-            <div class="pj-flow"><span class="pj-step">🔤 Tokens</span> <span class="pj-arrow">→</span> <span class="pj-step">📍 Codificação posicional</span> <span class="pj-arrow">→</span> <span class="pj-step">🎯 Atenção multi-cabeça</span> <span class="pj-arrow">→</span> <span class="pj-step">🔁 Ida e volta (backprop)</span> <span class="pj-arrow">→</span> <span class="pj-step">📊 Embeddings em 2D</span></div>
-            <h4>Destaques:</h4>
+            <h4>How it works:</h4>
+            <div class="pj-flow"><span class="pj-step">🔤 Tokens</span> <span class="pj-arrow">→</span> <span class="pj-step">📍 Positional encoding</span> <span class="pj-arrow">→</span> <span class="pj-step">🎯 Multi-head attention</span> <span class="pj-arrow">→</span> <span class="pj-step">🔁 Forward / backward pass</span> <span class="pj-arrow">→</span> <span class="pj-step">📊 2D embeddings</span></div>
+            <h4>Highlights:</h4>
             <ul>
-                <li>🎯 <strong>Treinamento real no navegador</strong>: atenção por produto escalar, codificação posicional e fluxo de gradientes com TensorFlow.js.</li>
-                <li>🔍 <strong>Duas arquiteturas</strong>: somente decodificador (estilo GPT) e codificador-decodificador (estilo T5), lado a lado.</li>
-                <li>📊 <strong>Veja a atenção</strong>: mapas de atenção multi-cabeça coloridos e projeção ao vivo dos embeddings em 2D.</li>
-                <li>🤖 <strong>Cyber Neural Network</strong>: motor de física com repulsão entre nós, amostragem de Poisson, particionamento espacial e brilho em várias camadas.</li>
-                <li>📚 <strong>Metodologia aberta</strong>: a matemática dos dois visualizadores está documentada passo a passo no repositório.</li>
+                <li>🎯 <strong>Real training in the browser</strong>: scaled dot-product attention, positional encoding and gradient flow powered by TensorFlow.js.</li>
+                <li>🔍 <strong>Two architectures</strong>: GPT-style decoder-only versus T5-style encoder-decoder, side by side.</li>
+                <li>📊 <strong>See the attention</strong>: color-coded multi-head attention maps and a live 2D projection of the embeddings.</li>
+                <li>🤖 <strong>Cyber Neural Network</strong>: physics engine with node repulsion, Poisson-disc sampling, spatial partitioning and multi-layer glow.</li>
+                <li>📚 <strong>Open methodology</strong>: the math behind both visualizers is documented step by step in the repository.</li>
             </ul>
-            <div class="pj-sample"><span class="pj-sample-label">⌨️ Num relance</span><pre>Attention(Q, K, V) = softmax( Q·Kᵀ / √dₖ ) · V</pre></div>
+            <div class="pj-sample"><span class="pj-sample-label">⌨️ At a glance</span><pre>Attention(Q, K, V) = softmax( Q·Kᵀ / √dₖ ) · V</pre></div>
             <div class="center pj-badges">
                 <a href="https://transformers.gerivan.me/transformers.html" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/TensorFlow.js-in%20the%20browser-FF6F00?logo=tensorflow&amp;logoColor=white&amp;style=for-the-badge&amp;labelColor=0d001a" alt="TensorFlow.js" loading="lazy"></a>
                 <a href="https://github.com/gerivanc/transformers/blob/main/Transformers_Calculation_Methodology.md" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/architectures-GPT%20·%20T5-00ffff?style=for-the-badge&amp;labelColor=0d001a" alt="GPT and T5 architectures" loading="lazy"></a>
                 <a href="https://github.com/gerivanc/transformers/blob/main/Neural_Calculation_Methodology.md" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/methodology-documented-ff00aa?style=for-the-badge&amp;labelColor=0d001a" alt="Documented methodology" loading="lazy"></a>
             </div>
             <div class="center">
-                <a href="https://transformers.gerivan.me/transformers.html" class="btn" target="_blank" rel="noopener noreferrer">🧠 Demo · Transformers</a>
-                <a href="https://transformers.gerivan.me/neural.html" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">🤖 Demo · Cyber Neural</a>
-                <a href="https://transformers.gerivan.me/" class="btn" target="_blank" rel="noopener noreferrer">📚 Documentação interativa</a>
-                <a href="https://github.com/gerivanc/transformers" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📦 Repositório</a>
+                <a href="https://transformers.gerivan.me/transformers.html" class="btn" target="_blank" rel="noopener noreferrer">🧠 Live Demo · Transformers</a>
+                <a href="https://transformers.gerivan.me/neural.html" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">🤖 Live Demo · Cyber Neural</a>
+                <a href="https://transformers.gerivan.me/" class="btn" target="_blank" rel="noopener noreferrer">📚 Interactive Docs</a>
+                <a href="https://github.com/gerivanc/transformers" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">📦 Repository</a>
             </div>
             <blockquote>
-                <p>"Visualizar redes neurais não é só entender a IA — é ver a inteligência nascer. 🧠"</p>
+                <p>"Visualizing neural networks isn't just about understanding AI — it's about seeing intelligence being born. 🧠"</p>
             </blockquote>
         </div>
 
         <!-- Skills & Technologies Section -->
-        <h2 id="skills">💻 Habilidades & Tecnologias</h2>
+        <h2 id="skills">💻 Skills & Technologies</h2>
         <div class="skills-container">
             <div class="skill-item">
                 <div class="skill-name">
-                    <span>Desenvolvimento Python</span>
+                    <span>Python Development</span>
                     <span id="python-skill">25%</span>
                 </div>
                 <div class="skill-bar">
@@ -3208,7 +3207,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
             </div>            
             <div class="skill-item">
                 <div class="skill-name">
-                    <span>Segurança Web</span>
+                    <span>Web Security</span>
                     <span id="security-skill">20%</span>
                 </div>
                 <div class="skill-bar">
@@ -3226,16 +3225,16 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
             </div>            
             <div class="skill-item">
                 <div class="skill-name">
-                    <span>Administração Linux</span>
+                    <span>Linux Administration</span>
                     <span id="linux-skill">20%</span>
                 </div>
                 <div class="skill-bar">
                     <div class="skill-progress" data-width="20"></div>
                 </div>
-            </div>            
+            </div>           
             <div class="skill-item">
                 <div class="skill-name">
-                    <span>Programação C++</span>
+                    <span>C++ Programming</span>
                     <span id="cpp-skill">15%</span>
                 </div>
                 <div class="skill-bar">
@@ -3244,91 +3243,91 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
             </div>
         </div>
 
-		<!-- Cyber Neural Interface Section -->
-		<h2 id="cyber-interface">👾 Axon Connect</h2>
-		<div class="cyber-interface-section">
-			<h3>CONEXÃO DE ONDAS CEREBRAIS</h3>			
-			<div class="cyber-container">
-				<!-- Main Display -->
-				<div class="cyber-display">
-					<!-- Binary Rain -->
-					<div class="binary-rain" id="binaryRain"></div>					
-					<!-- Connection Nodes -->
-					<div class="connection-nodes">
-						<div class="node" id="node1"></div>
-						<div class="node" id="node2"></div>
-						<div class="node" id="node3"></div>
-						<div class="node" id="node4"></div>
-						<div class="node" id="node5"></div>
-						<div class="node" id="node6"></div>
-					</div>					
-					<!-- Data Streams -->
-					<div class="data-streams" id="dataStreams"></div>					
-					<!-- Hologram -->
-					<div class="hologram-container">
-						<div class="hologram-circle">
-							<div class="hologram-core"></div>
-							<div class="hologram-ring ring-1"></div>
-							<div class="hologram-ring ring-2"></div>
-							<div class="hologram-ring ring-3"></div>
-						</div>
-						<div class="hologram-text" id="hologramText">INICIALIZANDO A CONEXÃO NEURAL</div>
-					</div>					
-					<!-- Scrambled Words -->
-					<div class="scrambled-words">
-						<div class="word-container">
-							<div class="scrambled-word" id="scrambledWord1">SEGURANÇA</div>
-							<div class="scrambled-word" id="scrambledWord2">REDE NEURAL</div>
-							<div class="scrambled-word" id="scrambledWord3">REDE</div>
-						</div>
-					</div>
-				</div>
-				
-				<!-- Control Panel -->
-				<div class="control-panel">
-					<div class="panel-header">
-						<h3>ATIVAÇÃO DOS CONTROLES</h3>
-						<div class="status-indicators">
-							<div class="panel-status-indicator" id="statusPower"></div>
-							<div class="panel-status-indicator" id="statusData"></div>
-							<div class="panel-status-indicator" id="statusLink"></div>
-						</div>
-					</div>					
-					<div class="panel-controls">
-						<button class="cyber-btn" id="btnActivate">ATIVAR INTERFACE</button>
-						<button class="cyber-btn" id="btnScramble">DADOS EMBARALHADOS</button>
-						<button class="cyber-btn" id="btnReset">RESTAURAR SISTEMA</button>
-					</div>					
-					<div class="panel-metrics">
-						<div class="metric">
-							<div class="metric-label">ATIVIDADE NEURAL</div>
-							<div class="metric-bar">
-								<div class="metric-fill" id="metricActivity" style="width: 0%"></div>
-							</div>
-							<div class="metric-value" id="metricActivityValue">0%</div>
-						</div>						
-						<div class="metric">
-							<div class="metric-label">FLUXO DE DADOS</div>
-							<div class="metric-bar">
-								<div class="metric-fill" id="metricDataFlow" style="width: 0%"></div>
-							</div>
-							<div class="metric-value" id="metricDataFlowValue">0%</div>
-						</div>						
-						<div class="metric">
-							<div class="metric-label">ESTABILIDADE DA CONEXÃO</div>
-							<div class="metric-bar">
-								<div class="metric-fill" id="metricConnection" style="width: 0%"></div>
-							</div>
-							<div class="metric-value" id="metricConnectionValue">0%</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
+        <!-- Cyber Neural Interface Section -->
+        <h2 id="cyber-interface">👾 Axon Connect</h2>
+        <div class="cyber-interface-section">
+            <h3>BRAIN WAVE CONNECT</h3>			
+            <div class="cyber-container">
+                <!-- Main Display -->
+                <div class="cyber-display">
+                    <!-- Binary Rain -->
+                    <div class="binary-rain" id="binaryRain"></div>					
+                    <!-- Connection Nodes -->
+                    <div class="connection-nodes">
+                        <div class="node" id="node1"></div>
+                        <div class="node" id="node2"></div>
+                        <div class="node" id="node3"></div>
+                        <div class="node" id="node4"></div>
+                        <div class="node" id="node5"></div>
+                        <div class="node" id="node6"></div>
+                    </div>					
+                    <!-- Data Streams -->
+                    <div class="data-streams" id="dataStreams"></div>					
+                    <!-- Hologram -->
+                    <div class="hologram-container">
+                        <div class="hologram-circle">
+                            <div class="hologram-core"></div>
+                            <div class="hologram-ring ring-1"></div>
+                            <div class="hologram-ring ring-2"></div>
+                            <div class="hologram-ring ring-3"></div>
+                        </div>
+                        <div class="hologram-text" id="hologramText">INITIALIZING NEURAL LINK</div>
+                    </div>					
+                    <!-- Scrambled Words -->
+                    <div class="scrambled-words">
+                        <div class="word-container">
+                            <div class="scrambled-word" id="scrambledWord1">SECURITY</div>
+                            <div class="scrambled-word" id="scrambledWord2">NEURAL</div>
+                            <div class="scrambled-word" id="scrambledWord3">NETWORK</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Control Panel -->
+                <div class="control-panel">
+                    <div class="panel-header">
+                        <h3>ACTIVATION OF CONTROLS</h3>
+                        <div class="status-indicators">
+                            <div class="panel-status-indicator" id="statusPower"></div>
+                            <div class="panel-status-indicator" id="statusData"></div>
+                            <div class="panel-status-indicator" id="statusLink"></div>
+                        </div>
+                    </div>					
+                    <div class="panel-controls">
+                        <button class="cyber-btn" id="btnActivate">ACTIVATE INTERFACE</button>
+                        <button class="cyber-btn" id="btnScramble">SCRAMBLE DATA</button>
+                        <button class="cyber-btn" id="btnReset">SYSTEM RESET</button>
+                    </div>					
+                    <div class="panel-metrics">
+                        <div class="metric">
+                            <div class="metric-label">NEURAL ACTIVITY</div>
+                            <div class="metric-bar">
+                                <div class="metric-fill" id="metricActivity" style="width: 0%"></div>
+                            </div>
+                            <div class="metric-value" id="metricActivityValue">0%</div>
+                        </div>						
+                        <div class="metric">
+                            <div class="metric-label">DATA FLOW</div>
+                            <div class="metric-bar">
+                                <div class="metric-fill" id="metricDataFlow" style="width: 0%"></div>
+                            </div>
+                            <div class="metric-value" id="metricDataFlowValue">0%</div>
+                        </div>						
+                        <div class="metric">
+                            <div class="metric-label">CONNECTION STABILITY</div>
+                            <div class="metric-bar">
+                                <div class="metric-fill" id="metricConnection" style="width: 0%"></div>
+                            </div>
+                            <div class="metric-value" id="metricConnectionValue">0%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
 
         <!-- ====== NEW TIMELINE DESIGN ====== -->
         <div class="timeline-section">
-            <h2 id="project-timeline">📅 Linha do Tempo do Projeto</h2>
+            <h2 id="project-timeline">📅 Project Timeline</h2>
             
             <!-- Desktop: Horizontal Carousel -->
             <div class="timeline-carousel" id="timelineCarousel">
@@ -3358,11 +3357,11 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
         </div>
 
         <!-- Terminal with updated title -->
-        <h2 id="terminal-session">📟 Sessão Terminal [gerivan@digital-universe:~]</h2>       
+        <h2 id="terminal-session">📟 Terminal Session [gerivan@digital-universe:~]</h2>       
         <!-- Interactive Terminal -->
         <div class="terminal">
             <div class="terminal-header">
-                <div class="terminal-title">📟 Sessão Terminal [gerivan@digital-universe:~]</div>
+                <div class="terminal-title">📟 Terminal Session [gerivan@digital-universe:~]</div>
                 <div class="terminal-controls">
                     <div class="terminal-control control-close"></div>
                     <div class="terminal-control control-minimize"></div>
@@ -3407,59 +3406,59 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
         <!-- Animated Stats Dashboard -->
         <div class="system-status">
             <div class="status-item">
-                <div class="status-indicator security-matrix" data-status="autenticação não é opcional"></div>
-                <div class="status-text">Matrix de Segurança: <span class="status-value">AUTENTICAÇÃO NÃO É OPCIONAL</span></div>
+                <div class="status-indicator security-matrix" data-status="authentication is not optional"></div>
+                <div class="status-text">Security Matrix: <span class="status-value">AUTHENTICATION IS NOT OPTIONAL</span></div>
                 <div class="status-pulse"></div>
             </div>
             <div class="status-item">
-                <div class="status-indicator machine-intelligence" data-status="autenticação preditiva ativa"></div>
-                <div class="status-text">Inteligência de Máquina: <span class="status-value">AUTENTICAÇÃO PREDITIVA ATIVA</span></div>
+                <div class="status-indicator machine-intelligence" data-status="active predictive authentication"></div>
+                <div class="status-text">Machine Intelligence: <span class="status-value">ACTIVE PREDICTIVE AUTHENTICATION</span></div>
                 <div class="status-pulse"></div>
             </div>
             <div class="status-item">
-                <div class="status-indicator armor-encryption" data-status="armadura não é negociável"></div>
-                <div class="status-text">Criptografia: <span class="status-value">ARMADURA NÃO É NEGOCIÁVEL</span></div>
+                <div class="status-indicator armor-encryption" data-status="armor is non-negotiable"></div>
+                <div class="status-text">Encryption: <span class="status-value">ARMOR IS NON-NEGOTIABLE</span></div>
                 <div class="status-pulse"></div>
             </div>
             <div class="status-item">
-                <div class="status-indicator code-quality" data-status="cada linha importa"></div>
-                <div class="status-text">Qualidade do Código: <span class="status-value">CADA LINHA IMPORTA</span></div>
+                <div class="status-indicator code-quality" data-status="every line matters"></div>
+                <div class="status-text">Code Quality: <span class="status-value">EVERY LINE MATTERS</span></div>
                 <div class="status-pulse"></div>
             </div>
             <div class="status-item">
-                <div class="status-indicator activity-monitor" data-status="tudo está sendo gravado, armazenado e monitorado"></div>
-                <div class="status-text">Monitor de Atividade: <span class="status-value">TUDO ESTÁ SENDO GRAVADO, MONITORADO E ARMAZENADO</span></div>
+                <div class="status-indicator activity-monitor" data-status="everything is being recorded, stored and monitored"></div>
+                <div class="status-text">Activity-Monitor: <span class="status-value">EVERYTHING IS BEING RECORDED, MONITORED AND STORED</span></div>
                 <div class="status-pulse"></div>
             </div>			
             <div class="status-item">
-                <div class="status-indicator data-stream" data-status="fluxo visível, risco real"></div>
-                <div class="status-text">Fluxo de Dados: <span class="status-value">FLUXO VISÍVEL, RISCO REAL</span></div>
+                <div class="status-indicator data-stream" data-status="visible flow, real risk"></div>
+                <div class="status-text">Data Stream: <span class="status-value">VISIBLE FLOW, REAL RISK</span></div>
                 <div class="status-pulse"></div>
             </div>			
         </div>
 
         <!-- GitHub Statistics section -->
-        <h2 id="github-stats">📊 Estatísticas do GitHub</h2>
-        <p>Gráficos destacando minha atividade recente, sequência de contribuições e engajamento com projetos de código aberto.</p>
+        <h2 id="github-stats">📊 GitHub Statistics</h2>
+        <p>Graphs highlighting my recent activity, contribution streak, and engagement with open source projects.</p>
         <div class="center">
-            <img width="90%" alt="Gráfico de atividade recente no GitHub de Gerivan"
+            <img width="90%" alt="Gerivan's recent GitHub activity graph"
                  data-src="https://github-readme-activity-graph.vercel.app/graph?username=gerivanc&theme=rogue&bg_color=transparent&color=4CAF50&line=4CAF50&point=EE0000&hide_border=true"
                  loading="lazy"
                  class="github-stats-img">
             <noscript>
-                <img width="90%" alt="Gráfico de atividade recente no GitHub de Gerivan"
+                <img width="90%" alt="Gerivan's recent GitHub activity graph"
                      src="https://github-readme-activity-graph.vercel.app/graph?username=gerivanc&theme=rogue&bg_color=transparent&color=4CAF50&line=4CAF50&point=EE0000&hide_border=true"
                      class="github-stats-img">
             </noscript>
         </div>
         <div class="center">
             <div class="streak-container">
-                <img alt="Estatísticas de sequência do GitHub de Gerivan"
+                <img alt="Gerivan's GitHub streak stats"
                      data-src="https://streak-stats.demolab.com/?user=gerivanc&theme=dark&hide_border=true"
                      loading="lazy"
                      class="github-stats-img streak-img">
                 <noscript>
-                    <img alt="Estatísticas de sequência do GitHub de Gerivan"
+                    <img alt="Gerivan's GitHub streak stats"
                          src="https://streak-stats.demolab.com/?user=gerivanc&theme=dark&hide_border=true"
                          class="github-stats-img streak-img">
                 </noscript>
@@ -3467,48 +3466,48 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
         </div>
 
         <!-- Profile summary section -->
-        <h2 id="profile-summary">🎯 Resumo do Perfil</h2>
-        <p>Um instantâneo da minha atividade e contribuições no GitHub, mostrando meu compromisso com programação e projetos de código aberto.</p>
+        <h2 id="profile-summary">🎯 Profile Summary</h2>
+        <p>A snapshot of my GitHub activity and contributions, showing my commitment to coding and open source projects.</p>
         <div class="center">
-            <img width="90%" alt="Detalhes do Perfil" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gerivanc&theme=github_dark"/>
+            <img width="90%" alt="Profile Details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gerivanc&theme=github_dark"/>
         </div>
         <div class="stats-grid">
             <div>
-                <img alt="Estatísticas" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gerivanc&theme=github_dark"/>
+                <img alt="Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gerivanc&theme=github_dark"/>
             </div>
             <div>
-                <img alt="Tempo Produtivo" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gerivanc&utcOffset=10&theme=github_dark"/>
+                <img alt="Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gerivanc&utcOffset=10&theme=github_dark"/>
             </div>
         </div>
 
         <!-- Contact information section - Improved formatting -->
-        <h2 id="contact">📬 Informações de Contato</h2>        
+        <h2 id="contact">📬 Contact Information</h2>        
         <div class="contact-info">
-            <h3>Contato:</h3>
+            <h3>Contact:</h3>
             <ul>
                 <li>🐙 <strong>GitHub:</strong> <a href="https://github.com/gerivanc">github.com/gerivanc</a></li>
                 <li>📫 <strong>Email:</strong> ask@gerivan.me</li>
-                <li>🌍 <strong>Localização:</strong> Brasil</li>
+                <li>🌍 <strong>Location:</strong> Brazil</li>
             </ul>           
-            <h3>Foco Profissional:</h3>
+            <h3>Professional Focus:</h3>
             <ul>
-                <li>🧠 <strong>Aberto para colaborações e projetos de pesquisa</strong></li>
-                <li>🔒 <strong>Criação e desenvolvimento focado em segurança.</strong></li>
-                <li>🌐 <strong>Ativo em contribuições para a comunidade de código aberto</strong></li>
+                <li>🧠 <strong>Open to collaborations and research projects</strong></li>
+                <li>🔒 <strong>Creation and development focused on security.</strong></li>
+                <li>🌐 <strong>Active in open source community contributions</strong></li>
             </ul>            
             <div style="margin-top: 20px; text-align: center;">
-                <a href="mailto:ask@gerivan.me" class="btn">Enviar Email</a>
-                <a href="https://github.com/gerivanc" class="btn btn-secondary">Perfil GitHub</a>
-                <a href="https://github.com/gerivanc?tab=repositories" class="btn btn-secondary">Repositórios</a>
+                <a href="mailto:ask@gerivan.me" class="btn">Send Email</a>
+                <a href="https://github.com/gerivanc" class="btn btn-secondary">GitHub Profile</a>
+                <a href="https://github.com/gerivanc?tab=repositories" class="btn btn-secondary">Repositories</a>
             </div>
         </div>
 
         <!-- License information -->
-        <h2 id="license">📜 Licença</h2>
-        <p>Este repositório está licenciado sob a <a href="https://github.com/gerivanc/gerivanc/blob/main/LICENSE.md">Licença MIT</a>.</p>
+        <h2 id="license">📜 License</h2>
+        <p>This repository is licensed under the <a href="https://github.com/gerivanc/gerivanc/blob/main/LICENSE.md">MIT License</a>.</p>
 
         <!-- Language support section -->
-        <h2 id="language-support">🌐 Suporte de Idiomas</h2>
+        <h2 id="language-support">🌐 Language Support</h2>
         <div style="
             display: flex;
             justify-content: center;
@@ -3538,11 +3537,11 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                "
                onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(211, 47, 47, 0.2)';"
                onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 12px rgba(0, 0, 0, 0.1)';">
-                <span style="margin-right: 10px; font-size: 1.4em;">🇧🇷</span> 
-                <span>Português — Você está aqui!</span>
+                <span style="margin-right: 10px; font-size: 1.4em;">🇺🇸</span> 
+                <span>English — You are here!</span>
             </a>
             
-            <a href="https://gerivan.me" 
+            <a href="https://gerivan.me/index-pt.html" 
                class="language-btn"
                style="
                     padding: 12px 24px;
@@ -3564,8 +3563,8 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                "
                onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 6px 20px rgba(211, 47, 47, 0.2)';"
                onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 12px rgba(0, 0, 0, 0.1)';">
-                <span style="margin-right: 10px; font-size: 1.4em;">🇺🇸</span> 
-                <span>Versão em Inglês</span>
+                <span style="margin-right: 10px; font-size: 1.4em;">🇧🇷</span> 
+                <span>Portuguese Version</span>
             </a>
         </div>
 
@@ -3587,11 +3586,11 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 font-size: 1.2em;
                 font-weight: 500;
                 text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
-            ">"Não é sobre quantas linhas você escreve. É sobre o impacto que elas fazem quando executadas."</p>
+            ">"It's not about how many lines you write. It's about the impact they make when executed."</p>
         </div>
 
        <!-- ================================================================
-             Standardized Site Footer · v2026.11 · Portuguese language
+             Standardized Site Footer · v2026.11 · English language
              - CSS-only hover/focus (no inline JS event handlers)
              - Theme overrides ([data-theme] .footer-btn) still apply
              ================================================================ -->
@@ -3653,32 +3652,32 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
         </style>
 
         <footer class="site-footer">
-            <nav class="site-footer-nav" aria-label="Informações legais e do site">
+            <nav class="site-footer-nav" aria-label="Legal and site information">
                 <a href="https://gerivan.me/privacy.html" class="footer-btn">
-                    <span aria-hidden="true">🔒</span> Política de Privacidade
+                    <span aria-hidden="true">🔒</span> Privacy Policy
                 </a>
                 <a href="https://gerivan.me/terms.html" class="footer-btn">
-                    <span aria-hidden="true">📄</span> Termos de Uso
+                    <span aria-hidden="true">📄</span> Terms of Use
                 </a>
                 <a href="https://gerivan.me/code-of-conduct.html" class="footer-btn">
-                    <span aria-hidden="true">🤝</span> Código de Conduta
+                    <span aria-hidden="true">🤝</span> Code of Conduct
                 </a>
-                <a href="https://gerivan.me/status.html#NS/gerivan.me" class="footer-btn" target="_blank" rel="noopener noreferrer" aria-label="Status do Site (abre em nova aba)">
-                    <span aria-hidden="true">🟢</span> Status do Site <span class="fb-ext" aria-hidden="true">↗</span>
+                <a href="https://gerivan.me/status.html#NS/gerivan.me" class="footer-btn" target="_blank" rel="noopener noreferrer" aria-label="Site Status (opens in a new tab)">
+                    <span aria-hidden="true">🟢</span> Site Status <span class="fb-ext" aria-hidden="true">↗</span>
                 </a>
             </nav>
 
-            <!-- Copyright footer - Portuguese language -->
+            <!-- Copyright footer - English language -->
             <div class="center" id="finishing-section">
                 <p><strong>Copyright © 2025-2026 Gerivan Costa dos Santos</strong></p>
-                <p class="xmas-only"><strong>🎄 Feliz Natal e um Ano Novo próspero e seguro! 🎅</strong></p>
-                <p><strong>Todos os direitos reservados</strong></p>
+                <p class="xmas-only"><strong>🎄 Merry Christmas and a secure, happy New Year! 🎅</strong></p>
+                <p><strong>All rights reserved</strong></p>
             </div>
         </footer>
     </div>
 
     <!-- Mobile Floating Button -->
-    <button class="floating-btn-mobile" id="floatingBtnMobile" aria-label="Ação principal">
+    <button class="floating-btn-mobile" id="floatingBtnMobile" aria-label="Main action">
         <span class="fab-icon">⚡</span>
     </button>
 
@@ -3686,19 +3685,19 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
     <div class="fab-menu-mobile" id="fabMenuMobile">
         <button class="fab-action-mobile" data-action="scroll-top">
             <span>⬆️</span>
-            <span class="action-label">Topo</span>
+            <span class="action-label">Top</span>
         </button>
         <button class="fab-action-mobile" data-action="theme-switch">
             <span>🎨</span>
-            <span class="action-label">Tema</span>
+            <span class="action-label">Theme</span>
         </button>
         <button class="fab-action-mobile" data-action="contact">
             <span>📧</span>
-            <span class="action-label">Contato</span>
+            <span class="action-label">Contact</span>
         </button>
         <button class="fab-action-mobile" data-action="scroll-finishing">
             <span>⬇️</span>
-            <span class="action-label">Final</span>
+            <span class="action-label">Finishing</span>
         </button>
     </div>
 
@@ -3706,65 +3705,65 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
         // ====== TIMELINE DATA ======
         const timelineData = [
             {
-                date: "Abril 2025 - Presente",
+                date: "April 2025 - Present",
                 title: "EntroPy Password Generator · CLI",
-                description: "O projeto que deu início a tudo: gerador de senhas em Python para o terminal, com mais de 20 modos, 15 a 128 caracteres e entropia de 97,62 a 833,00 bits, publicado no PyPI.",
+                description: "The project that started it all: a Python CLI password generator with 20+ modes, 15–128 characters and entropy from 97.62 to 833.00 bits, published on PyPI.",
                 link: "https://github.com/gerivanc/entropy-password-generator",
                 icon: "🔒"
             },
             {
-                date: "Julho 2025 - Presente",
+                date: "July 2025 - Present",
                 title: "GitHub Profile & Digital Universe",
-                description: "Portfólio pessoal apresentando projetos de segurança, contribuições de código aberto e jornada do desenvolvedor.",
+                description: "Personal portfolio showcasing security projects, open-source contributions, and developer journey.",
                 link: "https://github.com/gerivanc",
                 icon: "🌌"
             },
             {
-                date: "Julho 2025 - Presente",
+                date: "July 2025 - Present",
                 title: "DNAPass Password Generator",
-                description: "Gerador de senhas em C++ moderno inspirado em sequências de nucleotídeos do DNA: 8 a 128 caracteres, CSPRNG do sistema, composição garantida e PWA instalável offline.",
+                description: "Modern C++ password generator inspired by DNA nucleotide sequences: 8–128 characters, OS-level CSPRNG, guaranteed composition and an installable offline PWA.",
                 link: "https://github.com/gerivanc/dnapass-password-generator",
                 icon: "🧬"
             },
             {
-                date: "Agosto 2025 - Presente",
+                date: "August 2025 - Present",
                 title: "EntroPy Password Generator · Web",
-                description: "Edição para navegador do gerador de senhas com entropia: 20 modos mais configuração personalizada, entropia em tempo real e interface responsiva para qualquer aparelho.",
+                description: "Browser edition of the entropy password generator: 20 modes plus custom configuration, real-time entropy and a responsive interface for any device.",
                 link: "https://github.com/gerivanc/entropy-password-web",
                 icon: "🌐"
             },
             {
-                date: "Outubro 2025 - Presente",
+                date: "October 2025 - Present",
                 title: "Transformers & Cyber Neural Network",
-                description: "Laboratório interativo de IA no navegador: um Transformer real treinado com TensorFlow.js e uma Cyber Neural Network guiada por física que tornam o aprendizado de máquina visível.",
+                description: "Interactive AI lab in the browser: a real Transformer trained with TensorFlow.js and a physics-driven Cyber Neural Network that make machine learning visible.",
                 link: "https://github.com/gerivanc/transformers",
                 icon: "🧠"
             },
             {
-                date: "Novembro 2025 - Presente",
+                date: "November 2025 - Present",
                 title: "XPhrase Generation v2.0.0",
-                description: "Frases com sentido e fáceis de lembrar em português, inglês e alemão: 18 modelos semânticos, gramática real, CSPRNG e entropia exata. CLI em Python e PWA instalável offline.",
+                description: "Meaningful, memorable phrases in Portuguese, English and German: 18 semantic frames, real grammar, CSPRNG and exact entropy. Python CLI and installable offline PWA.",
                 link: "https://github.com/gerivanc/xphrase",
                 icon: "🧩"
             },
             {
-                date: "Novembro 2026 - Presente",
+                date: "November 2026 - Present",
                 title: "DOMAIN X-RAY · url-status",
-                description: "Satélite pessoal para qualquer domínio: raio-X ao vivo de registro, servidores, segurança de e-mail, certificados, superfície de ataque e propagação de DNS com nota de A+ a F, além de um monitor 24/7 da frota gerivan.me.",
+                description: "A personal satellite for any domain: live X-ray of registration, servers, email security, certificates, attack surface and DNS propagation with an A+ to F grade, plus a 24/7 monitor of the gerivan.me fleet.",
                 link: "https://github.com/gerivanc/url-status",
                 icon: "🛰️"
             },
             {
-                date: "Novembro 2026 - Presente",
+                date: "November 2026 - Present",
                 title: "MTA-STS · gerivan.me",
-                description: "O porteiro invisível do e-mail do domínio: política MTA-STS (RFC 8461) e TLS-RPT (RFC 8460), o passo final que levou o gerivan.me à nota A+.",
+                description: "The invisible gatekeeper of the domain's email: MTA-STS policy (RFC 8461) and TLS-RPT (RFC 8460), the final step that took gerivan.me to grade A+.",
                 link: "https://github.com/gerivanc/mta-sts.gerivan.me",
                 icon: "🔐"
             },
             {
-                date: "Dezembro 2026 - Presente",
+                date: "December 2026 - Present",
                 title: "Salve aí na sua Agenda",
-                description: "Meu primeiro projeto exclusivamente em português: uma folhinha web que transforma o “marca aí” em evento no Google Agenda em segundos, com avisos, .ics e PWA offline.",
+                description: "My first Portuguese-only project: a wall-calendar web app that turns a spoken “marca aí” into a Google Calendar event in seconds, with reminders, .ics export and offline PWA.",
                 link: "https://github.com/gerivanc/salveai.gerivan.me",
                 icon: "📅"
             }
@@ -3791,7 +3790,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                     <div class="timeline-date">${item.icon} ${item.date}</div>
                     <h4>${item.title}</h4>
                     <p>${item.description}</p>
-                    <a href="${item.link}" class="btn" target="_blank" rel="noopener noreferrer">Ver Detalhes</a>
+                    <a href="${item.link}" class="btn" target="_blank" rel="noopener noreferrer">View Details</a>
                 `;
                 track.appendChild(card);
                 
@@ -3804,7 +3803,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                     <h4>${item.title}</h4>
                     <div class="timeline-vertical-content">
                         <p>${item.description}</p>
-                        <a href="${item.link}" class="btn" target="_blank" rel="noopener noreferrer" style="margin-top: 10px; display: inline-block;">Ver Detalhes</a>
+                        <a href="${item.link}" class="btn" target="_blank" rel="noopener noreferrer" style="margin-top: 10px; display: inline-block;">View Details</a>
                     </div>
                 `;
                 vertical.appendChild(verticalItem);
@@ -3963,7 +3962,6 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
             });
         }
 
-        // ====== EXISTING CODE (with modifications) ======
         // Theme Switching
         const themeButtons = document.querySelectorAll('.theme-btn');
         const body = document.body;
@@ -3996,7 +3994,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
         themeButtons.forEach(btn => {
             btn.addEventListener('click', () => activateThemeButton(btn));
 
-            // Suporte a teclado (Enter/Espaço), já que estes são divs com role="button"
+            // Keyboard support (Enter/Space) since these are role="button" divs
             btn.addEventListener('keydown', (e) => {
                 if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
                     e.preventDefault();
@@ -4181,16 +4179,16 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
             "pip list",
             "",
             "python3 entropy_password_generator/password_generator.py --mode 11:",
-            "Senha gerada: ?*WjM\\MR-.JkQr5",
-            "Entropia: 95,10 bits;",
+            "Generated password: ?*WjM\\MR-.JkQr5",
+            "Entropy: 95.10 bits;",
             "",
             "python3 entropy_password_generator/password_generator.py --mode 15:",
-            "Senha gerada: #Cxn8S$G8q&PrGF*9F$}(UDd",
-            "Entropia: 152,16 bits.",
+            "Generated password: #Cxn8S$G8q&PrGF*9F$}(UDd",
+            "Entropy: 152.16 bits.",
             "",
             "python3 entropy_password_generator/password_generator.py --length 72 --with-ambiguous:",
-            "Senha gerada: Ttej[@@!9D,fbu|NGo?1lcmU\\}R!*ep[!N[3IT#G*kX=)5h%4<GbQk}Q*!3]~u79:EJ#`1tW",
-            "Entropia: 468,56 bits."
+            "Generated password: Ttej[@@!9D,fbu|NGo?1lcmU\\}R!*ep[!N[3IT#G*kX=)5h%4<GbQk}Q*!3]~u79:EJ#`1tW",
+            "Entropy: 468.56 bits."
         ];
 
         let currentCommand = 0;
@@ -4258,7 +4256,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 imageObserver.observe(img);
             });
 
-            console.log(`🔧 Otimizado carregamento de ${externalImages.length} imagens externas`);
+            console.log(`🔧 Optimized loading of ${externalImages.length} external images`);
         }
 
         // Priority Loading for Elements Above the Fold
@@ -4347,7 +4345,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 startBtn.addEventListener('click', startTraining);
                 resetBtn.addEventListener('click', resetTraining);
                 
-                console.log('🧠 Botões de Neural Network inicializados');
+                console.log('🧠 Neural Network buttons initialized');
             }
         }
 
@@ -4355,7 +4353,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
             createNeuralNetwork();
             if (neuralInterval) clearInterval(neuralInterval);
             neuralInterval = setInterval(animateNeuralNetwork, 500);
-            console.log('🚀 Treinamento iniciado');
+            console.log('🚀 Training started');
         }
 
         function resetTraining() {
@@ -4364,7 +4362,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 neuralInterval = null;
             }
             createNeuralNetwork();
-            console.log('🔄 Rede redefinida');
+            console.log('🔄 Network reset');
         }
 
         // Particle Animation
@@ -4439,9 +4437,9 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
         // External Links Protection
         function secureExternalLinks() {
             document.querySelectorAll('a[href^="http"]').forEach(link => {
-                // Comparação exata de hostname (ou subdomínio real) em vez de
-                // um teste por substring, que poderia ser burlado por hosts
-                // como "gerivan.me.atacante.com" ou "fakegerivan.me".
+                // Exact hostname match (or a real subdomain of it) instead of a
+                // substring check, which could be spoofed by hosts such as
+                // "gerivan.me.attacker.com" or "fakegerivan.me".
                 const isOwnDomain = link.hostname === 'gerivan.me' ||
                     link.hostname.endsWith('.gerivan.me');
                 if (!isOwnDomain) {
@@ -4449,7 +4447,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                     link.setAttribute('target', '_blank');
                 }
             });
-            console.log('🔒 Links externos protegidos com noopener/noreferrer');
+            console.log('🔒 External links protected with noopener/noreferrer');
         }
 
         // Mobile Floating Button - CORRECTED VERSION
@@ -4459,18 +4457,18 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 this.fabMenu = document.getElementById('fabMenuMobile');
                 this.isMenuOpen = false;
                 
-                console.log('🔧 Construtor FloatingButtonMobile chamado');
-                console.log('🔧 Elemento botão:', this.floatingBtn);
-                console.log('🔧 Elemento menu:', this.fabMenu);
+                console.log('🔧 FloatingButtonMobile constructor called');
+                console.log('🔧 Button element:', this.floatingBtn);
+                console.log('🔧 Menu element:', this.fabMenu);
                 
                 this.init();
             }
             
             init() {
-                console.log('🚀 Inicializando botão flutuante...');
+                console.log('🚀 Initializing floating button...');
                 
                 if (!this.floatingBtn) {
-                    console.error('❌ Elemento de botão flutuante não encontrado!');
+                    console.error('❌ Floating button element not found!');
                     return;
                 }
                 
@@ -4485,11 +4483,11 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                     this.fabMenu.addEventListener('click', (e) => this.handleAction(e));
                 }
                 
-                console.log('✅ Botão flutuante inicializado com sucesso');
+                console.log('✅ Floating button initialized successfully');
             }
             
             toggleMenu(e) {
-                console.log('🎯 Alternar menu chamado, estado atual:', this.isMenuOpen);
+                console.log('🎯 Toggle menu called, current state:', this.isMenuOpen);
                 
                 if (e) {
                     e.stopPropagation();
@@ -4499,7 +4497,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 
                 if (this.fabMenu) {
                     this.fabMenu.classList.toggle('open', this.isMenuOpen);
-                    console.log('📱 Estado aberto do menu:', this.isMenuOpen);
+                    console.log('📱 Menu open state:', this.isMenuOpen);
                 }
                 
                 // Haptic feedback if available
@@ -4515,7 +4513,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 if (this.isMenuOpen && 
                     !this.floatingBtn.contains(e.target) && 
                     (!this.fabMenu || !this.fabMenu.contains(e.target))) {
-                    console.log('👆 Clique externo detectado, fechando menu');
+                    console.log('👆 Outside click detected, closing menu');
                     this.isMenuOpen = false;
                     if (this.fabMenu) {
                         this.fabMenu.classList.remove('open');
@@ -4529,7 +4527,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 if (!actionBtn) return;
                 
                 const action = actionBtn.dataset.action;
-                console.log('🎯 Ação acionada:', action);
+                console.log('🎯 Action triggered:', action);
                 
                 // Visual feedback
                 actionBtn.style.transform = 'scale(0.9)';
@@ -4545,7 +4543,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
             }
             
             executeAction(action) {
-                console.log('⚡ Executando ação:', action);
+                console.log('⚡ Executing action:', action);
                 
                 switch(action) {
                     case 'scroll-top':
@@ -4561,23 +4559,23 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                         this.scrollToFinishing();
                         break;
                     default:
-                        console.warn('⚠️ Ação desconhecida:', action);
+                        console.warn('⚠️ Unknown action:', action);
                 }
             }
             
             scrollToTop() {
-                console.log('⬆️ Rolando para o topo...');
+                console.log('⬆️ Scrolling to top...');
                 
                 window.scrollTo({
                     top: 0,
                     behavior: 'smooth'
                 });
                 
-                console.log('✅ Rolagem para o topo executada');
+                console.log('✅ Scroll to top executed');
             }
             
             scrollToFinishing() {
-                console.log('⬇️ Rolando para a seção final...');
+                console.log('⬇️ Scrolling to finishing section...');
                 
                 const finishingSection = document.getElementById('finishing-section');
                 if (finishingSection) {
@@ -4585,9 +4583,9 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                         behavior: 'smooth',
                         block: 'end'
                     });
-                    console.log('✅ Rolado para a seção final');
+                    console.log('✅ Scrolled to finishing section');
                 } else {
-                    console.error('❌ Seção final não encontrada');
+                    console.error('❌ Finishing section not found');
                     // Fallback: scroll to the bottom of the page
                     window.scrollTo({
                         top: document.body.scrollHeight,
@@ -4597,61 +4595,61 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
             }
             
             cycleTheme() {
-                console.log('🎨 Alternando tema...');
+                console.log('🎨 Cycling theme...');
                 const themes = ['cyber', 'light', 'matrix', 'christmas'];
                 const currentTheme = document.body.getAttribute('data-theme') || 'cyber';
                 const currentIndex = themes.indexOf(currentTheme);
                 const nextIndex = (currentIndex + 1) % themes.length;
                 const nextTheme = themes[nextIndex];
                 
-                console.log('🔄 Mudando para o tema:', nextTheme);
+                console.log('🔄 Switching to theme:', nextTheme);
                 
                 // Trigger click on corresponding theme button
                 const themeBtn = document.querySelector(`[data-theme="${nextTheme}"]`);
                 if (themeBtn) {
                     themeBtn.click();
                 } else {
-                    console.error('❌ Botão de tema não encontrado para:', nextTheme);
+                    console.error('❌ Theme button not found for:', nextTheme);
                 }
             }
             
             scrollToContact() {
-                console.log('📧 Rolando para contato...');
+                console.log('📧 Scrolling to contact...');
                 const contactSection = document.getElementById('contact');
                 if (contactSection) {
                     contactSection.scrollIntoView({
                         behavior: 'smooth',
                         block: 'start'
                     });
-                    console.log('✅ Rolado para a seção de contato');
+                    console.log('✅ Scrolled to contact section');
                 } else {
-                    console.error('❌ Seção de contato não encontrada');
+                    console.error('❌ Contact section not found');
                 }
             }
         }
 
         // Floating button initialization with error handling
         function initFloatingButton() {
-            console.log('🔧 Inicializando botão flutuante...');
+            console.log('🔧 Initializing floating button...');
             
             // Wait a bit to ensure DOM is fully loaded
             setTimeout(() => {
                 if (document.getElementById('floatingBtnMobile')) {
                     try {
                         new FloatingButtonMobile();
-                        console.log('✅ Botão flutuante inicializado com sucesso');
+                        console.log('✅ Floating button initialized successfully');
                     } catch (error) {
-                        console.error('❌ Inicialização do botão flutuante falhou:', error);
+                        console.error('❌ Floating button initialization failed:', error);
                     }
                 } else {
-                    console.error('❌ Elemento de botão flutuante não encontrado no DOM');
+                    console.error('❌ Floating button element not found in DOM');
                 }
             }, 100);
         }
 
         // Single DOMContentLoaded listener
         document.addEventListener('DOMContentLoaded', function() {
-            console.log('🚀 Inicializando todos os componentes...');
+            console.log('🚀 Initializing all components...');
 
             // Initialize components
             loadCriticalContent();
@@ -4684,7 +4682,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
             // Reading progress bar
             initReadingProgress();
             
-            console.log('✅ Todos os componentes inicializados com sucesso');
+            console.log('✅ All components initialized successfully');
         });
 
         // Enhanced responsive handling
@@ -4774,10 +4772,10 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
             let binaryRainRunning = false;
 
             // Initialize
-            // A chuva binária antes começava no carregamento da página e
-            // rodava para sempre via uma cadeia recursiva de setTimeout,
-            // mesmo com a seção fora da tela. Agora só liga/desliga
-            // conforme a seção "Axon Connect" entra/sai da viewport.
+            // The binary rain effect used to start on page load and run
+            // forever via a recursive setTimeout chain, even while this
+            // section was scrolled off-screen. Now it only starts/stops
+            // as the "Axon Connect" section enters/leaves the viewport.
             const cyberInterfaceSection = document.querySelector('.cyber-interface-section');
             if (cyberInterfaceSection && 'IntersectionObserver' in window) {
                 const cyberSectionObserver = new IntersectionObserver((entries) => {
@@ -4794,7 +4792,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 }, { threshold: 0.1 });
                 cyberSectionObserver.observe(cyberInterfaceSection);
             } else {
-                // Alternativa para navegadores sem suporte a IntersectionObserver
+                // Fallback for browsers without IntersectionObserver support
                 binaryRainRunning = true;
                 initBinaryRain();
             }
@@ -4845,7 +4843,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 
                 if (isActive) {
                     // Activate interface
-                    if (btnActivate) btnActivate.textContent = 'DESATIVAR INTERFACE';
+                    if (btnActivate) btnActivate.textContent = 'DEACTIVATE INTERFACE';
                     if (statusPower) statusPower.classList.add('active');
                     
                     // Start data streams
@@ -4867,7 +4865,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                     }, 2000);
                 } else {
                     // Deactivate interface
-                    if (btnActivate) btnActivate.textContent = 'ATIVAR INTERFACE';
+                    if (btnActivate) btnActivate.textContent = 'ACTIVATE INTERFACE';
                     if (statusPower) statusPower.classList.remove('active');
                     if (statusData) statusData.classList.remove('active');
                     if (statusLink) statusLink.classList.remove('active');
@@ -4877,7 +4875,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                     
                     // Stop hologram text updates
                     clearInterval(hologramTextInterval);
-                    if (hologramText) hologramText.textContent = 'SISTEMA OFFLINE';
+                    if (hologramText) hologramText.textContent = 'SYSTEM OFFLINE';
                     
                     // Reset metrics
                     animateMetrics(0, 0, 0);
@@ -4970,14 +4968,14 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 if (!hologramText) return;
                 
                 const texts = [
-                    'LIGAÇÃO NEURAL ATIVA',
-                    'FLUXO DE DADOS OTIMAL',
-                    'PROTOCOLOS DE SEGURANÇA ATIVADOS',
-                    'SINCRONIZAÇÃO COMPLETA',
-                    'INTERFACE NEURAL ONLINE',
-                    'ALGORITMO DE APRENDIZADO PROFUNDO',
-                    'TRANSMISSÃO CRIPTOGRAFADA EFICIENTE',
-                    'SINCRONIZAÇÃO CONCLUÍDA'
+                    'NEURAL LINK ACTIVE',
+                    'DATA STREAM OPTIMAL',
+                    'SECURITY PROTOCOLS ENGAGED',
+                    'SYNCHRONIZATION COMPLETE',
+                    'NEURAL INTERFACE ONLINE',
+                    'DEEP LEARNING ALGORITHM',
+                    'EFFICIENT ENCRYPTED TRANSMISSION',
+                    'SYNCHRONIZATION COMPLETED'
                 ];
                 
                 const randomText = texts[Math.floor(Math.random() * texts.length)];
@@ -4987,7 +4985,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
             function scrambleWords() {
                 if (!isActive) return;
                 
-                const originalWords = ['SEGURANÇA', 'NEURAL', 'REDE'];
+                const originalWords = ['SECURITY', 'NEURAL', 'NETWORK'];
                 const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%&*_-+=[]{}|\\:;\'",.<>/?';
                 
                 // Add scrambling animation
@@ -5032,7 +5030,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 }
                 
                 // Reset all elements to initial state
-                if (hologramText) hologramText.textContent = 'INICIALIZANDO LIGAÇÃO NEURAL';
+                if (hologramText) hologramText.textContent = 'INITIALIZING NEURAL LINK';
                 if (statusPower) statusPower.classList.remove('active');
                 if (statusData) statusData.classList.remove('active');
                 if (statusLink) statusLink.classList.remove('active');
@@ -5045,7 +5043,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 clearInterval(hologramTextInterval);
                 
                 // Reset button text
-                if (btnActivate) btnActivate.textContent = 'ATIVAR INTERFACE';
+                if (btnActivate) btnActivate.textContent = 'ACTIVATE INTERFACE';
                 
                 isActive = false;
             }
@@ -5136,7 +5134,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
             // Initialize the progress bar when scrolling the page.
             updateProgress();
             
-            console.log('📊 Barra de progresso de leitura inicializada');
+            console.log('📊 Reading progress bar initialized');
         }
 
         /* =====================================================================
@@ -5144,7 +5142,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
            ===================================================================== */
         (function () {
             'use strict';
-            const L = {"marquee": "🎄 Feliz Natal! Que esta época traga paz, alegria e autenticação forte para todos! Ative seu 2FA antes de abrir os presentes 🎁", "gift": "🎁 Abrir o presente de segurança do dia", "next": "🎁 Próximo presente", "title": "12 Dias de um Natal Seguro", "day": "Dia", "cd_days": "Faltam {n} dias para o Natal", "cd_eve": "É véspera de Natal — falta 1 dia!", "cd_xmas": "Feliz Natal! 🎄", "cd_ny": "Faltam {n} dias para {y}", "cd_ny1": "Falta 1 dia para {y}!", "cd_hny": "Feliz Ano Novo {y}! 🎆", "tips": ["Ative o 2FA primeiro no seu e-mail principal — ele é a chave-mestra que redefine todas as outras contas.", "Prefira chaves de segurança FIDO2 ou passkeys: são resistentes a phishing por design, ao contrário de códigos por SMS.", "Use um gerenciador de senhas e uma senha única por site. Reutilizar transforma um vazamento em vários.", "Comprimento vence complexidade: uma frase-senha longa e aleatória é mais forte que um curto 'S3nh@!'.", "Recebeu uma 'promoção de Natal' por e-mail? Confira SPF, DKIM e DMARC nos cabeçalhos antes de clicar.", "SMS de 'sua encomenda está retida' é uma isca clássica de smishing. Acesse você mesmo o site da transportadora.", "Guarde os códigos de recuperação do 2FA offline, em local seguro — não na mesma caixa de e-mail que eles protegem.", "Atualize celular e notebook antes de viajar: as correções fecham brechas que atacantes já conhecem.", "Evite acessar o banco em Wi-Fi público. Use os dados móveis ou uma VPN de confiança.", "'Chefe' pedindo vale-presente por mensagem é golpe. Confirme por outro canal.", "Revise quais apps têm acesso à sua conta Google ou Microsoft e revogue os que você não usa mais.", "Dê a si mesmo um backup: regra 3-2-1 — 3 cópias, 2 mídias diferentes, 1 fora de casa."]};
+            const L = {"marquee": "🎄 Merry Christmas! May this season bring peace, joy and strong authentication for everyone! Enable your 2FA before opening the gifts 🎁", "gift": "🎁 Open today's security gift", "next": "🎁 Next gift", "title": "12 Days of Secure Christmas", "day": "Day", "cd_days": "{n} days until Christmas", "cd_eve": "It's Christmas Eve — 1 day to go!", "cd_xmas": "Merry Christmas! 🎄", "cd_ny": "{n} days until {y}", "cd_ny1": "1 day until {y}!", "cd_hny": "Happy New Year {y}! 🎆", "tips": ["Turn on 2FA for your main email first — it is the master key that resets every other account.", "Prefer FIDO2 security keys or passkeys: they are phishing-resistant by design, unlike SMS codes.", "Use a password manager and one unique password per site. Reuse turns one leak into many.", "Length beats complexity: a long random passphrase is stronger than a short 'P@ssw0rd!'.", "Got a 'holiday deal' email? Check SPF, DKIM and DMARC results in the headers before you click.", "'Your package is on hold' text messages are a classic smishing lure. Go to the carrier's site yourself.", "Keep your 2FA recovery codes offline, somewhere safe — not in the same inbox they protect.", "Update phones and laptops before you travel: patches close holes attackers already know about.", "Skip banking on public Wi-Fi. Use mobile data or a VPN you trust.", "A 'boss' asking for gift cards by message is a scam. Confirm through another channel.", "Review which apps can access your Google or Microsoft account and revoke the ones you no longer use.", "Give yourself a backup: the 3-2-1 rule — 3 copies, 2 different media, 1 off-site."]};
             // Season in which the Christmas theme turns on by itself (months are 0-based)
             const XMAS_SEASON = { start: { m: 11, d: 1 }, end: { m: 0, d: 6 } };
             const STORAGE_KEY = 'gerivan-theme';
@@ -5287,7 +5285,7 @@ $ entropy-password-generator --mode 20     # 128 chars · 833.00 bits</pre></div
                 return n === 1 ? L.cd_eve : L.cd_days.replace('{n}', n);
             }
             /* ---------- Live countdown: Christmas + New Year (visitor's local time) ---------- */
-            const CD = {"title": "Contagem regressiva ao vivo", "xmas": "Natal", "ny": "Ano Novo", "units": ["dias", "horas", "min", "seg"], "unit1": ["dia", "hora", "min", "seg"], "xmasNow": "Feliz Natal! 🎄", "nyNow": "Feliz Ano Novo {y}! 🎆", "locale": "pt-BR"};
+            const CD = {"title": "Live countdown", "xmas": "Christmas", "ny": "New Year", "units": ["days", "hours", "min", "sec"], "unit1": ["day", "hour", "min", "sec"], "xmasNow": "Merry Christmas! 🎄", "nyNow": "Happy New Year {y}! 🎆", "locale": "en-US"};
             const pad = (n) => String(n).padStart(2, '0');
             const fmtDate = (d) => d.toLocaleDateString(CD.locale, { day: '2-digit', month: '2-digit', year: 'numeric' });
             const timerState = {};
