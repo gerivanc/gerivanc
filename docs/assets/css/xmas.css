@@ -1,0 +1,90 @@
+/* =====================================================================
+   gerivan.me · 🎄 Christmas edition 2026 — "Secure Holidays"
+   Loaded only by the pages built with:  python3 build_site.py --natal
+   Same Neon Chamfer design; the magenta accent becomes Christmas red,
+   plus gold and green, snow, a garland of lights and the #xmas section.
+   ===================================================================== */
+[data-season="xmas"] { --m: #ff3b5c; --gold: #ffcf3a; --pine: #2bff9a; --berry: #ff3b5c; }
+[data-season="xmas"][data-theme="light"] { --m: #c8102e; --gold: #8a5a00; --pine: #007a45; --berry: #c8102e; }
+
+/* ---------- Snow (drawn by xmas.js) ---------- */
+#snow { position: fixed; inset: 0; z-index: 2400; width: 100%; height: 100%; pointer-events: none; }
+@media print { #snow, .garland { display: none !important; } }
+
+/* ---------- Santa hat on the G logo ---------- */
+[data-season="xmas"] .brand { position: relative; }
+[data-season="xmas"] .brand::before { content: ""; position: absolute; left: 13px; top: -9px; width: 22px; height: 16px; background: linear-gradient(160deg, #ff5a75, #c8102e); clip-path: polygon(0 100%, 100% 100%, 78% 0); transform: rotate(-16deg); filter: drop-shadow(0 0 6px rgba(255, 59, 92, .6)); }
+[data-season="xmas"] .brand::after { content: ""; position: absolute; left: 30px; top: -12px; width: 7px; height: 7px; border-radius: 50%; background: #fff; box-shadow: 0 0 6px #fff; }
+
+/* ---------- Garland of lights under the top bar ---------- */
+.garland { position: absolute; left: 0; right: 0; bottom: -11px; height: 20px; pointer-events: none; overflow: hidden; }
+.garland::before { content: ""; position: absolute; left: 0; right: 0; top: 1px; height: 6px; border-bottom: 1px solid rgba(43, 255, 154, .35); border-radius: 0 0 50% 50% / 0 0 100% 100%; }
+.garland ul { position: relative; display: flex; justify-content: space-around; list-style: none; height: 100%; }
+.garland li { position: relative; width: 7px; height: 11px; margin-top: 4px; border-radius: 50% 50% 45% 45%; background: var(--bulb); box-shadow: 0 0 8px var(--bulb), 0 0 16px var(--bulb); animation: xmBulb 1.6s ease-in-out infinite alternate; animation-delay: var(--d); }
+.garland li::before { content: ""; position: absolute; top: -3px; left: 1px; width: 5px; height: 4px; background: #5c6b73; border-radius: 1px; }
+.garland li:nth-child(even) { margin-top: 7px; }
+@keyframes xmBulb { from { opacity: .35; filter: saturate(.6); } to { opacity: 1; filter: saturate(1.3); } }
+[data-theme="light"] .garland li { box-shadow: 0 0 4px var(--bulb); }
+
+/* ---------- #xmas section ---------- */
+.xm .sec-title { background: linear-gradient(90deg, var(--c), var(--pine) 45%, var(--gold) 75%, var(--berry)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+[data-theme="light"] .xm .sec-title, [data-contrast="high"] .xm .sec-title { background: none; color: var(--c); }
+.xm-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 1.4rem; margin-bottom: 1.4rem; }
+.xm-card { padding: clamp(1.3rem, 2.6vw, 2.1rem); }
+.xm-h { font-family: var(--f-disp); font-weight: 700; font-size: clamp(1rem, 1.6vw, 1.2rem); letter-spacing: .08em; text-transform: uppercase; color: var(--text); margin-bottom: 1rem; }
+.xm-note, .xm-gi, .xm-mt { color: var(--mute); }
+.xm-note { font-size: .92rem; margin-top: .8rem; }
+
+/* countdown */
+.xm-timer { padding: 1rem 0; border-top: 1px dashed var(--line-soft); }
+.xm-timer:first-of-type { border-top: 0; padding-top: 0; }
+.xm-tl { font-family: var(--f-mono); font-size: .88rem; letter-spacing: .06em; text-transform: uppercase; color: var(--gold); margin-bottom: .55rem; }
+.xm-date { color: var(--dim); }
+.xm-clock { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; }
+.xm-unit { text-align: center; padding: .7rem .3rem .55rem; border: 1px solid var(--line-soft); background: color-mix(in srgb, var(--bg) 70%, transparent); clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px); }
+.xm-unit b { display: block; font-family: var(--f-disp); font-weight: 900; font-size: clamp(1.7rem, 3.6vw, 2.8rem); line-height: 1; color: var(--c); text-shadow: var(--tglow); font-variant-numeric: tabular-nums; }
+.xm-unit small { display: block; margin-top: .35rem; font-family: var(--f-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+#xmTimerXmas .xm-unit b { color: var(--pine); text-shadow: 0 0 14px rgba(43, 255, 154, .5); }
+#xmTimerNY .xm-unit b { color: var(--gold); text-shadow: 0 0 14px rgba(255, 207, 58, .5); }
+[data-theme="light"] .xm-unit b { text-shadow: none !important; }
+.xm-party { grid-column: 1 / -1; text-align: center; font-family: var(--f-disp); font-weight: 900; font-size: clamp(1.5rem, 3.4vw, 2.4rem); color: var(--gold); animation: xmParty 1.2s ease-in-out infinite; }
+@keyframes xmParty { 50% { transform: scale(1.06); } }
+
+/* 12 gifts */
+.xm-gifts { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.xm-gifts .xm-h, .xm-gi { align-self: stretch; text-align: left; }
+.xm-box { position: relative; width: 112px; height: 104px; margin: 2.4rem auto 1.2rem; }
+.xm-body { position: absolute; left: 8px; right: 8px; bottom: 0; height: 66px; background: linear-gradient(160deg, #ff5a75, #b3002d); box-shadow: 0 0 24px rgba(255, 59, 92, .45); }
+.xm-lid { position: absolute; left: 0; right: 0; top: 18px; height: 22px; background: linear-gradient(160deg, #ff6f86, #c8102e); transform-origin: 12% 100%; transition: transform .6s cubic-bezier(.3, 1.6, .5, 1); z-index: 2; }
+.xm-ribbon { position: absolute; left: 50%; top: 18px; bottom: 0; width: 14px; transform: translateX(-50%); background: var(--gold); box-shadow: 0 0 10px rgba(255, 207, 58, .7); z-index: 3; }
+.xm-lid::before, .xm-lid::after { content: ""; position: absolute; bottom: 100%; width: 26px; height: 18px; border: 5px solid #ffcf3a; border-radius: 50% 50% 10% 50%; }
+.xm-lid::before { left: calc(50% - 27px); transform: rotate(-18deg); }
+.xm-lid::after { left: calc(50% + 1px); transform: scaleX(-1) rotate(-18deg); }
+.xm-gifts:not(.open) .xm-box { animation: xmShake 3.2s ease-in-out infinite; }
+@keyframes xmShake { 0%, 84%, 100% { transform: rotate(0); } 87% { transform: rotate(-7deg); } 90% { transform: rotate(6deg); } 93% { transform: rotate(-4deg); } 96% { transform: rotate(2deg); } }
+.xm-gifts.open .xm-lid { transform: translate(-8px, -14px) rotate(-20deg); }
+.xm-gifts.open .xm-ribbon { top: 40px; }
+.xm-tip { align-self: stretch; text-align: left; margin-top: 1.1rem; padding: 1rem 1.2rem; border-left: 3px solid var(--gold); background: rgba(255, 207, 58, .07); animation: xmReveal .45s ease; }
+.xm-tip strong { color: var(--gold); }
+@keyframes xmReveal { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+.xm-days { display: flex; gap: .45rem; justify-content: center; margin-top: 1.2rem; list-style: none; }
+.xm-days li { width: 12px; height: 12px; transform: rotate(45deg); border: 1px solid var(--line); }
+.xm-days li.lit { background: var(--gold); border-color: var(--gold); box-shadow: 0 0 8px rgba(255, 207, 58, .7); }
+.xm-days li.now { background: var(--berry); border-color: var(--berry); box-shadow: 0 0 10px var(--berry); }
+
+/* Matrix — Decrypting Christmas */
+.xm-frame { margin: 1.2rem 0; border: 1px solid var(--line); background: #000; }
+.xm-frame iframe { display: block; width: 100%; height: 560px; border: 0; }
+.xm-mfoot { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: space-between; }
+.xm-mfoot ul { color: var(--mute); padding-left: 1.2rem; list-style: square; font-size: .98rem; }
+.xm-mfoot li::marker { color: var(--pine); }
+
+/* the hero's red highlights */
+[data-season="xmas"] .hero-name .n2 { color: var(--berry); }
+
+/* reduced motion / animations off */
+[data-motion="off"] .garland li, [data-motion="off"] .xm-box, [data-motion="off"] .xm-party, [data-motion="off"] .xm-tip { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .garland li, .xm-box, .xm-party, .xm-tip { animation: none !important; } }
+
+@media (max-width: 960px) { .xm-grid { grid-template-columns: 1fr; } .xm-frame iframe { height: 460px; } }
+@media (max-width: 480px) { .xm-clock { gap: .35rem; } .xm-frame iframe { height: 400px; } [data-season="xmas"] .brand::before { left: 11px; } }
