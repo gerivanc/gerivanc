@@ -1,751 +1,98 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark" class="no-js" data-title-en="Privacy Policy · gerivan.me" data-title-pt="Política de Privacidade · gerivan.me">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="robots" content="noarchive">
-    <meta http-equiv="Content-Security-Policy" content="
-        default-src 'self';
-        script-src 'none';
-        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net;
-        font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net;
-        img-src 'self' data:;
-        connect-src 'none';
-        frame-src 'none';
-        object-src 'none';
-        base-uri 'self';
-        form-action 'none';
-        upgrade-insecure-requests;
-    ">
-    <!--
-        Note: X-Frame-Options (and CSP's frame-ancestors, which is not supported when CSP is
-        delivered via a <meta> tag) only take effect as real HTTP response headers - browsers
-        ignore both when set this way via <meta>. This tag is left here for scanners/documentation,
-        but actual clickjacking protection requires setting the header at the hosting/CDN layer
-        (GitHub Pages does not support custom response headers; a proxy such as Cloudflare would).
-    -->
-    <meta http-equiv="X-Frame-Options" content="DENY">
-    <meta http-equiv="X-Content-Type-Options" content="nosniff">
-    <meta http-equiv="Referrer-Policy" content="no-referrer">
-    <meta name="format-detection" content="telephone=no">
-
-    <!-- Favicon -->
-    <link rel="icon" href="/g3.ico" type="image/x-icon">
-    <link rel="shortcut icon" href="/g3.ico" type="image/x-icon">
-
-    <!-- Canonical -->
-    <link rel="canonical" href="https://gerivan.me/privacy.html">
-
-    <!-- Meta tags for PWA -->
-    <meta name="theme-color" content="#0a0a16">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black">
-    <meta name="description" content="Privacy Policy - Gerivan Costa Portfolio. How data is handled under LGPD and GDPR, data collection, security, retention and your rights.">
-
-    <title>Privacy Policy - Gerivan Costa</title>
-
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/firacode@6.2.0/distr/fira_code.css" rel="stylesheet">
-
-    <style>
-        :root {
-            --bg: #0a0a16;
-            --card: #111128;
-            --accent: #00ffff;
-            --success: #39ff14;
-            --danger: #ff6600;
-            --warning: #f9ca24;
-            --grad: #ff4d4d;
-            --neon-cyan: #00ffff;
-            --neon-green: #39ff14;
-            --neon-orange: #ff6600;
-            --text-primary: #e0e0ff;
-            --head-colors: #ff6600, #39ff14, #00ffff, #f9ca24, #6c5ce7, #a29bfe, #fd79a8, #fdcb6e;
-        }
-
-        *, *::before, *::after { 
-            box-sizing: border-box; 
-            margin: 0; 
-            padding: 0; 
-        }
-
-        body {
-            font-family: 'Fira Code', monospace;
-            background: var(--bg);
-            color: var(--text-primary);
-            overflow-x: hidden;
-            padding: 10px;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            background-image: 
-                radial-gradient(circle at 10% 20%, rgba(0, 255, 255, 0.05) 0%, transparent 20%),
-                radial-gradient(circle at 90% 80%, rgba(255, 100, 0, 0.05) 0%, transparent 20%);
-        }
-
-        .container {
-            max-width: 1400px;
-            margin: 0 auto;
-            background: var(--card);
-            border-radius: 20px;
-            padding: 20px;
-            box-shadow: 0 0 50px rgba(0, 212, 255, 0.3);
-            position: relative;
-            border: 1px solid var(--accent);
-            flex: 1;
-        }
-
-        h1 {
-            text-align: center;
-            color: var(--neon-green);
-            text-shadow: 0 0 20px var(--neon-green);
-            font-size: clamp(1.8rem, 4vw, 2.5rem);
-            margin-bottom: 10px;
-            text-transform: uppercase;
-            letter-spacing: 4px;
-        }
-
-        .subtitle {
-            text-align: center;
-            opacity: 0.8;
-            font-size: clamp(0.9rem, 2.5vw, 1.1rem);
-            margin-bottom: 20px;
-            color: var(--neon-orange);
-            font-weight: bold;
-            letter-spacing: 2px;
-        }
-
-        /* Cards Grid */
-        .specs-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 25px;
-            margin-top: 30px;
-        }
-
-        .spec-item {
-            background: linear-gradient(135deg, 
-                rgba(0, 255, 255, 0.08) 0%, 
-                rgba(57, 255, 20, 0.08) 100%);
-            padding: 25px;
-            border-radius: 12px;
-            border: 1px solid rgba(0, 255, 255, 0.3);
-            border-left: 4px solid var(--neon-green);
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .spec-item::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, 
-                transparent, 
-                rgba(0, 255, 255, 0.1), 
-                transparent);
-            transition: left 0.6s ease;
-        }
-
-        .spec-item:hover::before {
-            left: 100%;
-        }
-
-        .spec-item:hover {
-            transform: translateY(-5px);
-            border-color: var(--neon-cyan);
-            box-shadow: 0 10px 30px rgba(0, 255, 255, 0.2);
-        }
-
-        .spec-item h2 {
-            color: var(--neon-cyan);
-            margin-bottom: 20px;
-            font-size: 1.3rem;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .spec-details {
-            margin-bottom: 20px;
-            background: rgba(0, 255, 255, 0.05);
-            padding: 15px;
-            border-radius: 8px;
-            border: 1px solid rgba(0, 255, 255, 0.1);
-        }
-
-        .spec-property {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 8px 0;
-            border-bottom: 1px solid rgba(0, 255, 255, 0.1);
-        }
-
-        .spec-property:last-child {
-            border-bottom: none;
-        }
-
-        .property-name {
-            color: var(--neon-green);
-            font-weight: 600;
-            font-size: 0.9rem;
-        }
-
-        .property-value {
-            color: var(--text-primary);
-            font-size: 0.85rem;
-            text-align: right;
-            font-family: 'Courier New', monospace;
-        }
-
-        .justified-text {
-            text-align: justify;
-            line-height: 1.5;
-            font-size: 0.9rem;
-        }
-
-        /* Highlight Box */
-        .highlight-box {
-            margin: 25px 0;
-            padding: 20px;
-            background: rgba(255, 102, 0, 0.1);
-            border-radius: 8px;
-            border: 1px solid rgba(255, 102, 0, 0.3);
-        }
-
-        .highlight-box h2 {
-            color: var(--neon-orange);
-            margin-bottom: 10px;
-            font-size: 1.1rem;
-        }
-
-        /* Contact Info */
-        .contact-info {
-            margin: 25px 0;
-            padding: 20px;
-            background: rgba(57, 255, 20, 0.05);
-            border-radius: 8px;
-            border: 1px solid rgba(57, 255, 20, 0.3);
-        }
-
-        .contact-info h2 {
-            color: var(--neon-green);
-            margin-bottom: 15px;
-            font-size: 1.1rem;
-        }
-
-        /* Footer */
-        footer {
-            padding: 40px 0;
-            background-color: #0a0a0a;
-            text-align: center;
-            margin-top: 40px;
-        }
-
-        footer .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            background-color: #0f0f1a;
-            box-shadow: 0 0 20px #00ffff;
-            border-radius: 10px;
-        }
-
-        footer p {
-            margin: 8px 0;
-            color: #e0e0e0;
-            font-size: 14px;
-        }
-
-        /* Mobile Optimizations */
-        @media (max-width: 768px) {
-            .specs-grid {
-                grid-template-columns: 1fr;
-                gap: 20px;
-            }
-
-            .spec-item {
-                padding: 20px;
-            }
-
-            .spec-item h2 {
-                font-size: 1.1rem;
-            }
-
-            .spec-property {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 5px;
-            }
-
-            .property-value {
-                text-align: left;
-                font-size: 0.8rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .specs-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .spec-item {
-                padding: 15px;
-            }
-
-            .spec-details {
-                padding: 12px;
-            }
-
-            .property-name, .property-value {
-                font-size: 0.8rem;
-            }
-        }
-
-        /* Touch device optimizations */
-        @media (hover: none) {
-            .spec-item:hover {
-                transform: none;
-                border-color: rgba(0, 255, 255, 0.3);
-            }
-
-            .spec-item:active {
-                transform: scale(0.98);
-                border-color: var(--neon-cyan);
-            }
-        }
-
-        /* High-DPI display optimizations */
-        @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
-            .spec-item {
-                border-width: 1.5px;
-            }
-        }
-
-        /* Reduced motion preferences */
-        @media (prefers-reduced-motion: reduce) {
-            .spec-item::before,
-            .spec-item:hover {
-                transition: none;
-                animation: none;
-            }
-        }
-        /* ===== Standardized header (shared with code-of-conduct.html) ===== */
-        html { scroll-behavior: smooth; }
-
-        a { color: var(--neon-cyan); text-decoration: underline; text-underline-offset: 3px; }
-        a:hover, a:focus-visible { color: var(--neon-green); }
-        a:focus-visible { outline: 2px dashed var(--neon-green); outline-offset: 3px; border-radius: 4px; }
-
-        .skip-link {
-            position: absolute;
-            left: -9999px;
-            top: 10px;
-            background: var(--neon-green);
-            color: #000;
-            padding: 8px 14px;
-            border-radius: 6px;
-            z-index: 100;
-            text-decoration: none;
-        }
-        .skip-link:focus { left: 10px; color: #000; }
-
-        .top-nav {
-            display: flex;
-            justify-content: center;
-            gap: 12px;
-            flex-wrap: wrap;
-            margin-bottom: 25px;
-        }
-
-        .nav-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 10px 20px;
-            border: 1px solid rgba(0, 255, 255, 0.4);
-            border-radius: 8px;
-            background: rgba(0, 255, 255, 0.06);
-            color: var(--text-primary);
-            text-decoration: none;
-            font-family: 'Exo 2', sans-serif;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-        }
-
-        .nav-btn:hover, .nav-btn:focus-visible {
-            color: var(--text-primary);
-            transform: translateY(-2px);
-            border-color: var(--neon-cyan);
-            box-shadow: 0 6px 20px rgba(0, 255, 255, 0.2);
-        }
-
-        .nav-btn[aria-current="page"] {
-            border-color: var(--neon-green);
-            color: var(--neon-green);
-            box-shadow: 0 0 12px rgba(57, 255, 20, 0.25);
-        }
-
-        .subtitle { margin-bottom: 8px; }
-
-        .subtitle-secondary {
-            text-align: center;
-            opacity: 0.7;
-            font-size: 0.85rem;
-            margin-bottom: 20px;
-            letter-spacing: 1px;
-        }
-
-        .toc {
-            margin: 25px auto 10px;
-            padding: 18px 22px;
-            max-width: 1100px;
-            background: rgba(0, 255, 255, 0.04);
-            border: 1px dashed rgba(0, 255, 255, 0.3);
-            border-radius: 10px;
-        }
-
-        .toc h2 {
-            color: var(--neon-cyan);
-            font-size: 1rem;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-        }
-
-        .toc ol {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 6px 20px;
-            list-style: decimal-leading-zero inside;
-            font-size: 0.85rem;
-            color: var(--neon-green);
-        }
-
-        .toc a { color: var(--text-primary); text-decoration: none; }
-        .toc a:hover, .toc a:focus-visible { color: var(--neon-cyan); text-decoration: underline; }
-
-        .spec-item, .highlight-box, .warning-box, .contact-info { scroll-margin-top: 20px; }
-        .spec-item::before { pointer-events: none; }
-
-        .back-top {
-            display: block;
-            width: fit-content;
-            margin: 25px auto 0;
-            font-size: 0.85rem;
-        }
-
-        footer a { color: #e0e0e0; }
-
-        @media (max-width: 480px) {
-            .nav-btn { flex: 1 1 100%; justify-content: center; }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            .nav-btn { transition: none; transform: none; }
-        }
-
-        @media print {
-            body { background: #fff; color: #000; }
-            .container, footer .container { box-shadow: none; border: none; background: #fff; }
-            .top-nav, .toc, .back-top, .skip-link { display: none; }
-            .spec-item { break-inside: avoid; background: none; border: 1px solid #999; }
-            h1, h2, .property-name { color: #000 !important; text-shadow: none !important; }
-            a { color: #000; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Strict CSP: external files only (no inline script/style), no third parties, no frames -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#000000">
+<title>Privacy Policy · gerivan.me</title>
+<meta name="description" content="How this website treats your information — in short: no forms, no analytics, no tracking. · Como este site trata as suas informações — em resumo: sem formulários, sem analytics, sem rastreamento.">
+<meta name="author" content="Gerivan Costa dos Santos">
+<link rel="canonical" href="https://gerivan.me/privacy.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="gerivan.me">
+<meta property="og:url" content="https://gerivan.me/privacy.html">
+<meta property="og:title" content="Privacy Policy · gerivan.me">
+<meta property="og:description" content="How this website treats your information — in short: no forms, no analytics, no tracking.">
+<meta property="og:image" content="https://gerivan.me/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/orbitron-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=2027.1.3">
+<link rel="stylesheet" href="/assets/css/legal.css?v=2027.1.3">
+<script src="/assets/js/prefs.js?v=2027.1.3"></script>
+<script src="/assets/js/legal.js?v=2027.1.3"></script>
 </head>
-<body>
-    <a class="skip-link" href="#main">Skip to content</a>
+<body class="legal">
+<a class="skip" href="#main"><span class="l-en">Skip to content</span><span class="l-pt" lang="pt-BR">Pular para o conteúdo</span></a>
 
-    <div class="container" id="top">
-        <nav class="top-nav" aria-label="Legal pages">
-            <a class="nav-btn" href="https://gerivan.me/"><span aria-hidden="true">🏠</span> Home</a>
-            <a class="nav-btn" href="https://gerivan.me/privacy.html" aria-current="page"><span aria-hidden="true">🔒</span> Privacy Policy</a>
-            <a class="nav-btn" href="https://gerivan.me/terms.html"><span aria-hidden="true">📄</span> Terms of Use</a>
-            <a class="nav-btn" href="https://gerivan.me/code-of-conduct.html"><span aria-hidden="true">🤝</span> Code of Conduct</a>
-        </nav>
-
-        <h1>🔒 PRIVACY POLICY</h1>
-        <p class="subtitle">Last Updated: November 11, 2026</p>
-        <p class="subtitle-secondary">Effective Date: December 3, 2025</p>
-
-        <nav class="toc" aria-label="Table of contents">
-            <h2>📑 Contents</h2>
-            <ol>
-                <li><a href="#introduction">Introduction</a></li>
-                <li><a href="#compliance-framework">Compliance Framework</a></li>
-                <li><a href="#brazilian-lgpd-compliance">Brazilian LGPD Compliance</a></li>
-                <li><a href="#eu-gdpr-compliance">EU GDPR Compliance</a></li>
-                <li><a href="#data-collection">Data Collection</a></li>
-                <li><a href="#data-security">Data Security</a></li>
-                <li><a href="#data-retention">Data Retention</a></li>
-                <li><a href="#your-rights">Your Rights</a></li>
-                <li><a href="#childrens-privacy">Children's Privacy</a></li>
-                <li><a href="#policy-changes">Policy Changes</a></li>
-                <li><a href="#important-notice">Important Notice</a></li>
-                <li><a href="#contact-information">Contact Information</a></li>
-            </ol>
-        </nav>
-
-        <div class="specs-grid" id="main" role="main">
-            <!-- Introduction -->
-            <div class="spec-item" id="introduction">
-                <h2>📋 INTRODUCTION</h2>
-                <div class="spec-details">
-                    <div class="spec-property">
-                        <span class="property-name">Document Type:</span>
-                        <span class="property-value">Privacy Policy</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Website:</span>
-                        <span class="property-value">Gerivan Costa Portfolio</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Purpose:</span>
-                        <span class="property-value">Data Protection Information</span>
-                    </div>
-                </div>
-                <p class="justified-text">Welcome to Gerivan Costa's portfolio website. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website. Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the site.</p>
-            </div>
-
-            <!-- Compliance Framework -->
-            <div class="spec-item" id="compliance-framework">
-                <h2>⚖️ COMPLIANCE FRAMEWORK</h2>
-                <div class="spec-details">
-                    <div class="spec-property">
-                        <span class="property-name">Primary Law (BR):</span>
-                        <span class="property-value">LGPD 13.709/2018</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Primary Law (EU):</span>
-                        <span class="property-value">GDPR 2016/679</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Additional Standards:</span>
-                        <span class="property-value">Marco Civil da Internet</span>
-                    </div>
-                </div>
-                <p class="justified-text">This website operates in full compliance with Brazilian and European data protection regulations, implementing all required principles and safeguards for user privacy.</p>
-            </div>
-
-            <!-- Brazilian LGPD Compliance -->
-            <div class="spec-item" id="brazilian-lgpd-compliance">
-                <h2>🇧🇷 BRAZILIAN LGPD COMPLIANCE</h2>
-                <div class="spec-details">
-                    <div class="spec-property">
-                        <span class="property-name">Law Number:</span>
-                        <span class="property-value">13.709/2018</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Enforcement:</span>
-                        <span class="property-value">ANPD (National Authority)</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Principles:</span>
-                        <span class="property-value">10 Core Principles</span>
-                    </div>
-                </div>
-                <p class="justified-text">Our data processing follows LGPD principles including purpose limitation, data minimization, transparency, security, and accountability. All data subjects have guaranteed rights under Brazilian law.</p>
-            </div>
-
-            <!-- EU GDPR Compliance -->
-            <div class="spec-item" id="eu-gdpr-compliance">
-                <h2>🇪🇺 EU GDPR COMPLIANCE</h2>
-                <div class="spec-details">
-                    <div class="spec-property">
-                        <span class="property-name">Regulation:</span>
-                        <span class="property-value">EU 2016/679</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Applicability:</span>
-                        <span class="property-value">EU Visitors</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Data Rights:</span>
-                        <span class="property-value">8 Fundamental Rights</span>
-                    </div>
-                </div>
-                <p class="justified-text">For European Union visitors, we comply with GDPR requirements including lawfulness, fairness, transparency, purpose limitation, data minimization, accuracy, storage limitation, integrity, and confidentiality. Note that this site is hosted on GitHub Pages, operated by GitHub, Inc. (USA); any server log data referenced below may therefore be processed outside the EEA, subject to GitHub's own Data Protection Agreement and standard contractual clauses.</p>
-            </div>
-
-            <!-- Data Collection -->
-            <div class="spec-item" id="data-collection">
-                <h2>🔍 DATA COLLECTION</h2>
-                <div class="spec-details">
-                    <div class="spec-property">
-                        <span class="property-name">Forms/Registration:</span>
-                        <span class="property-value">None</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Cookies/Tracking:</span>
-                        <span class="property-value">None</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Analytics Tools:</span>
-                        <span class="property-value">None</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">GitHub Pages Logs:</span>
-                        <span class="property-value">IP, Browser, OS</span>
-                    </div>
-                </div>
-                <p class="justified-text">As a static website, we implement a privacy-by-design approach. No active data collection mechanisms are deployed. GitHub Pages (hosting provider) may collect standard server logs for security and maintenance.</p>
-            </div>
-
-            <!-- Data Security -->
-            <div class="spec-item" id="data-security">
-                <h2>🔐 DATA SECURITY</h2>
-                <div class="spec-details">
-                    <div class="spec-property">
-                        <span class="property-name">Encryption:</span>
-                        <span class="property-value">HTTPS (SSL/TLS)</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Security Headers:</span>
-                        <span class="property-value">CSP, X-Frame, X-Content</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">External Scripts:</span>
-                        <span class="property-value">None</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Tracking Protection:</span>
-                        <span class="property-value">Full</span>
-                    </div>
-                </div>
-                <p class="justified-text">Security measures include HTTPS encryption, a Content Security Policy that blocks all scripts and disallows this page from loading any embedded frames, MIME type validation, and a strict referrer policy. No external tracking or analytics scripts are loaded.</p>
-            </div>
-
-            <!-- Data Retention -->
-            <div class="spec-item" id="data-retention">
-                <h2>📁 DATA RETENTION</h2>
-                <div class="spec-details">
-                    <div class="spec-property">
-                        <span class="property-name">Active Collection:</span>
-                        <span class="property-value">None</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Retention Period:</span>
-                        <span class="property-value">N/A</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">GitHub Logs:</span>
-                        <span class="property-value">Subject to GitHub Policy</span>
-                    </div>
-                </div>
-                <p class="justified-text">Since no personal data is actively collected, no retention periods apply. Any server logs maintained by GitHub Pages are governed by GitHub's privacy policy and standard retention practices.</p>
-            </div>
-
-            <!-- Your Rights -->
-            <div class="spec-item" id="your-rights">
-                <h2>👤 YOUR RIGHTS</h2>
-                <div class="spec-details">
-                    <div class="spec-property">
-                        <span class="property-name">Access:</span>
-                        <span class="property-value">Right to Access</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Rectification:</span>
-                        <span class="property-value">Right to Correct</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Deletion:</span>
-                        <span class="property-value">Right to Erasure</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Portability:</span>
-                        <span class="property-value">Right to Data Portability</span>
-                    </div>
-                </div>
-                <p class="justified-text">Under both LGPD and GDPR, you have comprehensive rights regarding your personal data. These include access, rectification, deletion, restriction of processing, data portability, objection to processing, and protection against automated decision-making.</p>
-            </div>
-
-            <!-- Children's Privacy -->
-            <div class="spec-item" id="childrens-privacy">
-                <h2>👶 CHILDREN'S PRIVACY</h2>
-                <div class="spec-details">
-                    <div class="spec-property">
-                        <span class="property-name">Age Restriction (US):</span>
-                        <span class="property-value">Under 13</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Age Restriction (EU):</span>
-                        <span class="property-value">Under 16</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Data Collection:</span>
-                        <span class="property-value">None</span>
-                    </div>
-                </div>
-                <p class="justified-text">This website is not directed to children under 13 (United States) or 16 (European Union). We do not knowingly collect information from children. The content is technical and intended for professional audiences.</p>
-            </div>
-
-            <!-- Policy Changes -->
-            <div class="spec-item" id="policy-changes">
-                <h2>🔄 POLICY CHANGES</h2>
-                <div class="spec-details">
-                    <div class="spec-property">
-                        <span class="property-name">Update Method:</span>
-                        <span class="property-value">Periodic Review</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Effective Date:</span>
-                        <span class="property-value">Immediate Upon Posting</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Notification:</span>
-                        <span class="property-value">Updated "Last Updated" Date</span>
-                    </div>
-                </div>
-                <p class="justified-text">We may update this Privacy Policy periodically to reflect changes in our practices or legal requirements. The updated version will be effective immediately upon posting, with the "Last Updated" date indicating the most recent revision.</p>
-            </div>
-
-            <!-- Important Notice -->
-            <div class="highlight-box" id="important-notice">
-                <h2>⚠️ IMPORTANT NOTICE</h2>
-                <p class="justified-text"><strong>This is a static portfolio website.</strong> We do not collect personal data through forms, analytics, or tracking tools. Any data collection mentioned is hypothetical for compliance demonstration purposes. GitHub Pages may collect basic server logs as outlined in their privacy policy.</p>
-            </div>
-
-            <!-- Contact Information -->
-            <div class="contact-info" id="contact-information">
-                <h2>📧 CONTACT INFORMATION</h2>
-                <div class="spec-details">
-                    <div class="spec-property">
-                        <span class="property-name">Responsible:</span>
-                        <span class="property-value">Gerivan Costa dos Santos</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Email:</span>
-                        <span class="property-value">ask@gerivan.me</span>
-                    </div>
-                    <div class="spec-property">
-                        <span class="property-name">Website:</span>
-                        <span class="property-value">https://gerivan.me</span>
-                    </div>
-                </div>
-                <p class="justified-text">For any questions about this Privacy Policy, data protection inquiries, or to exercise your rights under LGPD/GDPR, please contact us using the information above. We aim to respond within 7 business days.</p>
-            </div>
-        </div>
-        <a class="back-top" href="#top">↑ Back to top</a>
+<header class="topbar">
+  <div class="wrap tb-in">
+    <a class="brand" id="lgHome" href="/" data-href-en="/" data-href-pt="/index-pt.html" aria-label="gerivan.me"><svg viewBox="0 0 512 512" aria-hidden="true"><path class="b-f" d="M60 14H404L498 108V452L452 498H108L14 404V60Z"/><path class="b-g" d="M352 172L324 144H188L144 188V324L188 368H324L368 324V262H262"/></svg><span>GERIVAN<em>.ME</em></span></a>
+    <nav class="tb-nav lg-nav" aria-label="Legal"><ul><li><a class="lg-doclink" href="/privacy.html" aria-current=page><span aria-hidden="true">🔒</span> <span class="l-en">Privacy Policy</span><span class="l-pt" lang="pt-BR">Política de Privacidade</span></a></li><li><a class="lg-doclink" href="/terms.html"><span aria-hidden="true">⚖️</span> <span class="l-en">Terms of Use</span><span class="l-pt" lang="pt-BR">Termos de Uso</span></a></li><li><a class="lg-doclink" href="/code-of-conduct.html"><span aria-hidden="true">🤝</span> <span class="l-en">Code of Conduct</span><span class="l-pt" lang="pt-BR">Código de Conduta</span></a></li></ul></nav>
+    <div class="tb-act">
+      <div class="lg-switch lg-switch-top" role="group" aria-label="Reading language / Idioma de leitura"><button type="button" data-set-lang="en" aria-pressed="true" lang="en" title="English">EN</button><button type="button" data-set-lang="pt" aria-pressed="false" lang="pt-BR" title="Português">PT</button></div>
+      <button class="ibtn" id="themeBtn" type="button" title="Switch light / dark theme"><span aria-hidden="true" class="th-i"></span><span class="sr"><span class="l-en">Switch light / dark theme</span><span class="l-pt" lang="pt-BR">Alternar tema claro / escuro</span></span></button>
     </div>
+  </div>
+  <div class="prog" id="prog"></div>
+</header>
 
-    <footer>
-        <div class="container">
-            <p>Copyright © 2025-2026 Gerivan Costa dos Santos</p>
-            <p>Privacy Policy • <a href="https://gerivan.me/terms.html">Terms of Use</a> • <a href="https://gerivan.me/code-of-conduct.html">Code of Conduct</a></p>
-            <p>All Rights Reserved • Secure Connection Active</p>
-        </div>
-    </footer>
+<main id="main" class="wrap lg-main" tabindex="-1">
+  <div class="lg-langbar frame">
+    <p><span class="lg-globe" aria-hidden="true">🌐</span> <span class="l-en">Reading language</span><span class="l-pt" lang="pt-BR">Idioma de leitura</span></p>
+    <div class="lg-switch lg-switch-big" role="group" aria-label="Reading language / Idioma de leitura"><button type="button" data-set-lang="en" aria-pressed="true" lang="en" title="English">EN</button><button type="button" data-set-lang="pt" aria-pressed="false" lang="pt-BR" title="Português">PT</button></div>
+  </div>
+  <p class="lg-nojs">Your browser has JavaScript turned off, so both languages are shown: English first, then Portuguese. · <span lang="pt-BR">O JavaScript do seu navegador está desligado, por isso os dois idiomas aparecem: primeiro inglês, depois português.</span></p>
+<article class="doc doc-en" lang="en" aria-labelledby="doc-title">
+  <header class="lg-hero">
+    <p class="tag"><span>Legal · 01</span></p>
+    <h1 id="doc-title"><span class="lg-ico" aria-hidden="true">🔒</span>Privacy Policy</h1>
+    <p class="lg-lede">How this website treats your information — in short: no forms, no analytics, no tracking.</p>
+    <ul class="lg-meta">
+      <li><span>Last updated</span><b>December 3, 2026</b></li>
+      <li><span>Effective date</span><b>December 3, 2025</b></li>
+      <li><span>⏱</span><b>3 min read</b></li>
+    </ul>
+  </header>
+  <div class="lg-grid">
+    <nav class="lg-toc frame" aria-label="Contents"><p class="lg-toc-h">Contents</p><ol><li><a href="#introduction"><span class="lg-tn" aria-hidden="true">01</span>Introduction</a></li><li><a href="#compliance-framework"><span class="lg-tn" aria-hidden="true">02</span>Compliance framework</a></li><li><a href="#lgpd"><span class="lg-tn" aria-hidden="true">03</span>Brazilian LGPD compliance</a></li><li><a href="#gdpr"><span class="lg-tn" aria-hidden="true">04</span>EU GDPR compliance</a></li><li><a href="#data-collection"><span class="lg-tn" aria-hidden="true">05</span>Data collection</a></li><li><a href="#data-security"><span class="lg-tn" aria-hidden="true">06</span>Data security</a></li><li><a href="#data-retention"><span class="lg-tn" aria-hidden="true">07</span>Data retention</a></li><li><a href="#your-rights"><span class="lg-tn" aria-hidden="true">08</span>Your rights</a></li><li><a href="#children"><span class="lg-tn" aria-hidden="true">09</span>Children&#x27;s privacy</a></li><li><a href="#policy-changes"><span class="lg-tn" aria-hidden="true">10</span>Policy changes</a></li><li><a href="#important-notice"><span class="lg-tn" aria-hidden="true">11</span>Important notice</a></li><li><a href="#contact-information"><span class="lg-tn" aria-hidden="true">12</span>Contact information</a></li></ol></nav>
+    <div class="lg-body"><section class="lg-sec" id="introduction" aria-labelledby="introduction-h"><h2 id="introduction-h"><span class="lg-n" aria-hidden="true">01</span><span class="lg-si" aria-hidden="true">📋</span>Introduction</h2><p>Welcome to Gerivan Costa's portfolio website. This Privacy Policy explains how we collect, use, disclose and safeguard your information when you visit our website. Please read it carefully. If you do not agree with the terms of this Privacy Policy, please do not access the site.</p></section><section class="lg-sec" id="compliance-framework" aria-labelledby="compliance-framework-h"><h2 id="compliance-framework-h"><span class="lg-n" aria-hidden="true">02</span><span class="lg-si" aria-hidden="true">⚖️</span>Compliance framework</h2><p>This website operates in full compliance with Brazilian and European data protection regulations, implementing all required principles and safeguards for user privacy.</p></section><section class="lg-sec" id="lgpd" aria-labelledby="lgpd-h"><h2 id="lgpd-h"><span class="lg-n" aria-hidden="true">03</span><span class="lg-si" aria-hidden="true">🇧🇷</span>Brazilian LGPD compliance</h2><p>Our data processing follows the principles of the LGPD (Brazilian General Data Protection Law), including purpose limitation, data minimization, transparency, security and accountability. All data subjects have guaranteed rights under Brazilian law.</p></section><section class="lg-sec" id="gdpr" aria-labelledby="gdpr-h"><h2 id="gdpr-h"><span class="lg-n" aria-hidden="true">04</span><span class="lg-si" aria-hidden="true">🇪🇺</span>EU GDPR compliance</h2><p>For European Union visitors, we comply with GDPR requirements, including lawfulness, fairness, transparency, purpose limitation, data minimization, accuracy, storage limitation, integrity and confidentiality. Note that this site is hosted on GitHub Pages, operated by GitHub, Inc. (USA); any server log data referenced below may therefore be processed outside the EEA, subject to GitHub's own Data Protection Agreement and standard contractual clauses.</p></section><section class="lg-sec" id="data-collection" aria-labelledby="data-collection-h"><h2 id="data-collection-h"><span class="lg-n" aria-hidden="true">05</span><span class="lg-si" aria-hidden="true">🔍</span>Data collection</h2><p>As a static website, we follow a privacy-by-design approach. No active data collection mechanisms are deployed. GitHub Pages (the hosting provider) may collect standard server logs for security and maintenance.</p></section><section class="lg-sec" id="data-security" aria-labelledby="data-security-h"><h2 id="data-security-h"><span class="lg-n" aria-hidden="true">06</span><span class="lg-si" aria-hidden="true">🔐</span>Data security</h2><p>Security measures on this page include HTTPS encryption, a strict Content Security Policy that blocks third-party scripts, inline code and embedded frames, MIME type validation and a strict referrer policy. The only script on this page is a small first-party file that switches the reading language (EN/PT) and the light/dark theme; your choice is stored only in your own browser (localStorage) and is never sent to any server. No external tracking or analytics scripts are loaded.</p></section><section class="lg-sec" id="data-retention" aria-labelledby="data-retention-h"><h2 id="data-retention-h"><span class="lg-n" aria-hidden="true">07</span><span class="lg-si" aria-hidden="true">📁</span>Data retention</h2><p>Since no personal data is actively collected, no retention periods apply. Any server logs maintained by GitHub Pages are governed by GitHub's privacy policy and standard retention practices.</p></section><section class="lg-sec" id="your-rights" aria-labelledby="your-rights-h"><h2 id="your-rights-h"><span class="lg-n" aria-hidden="true">08</span><span class="lg-si" aria-hidden="true">👤</span>Your rights</h2><p>Under both the LGPD and the GDPR, you have comprehensive rights regarding your personal data. These include access, rectification, deletion, restriction of processing, data portability, objection to processing and protection against automated decision-making.</p></section><section class="lg-sec" id="children" aria-labelledby="children-h"><h2 id="children-h"><span class="lg-n" aria-hidden="true">09</span><span class="lg-si" aria-hidden="true">👶</span>Children&#x27;s privacy</h2><p>This website is not directed to children under 13 (United States) or 16 (European Union). We do not knowingly collect information from children. The content is technical and intended for professional audiences.</p></section><section class="lg-sec" id="policy-changes" aria-labelledby="policy-changes-h"><h2 id="policy-changes-h"><span class="lg-n" aria-hidden="true">10</span><span class="lg-si" aria-hidden="true">🔄</span>Policy changes</h2><p>We may update this Privacy Policy periodically to reflect changes in our practices or legal requirements. The updated version takes effect immediately upon posting, and the “Last updated” date indicates the most recent revision.</p></section><section class="lg-sec" id="important-notice" aria-labelledby="important-notice-h"><h2 id="important-notice-h"><span class="lg-n" aria-hidden="true">11</span><span class="lg-si" aria-hidden="true">⚠️</span>Important notice</h2><p>This is a static portfolio website. We do not collect personal data through forms, analytics or tracking tools. Any data collection mentioned is hypothetical, for compliance demonstration purposes. GitHub Pages may collect basic server logs as outlined in its privacy policy.</p></section><section class="lg-sec" id="contact-information" aria-labelledby="contact-information-h"><h2 id="contact-information-h"><span class="lg-n" aria-hidden="true">12</span><span class="lg-si" aria-hidden="true">📧</span>Contact information</h2><p>For any questions about this Privacy Policy, data protection inquiries, or to exercise your rights under the LGPD/GDPR, please email <a href="mailto:ask@gerivan.me">ask@gerivan.me</a>. We aim to respond within 7 business days.</p><div class="lg-contact"><a class="frame lg-ci" href="mailto:ask@gerivan.me"><span class="lg-ci-i" aria-hidden="true">📫</span><span class="lg-ci-k">Email</span><span class="lg-ci-v">ask@gerivan.me</span></a><a class="frame lg-ci" href="https://github.com/gerivanc/gerivanc/issues" target="_blank" rel="noopener noreferrer"><span class="lg-ci-i" aria-hidden="true">💬</span><span class="lg-ci-k">Public questions</span><span class="lg-ci-v">GitHub Issues ↗</span></a></div></section></div>
+  </div>
+</article>
+<article class="doc doc-pt" lang="pt-BR" aria-labelledby="pt-doc-title">
+  <header class="lg-hero">
+    <p class="tag"><span>Jurídico · 01</span></p>
+    <h1 id="pt-doc-title"><span class="lg-ico" aria-hidden="true">🔒</span>Política de Privacidade</h1>
+    <p class="lg-lede">Como este site trata as suas informações — em resumo: sem formulários, sem analytics, sem rastreamento.</p>
+    <ul class="lg-meta">
+      <li><span>Última atualização</span><b>3 de dezembro de 2026</b></li>
+      <li><span>Data de vigência</span><b>3 de dezembro de 2025</b></li>
+      <li><span>⏱</span><b>3 min de leitura</b></li>
+    </ul>
+  </header>
+  <div class="lg-grid">
+    <nav class="lg-toc frame" aria-label="Sumário"><p class="lg-toc-h">Sumário</p><ol><li><a href="#pt-introduction"><span class="lg-tn" aria-hidden="true">01</span>Introdução</a></li><li><a href="#pt-compliance-framework"><span class="lg-tn" aria-hidden="true">02</span>Marco de conformidade</a></li><li><a href="#pt-lgpd"><span class="lg-tn" aria-hidden="true">03</span>Conformidade com a LGPD (Brasil)</a></li><li><a href="#pt-gdpr"><span class="lg-tn" aria-hidden="true">04</span>Conformidade com o GDPR (União Europeia)</a></li><li><a href="#pt-data-collection"><span class="lg-tn" aria-hidden="true">05</span>Coleta de dados</a></li><li><a href="#pt-data-security"><span class="lg-tn" aria-hidden="true">06</span>Segurança dos dados</a></li><li><a href="#pt-data-retention"><span class="lg-tn" aria-hidden="true">07</span>Retenção de dados</a></li><li><a href="#pt-your-rights"><span class="lg-tn" aria-hidden="true">08</span>Seus direitos</a></li><li><a href="#pt-children"><span class="lg-tn" aria-hidden="true">09</span>Privacidade de crianças</a></li><li><a href="#pt-policy-changes"><span class="lg-tn" aria-hidden="true">10</span>Alterações desta política</a></li><li><a href="#pt-important-notice"><span class="lg-tn" aria-hidden="true">11</span>Aviso importante</a></li><li><a href="#pt-contact-information"><span class="lg-tn" aria-hidden="true">12</span>Informações de contato</a></li></ol></nav>
+    <div class="lg-body"><section class="lg-sec" id="pt-introduction" aria-labelledby="pt-introduction-h"><h2 id="pt-introduction-h"><span class="lg-n" aria-hidden="true">01</span><span class="lg-si" aria-hidden="true">📋</span>Introdução</h2><p>Bem-vindo ao site-portfólio de Gerivan Costa. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos as suas informações quando você visita o nosso site. Leia-a com atenção. Se você não concordar com os termos desta Política de Privacidade, não acesse o site.</p></section><section class="lg-sec" id="pt-compliance-framework" aria-labelledby="pt-compliance-framework-h"><h2 id="pt-compliance-framework-h"><span class="lg-n" aria-hidden="true">02</span><span class="lg-si" aria-hidden="true">⚖️</span>Marco de conformidade</h2><p>Este site opera em plena conformidade com as normas brasileiras e europeias de proteção de dados, aplicando todos os princípios e salvaguardas exigidos para a privacidade dos usuários.</p></section><section class="lg-sec" id="pt-lgpd" aria-labelledby="pt-lgpd-h"><h2 id="pt-lgpd-h"><span class="lg-n" aria-hidden="true">03</span><span class="lg-si" aria-hidden="true">🇧🇷</span>Conformidade com a LGPD (Brasil)</h2><p>O tratamento de dados segue os princípios da LGPD (Lei Geral de Proteção de Dados Pessoais), entre eles finalidade, necessidade (minimização de dados), transparência, segurança e responsabilização e prestação de contas. Todos os titulares de dados têm seus direitos garantidos pela legislação brasileira.</p></section><section class="lg-sec" id="pt-gdpr" aria-labelledby="pt-gdpr-h"><h2 id="pt-gdpr-h"><span class="lg-n" aria-hidden="true">04</span><span class="lg-si" aria-hidden="true">🇪🇺</span>Conformidade com o GDPR (União Europeia)</h2><p>Para visitantes da União Europeia, cumprimos os requisitos do GDPR (Regulamento Geral sobre a Proteção de Dados), incluindo licitude, lealdade, transparência, limitação da finalidade, minimização dos dados, exatidão, limitação da conservação, integridade e confidencialidade. Observe que este site é hospedado no GitHub Pages, operado pela GitHub, Inc. (EUA); por isso, eventuais registros de servidor mencionados abaixo podem ser tratados fora do Espaço Econômico Europeu, conforme o Acordo de Proteção de Dados do próprio GitHub e as cláusulas contratuais-padrão.</p></section><section class="lg-sec" id="pt-data-collection" aria-labelledby="pt-data-collection-h"><h2 id="pt-data-collection-h"><span class="lg-n" aria-hidden="true">05</span><span class="lg-si" aria-hidden="true">🔍</span>Coleta de dados</h2><p>Por ser um site estático, adotamos a privacidade desde a concepção (privacy by design). Nenhum mecanismo ativo de coleta de dados é utilizado. O GitHub Pages (provedor de hospedagem) pode coletar registros-padrão de servidor para fins de segurança e manutenção.</p></section><section class="lg-sec" id="pt-data-security" aria-labelledby="pt-data-security-h"><h2 id="pt-data-security-h"><span class="lg-n" aria-hidden="true">06</span><span class="lg-si" aria-hidden="true">🔐</span>Segurança dos dados</h2><p>As medidas de segurança desta página incluem criptografia HTTPS, uma Content Security Policy rígida que bloqueia scripts de terceiros, código inline e quadros incorporados, validação do tipo MIME e uma política de referência (referrer) restrita. O único script desta página é um pequeno arquivo próprio que alterna o idioma de leitura (EN/PT) e o tema claro/escuro; a sua escolha fica guardada apenas no seu próprio navegador (localStorage) e nunca é enviada a nenhum servidor. Nenhum script externo de rastreamento ou de analytics é carregado.</p></section><section class="lg-sec" id="pt-data-retention" aria-labelledby="pt-data-retention-h"><h2 id="pt-data-retention-h"><span class="lg-n" aria-hidden="true">07</span><span class="lg-si" aria-hidden="true">📁</span>Retenção de dados</h2><p>Como nenhum dado pessoal é coletado ativamente, não se aplicam prazos de retenção. Eventuais registros de servidor mantidos pelo GitHub Pages seguem a política de privacidade e as práticas-padrão de retenção do GitHub.</p></section><section class="lg-sec" id="pt-your-rights" aria-labelledby="pt-your-rights-h"><h2 id="pt-your-rights-h"><span class="lg-n" aria-hidden="true">08</span><span class="lg-si" aria-hidden="true">👤</span>Seus direitos</h2><p>Tanto pela LGPD quanto pelo GDPR, você tem amplos direitos sobre os seus dados pessoais. Entre eles: acesso, correção, eliminação, restrição do tratamento, portabilidade, oposição ao tratamento e proteção contra decisões automatizadas.</p></section><section class="lg-sec" id="pt-children" aria-labelledby="pt-children-h"><h2 id="pt-children-h"><span class="lg-n" aria-hidden="true">09</span><span class="lg-si" aria-hidden="true">👶</span>Privacidade de crianças</h2><p>Este site não é direcionado a crianças menores de 13 anos (Estados Unidos) ou de 16 anos (União Europeia). Não coletamos intencionalmente informações de crianças. O conteúdo é técnico e voltado a um público profissional.</p></section><section class="lg-sec" id="pt-policy-changes" aria-labelledby="pt-policy-changes-h"><h2 id="pt-policy-changes-h"><span class="lg-n" aria-hidden="true">10</span><span class="lg-si" aria-hidden="true">🔄</span>Alterações desta política</h2><p>Podemos atualizar esta Política de Privacidade periodicamente para refletir mudanças nas nossas práticas ou em exigências legais. A versão atualizada entra em vigor assim que for publicada, e a data de “Última atualização” indica a revisão mais recente.</p></section><section class="lg-sec" id="pt-important-notice" aria-labelledby="pt-important-notice-h"><h2 id="pt-important-notice-h"><span class="lg-n" aria-hidden="true">11</span><span class="lg-si" aria-hidden="true">⚠️</span>Aviso importante</h2><p>Este é um site-portfólio estático. Não coletamos dados pessoais por meio de formulários, ferramentas de analytics ou de rastreamento. Qualquer coleta de dados mencionada é hipotética, para fins de demonstração de conformidade. O GitHub Pages pode coletar registros básicos de servidor, conforme descrito em sua política de privacidade.</p></section><section class="lg-sec" id="pt-contact-information" aria-labelledby="pt-contact-information-h"><h2 id="pt-contact-information-h"><span class="lg-n" aria-hidden="true">12</span><span class="lg-si" aria-hidden="true">📧</span>Informações de contato</h2><p>Para dúvidas sobre esta Política de Privacidade, solicitações sobre proteção de dados ou para exercer os seus direitos previstos na LGPD/GDPR, escreva para <a href="mailto:ask@gerivan.me">ask@gerivan.me</a>. Procuramos responder em até 7 dias úteis.</p><div class="lg-contact"><a class="frame lg-ci" href="mailto:ask@gerivan.me"><span class="lg-ci-i" aria-hidden="true">📫</span><span class="lg-ci-k">E-mail</span><span class="lg-ci-v">ask@gerivan.me</span></a><a class="frame lg-ci" href="https://github.com/gerivanc/gerivanc/issues" target="_blank" rel="noopener noreferrer"><span class="lg-ci-i" aria-hidden="true">💬</span><span class="lg-ci-k">Dúvidas públicas</span><span class="lg-ci-v">GitHub Issues ↗</span></a></div></section></div>
+  </div>
+</article>
+</main>
 
+<footer class="foot lg-foot">
+  <div class="wrap">
+    <div class="lg-foot-in">
+      <div><h2 class="foot-h"><span class="l-en">Related documents</span><span class="l-pt" lang="pt-BR">Documentos relacionados</span></h2><ul class="lg-related"><li><a class="lg-doclink" href="/privacy.html" aria-current=page>🔒 <span class="l-en">Privacy Policy</span><span class="l-pt" lang="pt-BR">Política de Privacidade</span></a></li><li><a class="lg-doclink" href="/terms.html">⚖️ <span class="l-en">Terms of Use</span><span class="l-pt" lang="pt-BR">Termos de Uso</span></a></li><li><a class="lg-doclink" href="/code-of-conduct.html">🤝 <span class="l-en">Code of Conduct</span><span class="l-pt" lang="pt-BR">Código de Conduta</span></a></li></ul></div>
+      <div class="lg-foot-btns"><a class="btn" id="lgHome2" href="/" data-href-en="/" data-href-pt="/index-pt.html">← <span class="l-en">Back to gerivan.me</span><span class="l-pt" lang="pt-BR">Voltar ao gerivan.me</span></a></div>
+    </div>
+    <p class="foot-copy">© 2025–2026 Gerivan Costa dos Santos · <span class="l-en">All rights reserved</span><span class="l-pt" lang="pt-BR">Todos os direitos reservados</span></p>
+  </div>
+  <a class="totop" href="#main" aria-label="Back to top">︿</a>
+</footer>
 </body>
 </html>
