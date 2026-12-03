@@ -213,7 +213,7 @@
 
   /* ---------------------------------------------------------------- scroll: progress, nav, rail, tabs, parallax */
   var prog = $('#prog'), totop = $('.totop'), ticking = false;
-  var secIds = ['top', 'welcome', 'awareness', 'projects', 'skills', 'axon', 'timeline', 'terminal', 'stats', 'contact'];
+  var secIds = ['top', 'welcome', 'spec', 'awareness', 'projects', 'compare', 'skills', 'axon', 'timeline', 'terminal', 'stats', 'contact', 'refs'];
   var secs = secIds.map(function (id) { return D.getElementById(id); }).filter(Boolean);
   var orbits = $$('.orbit'), echoes = $$('.echo');
   function onScroll() {
@@ -249,7 +249,8 @@
     el.textContent = '0';
     onSeen(el, function () {
       var t0 = performance.now(), dur = 1400;
-      (function step(t) { var k = Math.min(1, (t - t0) / dur); el.textContent = String(Math.round(to * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(step); })(t0);
+      var loc = el.getAttribute('data-loc'); function f(n) { return loc ? n.toLocaleString(loc) : String(n); }
+      (function step(t) { var k = Math.min(1, (t - t0) / dur); el.textContent = f(Math.round(to * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(step); })(t0);
     });
   });
 
@@ -497,6 +498,44 @@
   if (ib) ib.addEventListener('click', function () { if (!deferred) return; deferred.prompt(); deferred.userChoice.finally(function () { deferred = null; ib.hidden = true; }); });
 
   /* ---------------------------------------------------------------- static redraw (theme / motion change) */
+
+  /* ---------------------------------------------------------------- Before × After comparison (ASUS-style) */
+  $$('[data-cmp]').forEach(function (box) {
+    var tabs = $$('.cmp-tab', box);
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab; t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1;
+        var p = D.getElementById(t.getAttribute('aria-controls')); if (p) p.hidden = !on;
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t); });
+      t.addEventListener('keydown', function (e) {
+        var k = e.key, n = null;
+        if (k === 'ArrowRight') n = tabs[(i + 1) % tabs.length]; else if (k === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+        else if (k === 'Home') n = tabs[0]; else if (k === 'End') n = tabs[tabs.length - 1];
+        if (n) { e.preventDefault(); select(n, true); }
+      });
+    });
+    $$('.cmp-panel', box).forEach(function (panel) {
+      var stage = $('.cmp-stage', panel), range = $('.cmp-range', panel);
+      function set(v) { v = Math.max(0, Math.min(100, v)); stage.style.setProperty('--x', v + '%'); if (+range.value !== Math.round(v)) range.value = Math.round(v); }
+      range.addEventListener('input', function () { set(+range.value); });
+      var drag = false;
+      function at(e) { var r = stage.getBoundingClientRect(); set((e.clientX - r.left) / r.width * 100); }
+      stage.addEventListener('pointerdown', function (e) { drag = true; stage.classList.remove('hint'); try { stage.setPointerCapture(e.pointerId); } catch (x) {} at(e); });
+      stage.addEventListener('pointermove', function (e) { if (drag) at(e); });
+      ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (ev) { stage.addEventListener(ev, function () { drag = false; }); });
+      /* first-view hint: slide from "before" to the middle */
+      onSeen(stage, function () {
+        if (!moving()) return;
+        set(88);
+        setTimeout(function () { stage.classList.add('hint'); set(50); setTimeout(function () { stage.classList.remove('hint'); }, 1000); }, 450);
+      }, .4);
+    });
+  });
+
   function redrawStatic() { loops.forEach(function (L) { try { L.fn(0, true); } catch (e) {} }); onScroll(); }
 
   requestAnimationFrame(frame);
