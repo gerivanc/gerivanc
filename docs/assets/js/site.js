@@ -457,26 +457,40 @@
   var to = $('.term-out');
   if (to) typeLoop($('#termType'), json(to, 'data-cmds'), { type: 38, del: 12, hold: 1300, start: 1200 });
 
-  /* ---------------------------------------------------------------- GitHub live stats (read-only public API, cached per session) */
+  /* ---------------------------------------------------------------- GitHub live stats
+     The page already shows a build-time snapshot. Live numbers come from the public API
+     (limit: 60 requests/hour per IP, shared by every browser on the same network), so they
+     are cached for 6 h in localStorage and requested at most once per visit window. */
   (function gh() {
     var box = $('#ghLive'); if (!box) return;
+    var note = $('#ghNote'), TTL = 6 * 3600 * 1000;
     function paint(d) {
-      var f = function (k, v) { var b = $('[data-gh="' + k + '"]', box); if (b) b.textContent = v; };
-      f('public_repos', String(d.public_repos)); f('followers', String(d.followers)); f('stars', String(d.stars)); f('since', String(d.since));
+      ['public_repos', 'followers', 'stars', 'since'].forEach(function (k) {
+        var b = $('[data-gh="' + k + '"]', box); if (b && d[k] !== undefined && d[k] !== null) b.textContent = String(d[k]);
+      });
     }
-    var cached = sstore('gh'); if (cached) { try { paint(JSON.parse(cached)); return; } catch (e) {} }
+    function say(attr) { if (note && box.getAttribute(attr)) note.textContent = box.getAttribute(attr); }
+    var c = null; try { c = JSON.parse(store('gh') || 'null'); } catch (e) { c = null; }
+    if (c && c.d) { paint(c.d); say('data-live'); if (Date.now() - c.t < TTL) return; }
     onSeen(box, function () {
-      if (!window.fetch) return;
+      if (!window.fetch) { say('data-snap'); return; }
       var data = {};
       fetch('https://api.github.com/users/gerivanc', { headers: { Accept: 'application/vnd.github+json' } })
-        .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+        .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
         .then(function (u) {
           data.public_repos = u.public_repos; data.followers = u.followers; data.since = new Date(u.created_at).getFullYear();
-          return fetch('https://api.github.com/users/gerivanc/repos?per_page=100&type=owner');
+          return fetch('https://api.github.com/users/gerivanc/repos?per_page=100&type=owner', { headers: { Accept: 'application/vnd.github+json' } });
         })
-        .then(function (r) { if (!r.ok) throw 0; return r.json(); })
-        .then(function (repos) { data.stars = repos.reduce(function (s, r) { return s + (r.fork ? 0 : r.stargazers_count); }, 0); paint(data); sstore('gh', JSON.stringify(data)); })
-        .catch(function () { if (data.public_repos !== undefined) { data.stars = '★'; paint(data); } else { $('#ghNote').textContent = box.getAttribute('data-off'); } });
+        .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
+        .then(function (repos) {
+          data.stars = repos.reduce(function (s, r) { return s + (r.fork ? 0 : r.stargazers_count); }, 0);
+          paint(data); say('data-live'); store('gh', JSON.stringify({ t: Date.now(), d: data }));
+        })
+        .catch(function () {
+          // quota used up / offline / blocked: keep what is on screen (cache or snapshot) and say how old it is
+          if (data.public_repos !== undefined) paint(data);
+          if (!(c && c.d)) say('data-snap');
+        });
     }, .01);
   })();
 
@@ -492,10 +506,64 @@
   /* ---------------------------------------------------------------- copy e-mail */
   var cm = $('#copyMail'); if (cm) cm.addEventListener('click', function () { copy(cm.getAttribute('data-mail'), cm.getAttribute('data-ok')); });
 
-  /* ---------------------------------------------------------------- PWA install */
-  var deferred, ib = $('#installBtn');
-  addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; if (ib) ib.hidden = false; });
-  if (ib) ib.addEventListener('click', function () { if (!deferred) return; deferred.prompt(); deferred.userChoice.finally(function () { deferred = null; ib.hidden = true; }); });
+  /* ---------------------------------------------------------------- PWA install: top card, EN / PT
+     The installed app opens in the language chosen on the card (site.webmanifest = EN,
+     site-pt.webmanifest = PT). Snoozed for 14 days after "Not now". */
+  (function pwa() {
+    var card = $('#pwa'), ib = $('#installBtn'); if (!card) return;
+    var T = json(card, 'data-pwa'), page = card.getAttribute('data-page-lang'), cur = page, deferred = null;
+    var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+    var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (/macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+    var SNOOZE = 14 * 864e5, wanted = /[?&]install=1\b/.test(location.search);
+    if (standalone || store('pwa-installed') === '1') return;
+    function snoozed() { var t = +store('pwa-snooze') || 0; return Date.now() - t < SNOOZE; }
+    function fill() {
+      var t = T[cur]; if (!t) return;
+      card.setAttribute('lang', cur === 'pt' ? 'pt-BR' : 'en');
+      $('#pwaT').textContent = t.title; $('#pwaP').textContent = t.text;
+      $$('.pwa-perks li', card).forEach(function (li, i) { li.textContent = t.perks[i] || ''; });
+      $('.pwa-q', card).textContent = t.question;
+      $('.pwa-ios', card).textContent = t.ios;
+      $('.pwa-ios', card).hidden = !ios;
+      $('#pwaYes').textContent = ios ? t.ios_ok : (cur === page ? t.yes : t.yes_other);
+      $('#pwaNo').textContent = t.no; $('#pwaNo').hidden = ios;
+      $('#pwaX').setAttribute('aria-label', t.close);
+      $$('[data-pl]', card).forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-pl') === cur ? 'true' : 'false'); });
+    }
+    function show() { fill(); card.hidden = false; requestAnimationFrame(function () { card.classList.add('in'); }); }
+    function hide(snooze) {
+      card.classList.remove('in'); setTimeout(function () { card.hidden = true; }, 350);
+      if (snooze) store('pwa-snooze', String(Date.now()));
+    }
+    function autoShow(delay) {
+      if (!card.hidden || (!wanted && snoozed())) return;
+      var go = function () { setTimeout(show, wanted ? 400 : delay); };
+      var boot = $('#boot');
+      if (boot && boot.classList.contains('on')) {
+        var mo = new MutationObserver(function () { if (!boot.classList.contains('on')) { mo.disconnect(); go(); } });
+        mo.observe(boot, { attributes: true, attributeFilter: ['class'] });
+      } else go();
+    }
+    $$('[data-pl]', card).forEach(function (b) { b.addEventListener('click', function () { cur = b.getAttribute('data-pl'); fill(); }); });
+    $('#pwaNo').addEventListener('click', function () { hide(true); });
+    $('#pwaX').addEventListener('click', function () { hide(true); });
+    D.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !card.hidden) hide(true); });
+    $('#pwaYes').addEventListener('click', function () {
+      if (ios) { hide(true); return; }
+      if (cur !== page) { location.href = (cur === 'pt' ? '/index-pt.html' : '/') + '?install=1'; return; }
+      if (!deferred) { hide(false); return; }
+      deferred.prompt();
+      deferred.userChoice.then(function (ch) { hide(ch && ch.outcome !== 'accepted'); }).catch(function () { hide(false); });
+      deferred = null;
+    });
+    addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; if (ib) ib.hidden = false; autoShow(3500); });
+    addEventListener('appinstalled', function () {
+      store('pwa-installed', '1'); deferred = null; if (ib) ib.hidden = true; hide(false);
+      toast((T[cur] || T.en).installed);
+    });
+    if (ib) ib.addEventListener('click', function () { if (card.hidden) show(); else hide(false); });
+    if (ios && !standalone) { if (ib) ib.hidden = false; autoShow(3500); }
+  })();
 
   /* ---------------------------------------------------------------- static redraw (theme / motion change) */
 

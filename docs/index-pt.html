@@ -32,14 +32,14 @@
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="gerivan.me">
-<link rel="manifest" href="/site.webmanifest">
+<link rel="manifest" href="/site-pt.webmanifest">
 <link rel="preload" href="/fonts/orbitron-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=2027.1.2">
-<link rel="stylesheet" href="/assets/css/xmas.css?v=2027.1.2">
-<script src="/assets/js/prefs.js?v=2027.1.2"></script>
-<script src="/assets/js/site.js?v=2027.1.2" defer></script>
-<script src="/assets/js/xmas.js?v=2027.1.2" defer></script>
+<link rel="stylesheet" href="/assets/css/site.css?v=2027.1.5">
+<link rel="stylesheet" href="/assets/css/xmas.css?v=2027.1.5">
+<script src="/assets/js/prefs.js?v=2027.1.5"></script>
+<script src="/assets/js/site.js?v=2027.1.5" defer></script>
+<script src="/assets/js/xmas.js?v=2027.1.5" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Gerivan Costa dos Santos", "alternateName": "Gerivan Costa", "url": "https://gerivan.me/", "email": "mailto:ask@gerivan.me", "image": "https://gerivan.me/web-app-manifest-512x512.png", "jobTitle": "Developer · Cybersecurity", "address": {"@type": "PostalAddress", "addressCountry": "BR"}, "sameAs": ["https://github.com/gerivanc", "https://isni.org/isni/0000000530651370"], "knowsAbout": ["Cybersecurity", "Password security", "Entropy", "Email authentication", "SPF", "DKIM", "DMARC", "MTA-STS", "FIDO2", "Python", "C++", "JavaScript"]}</script>
 </head>
 <body>
@@ -70,6 +70,20 @@
   <div class="prog" id="prog"></div>
   <div class="garland" aria-hidden="true"><ul id="garland"></ul></div>
 </header>
+
+<div class="pwa frame" id="pwa" role="dialog" aria-modal="false" aria-labelledby="pwaT" aria-describedby="pwaP" hidden data-page-lang="pt" data-pwa='{&quot;en&quot;: {&quot;title&quot;: &quot;Welcome to gerivan.me! 👋&quot;, &quot;text&quot;: &quot;Install this site as an app and keep the projects, security tools and news one tap away.&quot;, &quot;perks&quot;: [&quot;⚡ Opens in its own window — fast and distraction-free&quot;, &quot;📌 An icon on your home screen, taskbar or Start menu&quot;, &quot;🧹 No account needed — uninstall anytime in one click&quot;], &quot;question&quot;: &quot;Would you like to install gerivan.me?&quot;, &quot;yes&quot;: &quot;⤓ Install the app&quot;, &quot;yes_other&quot;: &quot;⤓ Install in English&quot;, &quot;no&quot;: &quot;Not now&quot;, &quot;close&quot;: &quot;Close&quot;, &quot;lang_label&quot;: &quot;Language&quot;, &quot;ios&quot;: &quot;On iPhone or iPad: tap Share ⬆️ in Safari and then “Add to Home Screen” ➕.&quot;, &quot;ios_ok&quot;: &quot;Got it&quot;, &quot;installed&quot;: &quot;Installed! Look for gerivan.me among your apps. 🎉&quot;}, &quot;pt&quot;: {&quot;title&quot;: &quot;Bem-vindo ao gerivan.me! 👋&quot;, &quot;text&quot;: &quot;Instale este site como um aplicativo e deixe os projetos, as ferramentas de segurança e as novidades a um toque de distância.&quot;, &quot;perks&quot;: [&quot;⚡ Abre na própria janela — rápido e sem distrações&quot;, &quot;📌 Um ícone na tela inicial, na barra de tarefas ou no menu Iniciar&quot;, &quot;🧹 Não precisa de conta — desinstale quando quiser, com um clique&quot;], &quot;question&quot;: &quot;Deseja instalar o gerivan.me?&quot;, &quot;yes&quot;: &quot;⤓ Instalar o aplicativo&quot;, &quot;yes_other&quot;: &quot;⤓ Instalar em português&quot;, &quot;no&quot;: &quot;Agora não&quot;, &quot;close&quot;: &quot;Fechar&quot;, &quot;lang_label&quot;: &quot;Idioma&quot;, &quot;ios&quot;: &quot;No iPhone ou iPad: toque em Compartilhar ⬆️ no Safari e depois em “Adicionar à Tela de Início” ➕.&quot;, &quot;ios_ok&quot;: &quot;Entendi&quot;, &quot;installed&quot;: &quot;Instalado! Procure o gerivan.me entre os seus aplicativos. 🎉&quot;}}'>
+  <div class="pwa-top">
+    <span class="pwa-logo" aria-hidden="true"><svg viewBox="0 0 512 512"><path class="b-f" d="M60 14H404L498 108V452L452 498H108L14 404V60Z"/><path class="b-g" d="M352 172L324 144H188L144 188V324L188 368H324L368 324V262H262"/></svg></span>
+    <div class="pwa-langs" role="group" aria-label="Language / Idioma"><button type="button" data-pl="en" aria-pressed="false">EN</button><button type="button" data-pl="pt" aria-pressed="true">PT</button></div>
+    <button type="button" class="pwa-x" id="pwaX" aria-label="Fechar">✕</button>
+  </div>
+  <p class="pwa-t" id="pwaT">Bem-vindo ao gerivan.me! 👋</p>
+  <p class="pwa-p" id="pwaP">Instale este site como um aplicativo e deixe os projetos, as ferramentas de segurança e as novidades a um toque de distância.</p>
+  <ul class="pwa-perks"><li>⚡ Abre na própria janela — rápido e sem distrações</li><li>📌 Um ícone na tela inicial, na barra de tarefas ou no menu Iniciar</li><li>🧹 Não precisa de conta — desinstale quando quiser, com um clique</li></ul>
+  <p class="pwa-q">Deseja instalar o gerivan.me?</p>
+  <p class="pwa-ios" hidden>No iPhone ou iPad: toque em Compartilhar ⬆️ no Safari e depois em “Adicionar à Tela de Início” ➕.</p>
+  <div class="pwa-btns"><button type="button" class="btn" id="pwaYes">⤓ Instalar o aplicativo</button><button type="button" class="btn btn-ghost" id="pwaNo">Agora não</button></div>
+</div>
 
 <div class="a11y frame" id="a11y" role="dialog" aria-modal="false" aria-labelledby="a11yT" hidden>
   <p class="a11y-t" id="a11yT">Exibição</p>
@@ -424,13 +438,13 @@ total 136
 <section class="sec reveal" id="stats" aria-labelledby="stats-title">
   <div class="wrap">
     <header class="sec-head"><div class="echo" aria-hidden="true"><span>TELEMETRIA</span><span>TELEMETRIA</span><span>TELEMETRIA</span></div><p class="tag "><span>Estatísticas do GitHub</span></p><h2 class="sec-title" id="stats-title">Estatísticas do GitHub</h2><p class="sec-intro">Gráficos destacando minha atividade recente, sequência de contribuições e engajamento com projetos de código aberto.</p></header>
-    <ul class="gh-live" id="ghLive" data-off="API do GitHub indisponível agora — abra o perfil para ver os números ao vivo.">
-      <li class="frame"><b data-gh="public_repos">—</b><span>Repositórios públicos</span></li>
-      <li class="frame"><b data-gh="stars">—</b><span>Estrelas recebidas</span></li>
-      <li class="frame"><b data-gh="followers">—</b><span>Seguidores</span></li>
-      <li class="frame"><b data-gh="since">—</b><span>No GitHub desde</span></li>
+    <ul class="gh-live" id="ghLive" data-off="API do GitHub indisponível agora — abra o perfil para ver os números ao vivo." data-live="Ao vivo pela API do GitHub · atualizado a cada 6 horas" data-snap="Retrato de 04/12/2026 · os números ao vivo aparecem assim que a API do GitHub responder.">
+      <li class="frame"><b data-gh="public_repos">9</b><span>Repositórios públicos</span></li>
+      <li class="frame"><b data-gh="stars">44</b><span>Estrelas recebidas</span></li>
+      <li class="frame"><b data-gh="followers">590</b><span>Seguidores</span></li>
+      <li class="frame"><b data-gh="since">2022</b><span>No GitHub desde</span></li>
     </ul>
-    <p class="note dim gh-note" id="ghNote">Ao vivo pela API do GitHub · atualiza a cada visita</p>
+    <p class="note dim gh-note" id="ghNote">Ao vivo pela API do GitHub · atualizado a cada 6 horas</p>
     <div class="graphs">
       <figure class="frame g-wide"><img src="https://github-readme-activity-graph.vercel.app/graph?username=gerivanc&amp;theme=react-dark&amp;bg_color=00000000&amp;color=5ce1ff&amp;line=3ee6ff&amp;point=ff2bd6&amp;area=true&amp;area_color=3ee6ff&amp;hide_border=true" alt="Gráfico de atividade de contribuições de gerivanc no GitHub" loading="lazy" decoding="async" width="1100" height="300"></figure>
       <figure class="frame"><img src="https://streak-stats.demolab.com/?user=gerivanc&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=3EE6FF&amp;fire=FF2BD6&amp;currStreakLabel=3EE6FF" alt="Sequência de contribuições de gerivanc no GitHub" loading="lazy" decoding="async" width="495" height="195"></figure>

@@ -667,3 +667,34 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -3; pointer-even
 .tb-views img { display: block; height: 24px; width: auto; }
 @media (max-width: 1280px) { .tb-views img { height: 20px; } }
 @media (max-width: 560px) { .tb-views { display: none; } }
+
+/* =====================================================================
+   PWA install card (top) · EN / PT · 2027.1.5
+   ===================================================================== */
+.pwa { --cut: 18px; position: fixed; z-index: 3000; top: calc(var(--hdr) + 16px); right: clamp(12px, 3vw, 36px); width: min(430px, calc(100vw - 24px)); padding: 1.15rem 1.3rem 1.25rem; opacity: 0; transform: translateY(-18px) scale(.98); transition: opacity .35s ease, transform .45s cubic-bezier(.2, .9, .3, 1.2); filter: drop-shadow(0 18px 40px rgba(0, 0, 0, .55)) drop-shadow(0 0 22px rgba(62, 230, 255, .22)); }
+.pwa.in { opacity: 1; transform: none; }
+.pwa[hidden] { display: none; }
+[data-motion="off"] .pwa { transition: none; }
+.pwa-top { display: flex; align-items: center; gap: .8rem; margin-bottom: .8rem; }
+.pwa-logo svg { display: block; width: 40px; height: 40px; }
+.pwa-logo .b-f { fill: none; stroke: var(--c); stroke-width: 26; }
+.pwa-logo .b-g { fill: none; stroke: var(--c); stroke-width: 34; stroke-linecap: square; }
+.pwa-langs { display: inline-flex; border: 1.5px solid var(--line); border-radius: 3px; overflow: hidden; margin-left: auto; }
+.pwa-langs button { min-width: 46px; height: 36px; font-family: var(--f-disp); font-weight: 700; font-size: .75rem; letter-spacing: .12em; color: var(--dim); background: transparent; border: 0; cursor: pointer; }
+.pwa-langs button + button { border-left: 1.5px solid var(--line); }
+.pwa-langs button[aria-pressed="true"] { color: #001218; background: var(--c); }
+[data-theme="light"] .pwa-langs button[aria-pressed="true"] { color: #fff; }
+.pwa-x { width: 36px; height: 36px; display: grid; place-items: center; color: var(--dim); background: transparent; border: 1px solid var(--line-soft); border-radius: 3px; cursor: pointer; font-size: .95rem; }
+.pwa-x:hover { color: var(--text); border-color: var(--c); }
+.pwa-t { font-family: var(--f-disp); font-weight: 900; font-size: 1.2rem; line-height: 1.25; color: var(--c); text-shadow: var(--tglow); }
+[data-theme="light"] .pwa-t { text-shadow: none; }
+.pwa-p { margin-top: .45rem; color: var(--mute); font-size: 1rem; line-height: 1.55; }
+.pwa-perks { list-style: none; display: grid; gap: .3rem; margin: .8rem 0; font-size: .95rem; color: var(--text); }
+.pwa-q { font-weight: 700; color: var(--text); font-size: 1.02rem; }
+.pwa-ios { margin-top: .5rem; padding: .6rem .8rem; border-left: 3px solid var(--c); background: rgba(62, 230, 255, .07); font-size: .95rem; color: var(--text); }
+.pwa-btns { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+.pwa-btns .btn { flex: 1 1 auto; justify-content: center; }
+.pwa-btns .btn[hidden] { display: none; }
+@media (max-width: 560px) { .pwa { left: 12px; right: 12px; width: auto; top: calc(var(--hdr) + 10px); } .pwa-t { font-size: 1.08rem; } }
+@media print { .pwa { display: none !important; } }
+.pwa::after { background: linear-gradient(160deg, color-mix(in srgb, var(--bg) 92%, var(--c)) 0%, var(--bg) 55%); }
