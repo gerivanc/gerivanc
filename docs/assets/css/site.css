@@ -698,3 +698,16 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -3; pointer-even
 @media (max-width: 560px) { .pwa { left: 12px; right: 12px; width: auto; top: calc(var(--hdr) + 10px); } .pwa-t { font-size: 1.08rem; } }
 @media print { .pwa { display: none !important; } }
 .pwa::after { background: linear-gradient(160deg, color-mix(in srgb, var(--bg) 92%, var(--c)) 0%, var(--bg) 55%); }
+
+/* ---- top bar fit (desktop): the bar never pushes the Aa / theme buttons off-screen ----
+   wider track for the bar only, fixed-size brand/counter/actions, a compact nav step, and two
+   fallbacks set by site.js (fitTopbar) when the content still does not fit: hide the nav, then the counter */
+.topbar .wrap { width: min(1440px, 100% - 2.5rem); }
+.tb-in > .brand, .tb-in > .tb-views, .tb-in > .tb-nav, .tb-in > .tb-act { flex-shrink: 0; }
+.tb-in.tb-compact { gap: 1rem; }
+.tb-in.tb-compact .tb-nav ul { gap: 0; }
+.tb-in.tb-compact .tb-nav a { padding: .5rem .55rem; letter-spacing: .07em; }
+.tb-in.tb-compact .tb-nav a::after { left: .55rem; right: .55rem; }
+.tb-in.tb-nonav .tb-nav { display: none; }
+.tb-in.tb-nonav .tb-act { margin-left: auto; }
+.tb-in.tb-noviews .tb-views { display: none; }
