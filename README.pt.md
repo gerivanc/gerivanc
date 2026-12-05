@@ -316,10 +316,10 @@ Attention(Q, K, V) = softmax( Q·Kᵀ / √dₖ ) · V
 
 ## 🧭 Diretrizes da Comunidade
 
-> [!IMPORTANT]
-> **Antes de abrir uma Issue, criar um Fork ou uma Branch, fazer um Commit, enviar um Pull Request ou realizar qualquer outra ação neste repositório, é obrigatório comunicar previamente o responsável e criador do repositório pelos canais oficiais:** o formulário "Fale comigo", o e-mail [ask@gerivan.me](mailto:ask@gerivan.me) ou as [Issues do GitHub](https://github.com/gerivanc/gerivanc/issues).
+> [!TIP]
+> **Contribuições são bem-vindas — não é preciso pedir permissão.** Qualquer pessoa pode abrir uma Issue, fazer fork deste repositório, criar uma branch, fazer commits e enviar um Pull Request, como permitem a [Licença MIT](LICENSE.md) e os termos do GitHub. Para mudanças maiores, abrir antes uma Issue para conversar sobre a ideia ajuda a evitar trabalho duplicado. Dúvidas são bem-vindas pelo e-mail [ask@gerivan.me](mailto:ask@gerivan.me) ou nas [Issues do GitHub](https://github.com/gerivanc/gerivanc/issues).
 
-Essa comunicação prévia é obrigatória. Ela torna a nossa comunidade de colaboradores e criadores de código mais forte e harmoniosa, um espaço onde todos se sentem acolhidos e com verdadeiro senso de pertencimento. Saber com antecedência o que cada pessoa pretende fazer permite coordenar esforços, evitar trabalho duplicado e dar a cada contribuição a atenção que ela merece.
+Conversar cedo sobre os planos torna a nossa comunidade de colaboradores e criadores de código mais forte e harmoniosa, um espaço onde todos se sentem acolhidos e com verdadeiro senso de pertencimento. Isso permite coordenar esforços, evitar trabalho duplicado e dar a cada contribuição a atenção que ela merece.
 
 > [!WARNING]
 > **Quaisquer ações não amigáveis, como o desrespeito ao criador do repositório, serão denunciadas ao GitHub**, que tomará todas as ações cabíveis que lhe são atribuídas conforme sua política de conteúdo e de usuários ([Diretrizes da Comunidade GitHub](https://docs.github.com/en/site-policy/github-terms/github-community-guidelines#what-happens-if-someone-violates-githubs-policies)).
@@ -334,6 +334,10 @@ Essa comunicação prévia é obrigatória. Ela torna a nossa comunidade de cola
 3. **Fazer as Alterações e Commit — documente bem o que mudou.** Faça as modificações necessárias no código ou na documentação, teste localmente e faça o commit com mensagens claras:
    ```bash
    git commit -m "docs: corrige link quebrado no README"
+   ```
+4. **Enviar e abrir um Pull Request — compartilhe o seu trabalho.** Envie a branch para o seu fork e abra um Pull Request para a `main`, explicando o que mudou e por quê. Toda contribuição é revisada com atenção:
+   ```bash
+   git push origin minha-correcao
    ```
 
 📌 **Referência:** [Diretrizes da Comunidade GitHub](https://docs.github.com/en/site-policy/github-terms/github-community-guidelines#what-happens-if-someone-violates-githubs-policies)

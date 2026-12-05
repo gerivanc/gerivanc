@@ -1,0 +1,127 @@
+/* gerivan.me · Matrix Rain — Decrypting Christmas (styles moved out of the page for the strict CSP) */
+body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    overflow: hidden;
+    font-family: 'Courier New', monospace;
+}
+canvas {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+/* Layer with the "decrypted" Christmas tree and message */
+#overlay {
+    pointer-events: none;
+    z-index: 1;
+    transition: opacity 2s ease;
+}
+#overlay.fading, .decrypted-msg.fading { opacity: 0; }
+.decrypted-msg { transition: opacity 2s ease; }
+.controls {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: #2ecc71;
+    font-size: 12px;
+    z-index: 100;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    max-width: calc(100% - 20px);
+}
+.controls button {
+    background: #000;
+    color: #2ecc71;
+    border: 1px solid #2ecc71;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-family: 'Courier New', monospace;
+}
+.controls button:hover,
+.controls button:focus-visible {
+    background: #2ecc71;
+    color: #000;
+}
+.controls button:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+/* Decryption status */
+.decrypt-status {
+    position: absolute;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    color: #2ecc71;
+    font-size: 13px;
+    letter-spacing: 1px;
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(46, 204, 113, 0.5);
+    padding: 6px 14px;
+    border-radius: 4px;
+    white-space: nowrap;
+    transition: color 0.5s, border-color 0.5s;
+}
+.decrypt-bar {
+    display: inline-block;
+    width: 120px;
+    height: 6px;
+    margin-left: 8px;
+    vertical-align: middle;
+    background: rgba(46, 204, 113, 0.2);
+}
+.decrypt-bar i {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, #2ecc71, #ffd54f, #ff3b3b);
+    transition: width 0.3s;
+}
+.decrypt-status.granted {
+    color: #ffd54f;
+    border-color: #ffd54f;
+    text-shadow: 0 0 8px rgba(255, 213, 79, 0.8);
+}
+.decrypt-status.granted .decrypt-bar { display: none; }
+/* Message that "decrypts" letter by letter along with the progress */
+.decrypted-msg {
+    position: fixed;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    text-align: center;
+    pointer-events: none;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+    line-height: 1.2;
+    letter-spacing: 0.08em;
+    white-space: pre;
+}
+.decrypted-msg span { color: #2ecc71; opacity: 0.55; }
+.decrypted-msg span.ok {
+    color: #ffffff;
+    opacity: 1;
+    text-shadow: 0 0 6px #ffd54f, 0 0 16px rgba(255, 213, 79, 0.6);
+}
+.decrypted-msg .line2 span.ok { color: #ffd54f; text-shadow: 0 0 6px #ff3b3b, 0 0 14px rgba(255, 59, 59, 0.5); }
+@media (max-width: 480px) {
+    .decrypt-status {
+        font-size: 11px;
+        padding: 5px 10px;
+        white-space: normal;
+        width: max-content;
+        max-width: calc(100% - 24px);
+        box-sizing: border-box;
+        text-align: center;
+    }
+    .decrypt-bar { width: 70px; }
+}
+
+.sr-only {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}

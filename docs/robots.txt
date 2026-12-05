@@ -1,0 +1,6 @@
+# gerivan.me — every public page may be indexed
+User-agent: *
+Allow: /
+Disallow: /status.html
+
+Sitemap: https://gerivan.me/sitemap.xml

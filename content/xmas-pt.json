@@ -1,0 +1,49 @@
+{
+  "ui": {
+    "hero_eyebrow": "// gerivan.me · edição boas festas seguras · 2026",
+    "hero_words": ["BOAS FESTAS SEGURAS", "ENTROPIA", "ZERO TRUST", "2FA ANTES DOS PRESENTES", "FIDO2", "HO HO HTTPS"],
+    "typer": ["ative o 2FA antes de abrir os presentes. 🎁", "segurança que você pode ver, executar e auditar.", "entropia medida até a casa decimal.", "SPF · DKIM · DMARC · MTA-STS.", "senhas nascidas de um CSPRNG.", "feliz Natal — e um Ano Novo seguro. 🎄"],
+    "boot_extra": ["[ 0.233 ] season    natal.2026 · motor de neve .....", " ❄ online ✓"],
+    "foot_motto": "🎄 Feliz Natal e um Ano Novo próspero e seguro! 🎅",
+    "nav_xmas": "Natal"
+  },
+  "xmas": {
+    "tag": "Boas Festas Seguras",
+    "echo": "NATAL",
+    "h": "Boas festas — com autenticação forte.",
+    "intro": "Contagem regressiva ao vivo para o Natal e o Ano Novo, um presente de segurança para cada um dos 12 dias e uma Matrix que decifra o Natal letra por letra.",
+    "cd_title": "🎅 Contagem regressiva ao vivo",
+    "xmas": "🎄 Natal",
+    "ny": "🎆 Ano Novo",
+    "units": ["dias", "horas", "min", "seg"],
+    "unit1": ["dia", "hora", "min", "seg"],
+    "xmas_now": "Feliz Natal! 🎄",
+    "ny_now": "Feliz Ano Novo {y}! 🎆",
+    "locale": "pt-BR",
+    "local_time": "Contado no seu próprio horário local.",
+    "gifts_title": "🎁 12 Dias de um Natal Seguro",
+    "gifts_intro": "Um hábito de segurança prático por dia. Abra o presente de hoje — e leve-o para o ano inteiro.",
+    "gift": "🎁 Abrir o presente de segurança do dia",
+    "next": "🎁 Próximo presente",
+    "day": "Dia",
+    "tips": [
+      "Ative o 2FA primeiro no seu e-mail principal — ele é a chave-mestra que redefine todas as outras contas.",
+      "Prefira chaves de segurança FIDO2 ou passkeys: são resistentes a phishing por design, ao contrário de códigos por SMS.",
+      "Use um gerenciador de senhas e uma senha única por site. Reutilizar transforma um vazamento em vários.",
+      "Comprimento vence complexidade: uma frase-senha longa e aleatória é mais forte que um curto 'S3nh@!'.",
+      "Recebeu uma 'promoção de Natal' por e-mail? Confira SPF, DKIM e DMARC nos cabeçalhos antes de clicar.",
+      "SMS de 'sua encomenda está retida' é uma isca clássica de smishing. Acesse você mesmo o site da transportadora.",
+      "Guarde os códigos de recuperação do 2FA offline, em local seguro — não na mesma caixa de e-mail que eles protegem.",
+      "Atualize celular e notebook antes de viajar: as correções fecham brechas que atacantes já conhecem.",
+      "Evite acessar o banco em Wi-Fi público. Use os dados móveis ou uma VPN de confiança.",
+      "'Chefe' pedindo vale-presente por mensagem é golpe. Confirme por outro canal.",
+      "Revise quais apps têm acesso à sua conta Google ou Microsoft e revogue os que você não usa mais.",
+      "Dê a si mesmo um backup: regra 3-2-1 — 3 cópias, 2 mídias diferentes, 1 fora de casa."
+    ],
+    "matrix_title": "🎄 Matrix — Decifrando o Natal",
+    "matrix_text": "A clássica chuva de código da Matrix virou um processo de descriptografia: cada gota que passa sobre uma célula escondida a decifra, revelando aos poucos uma árvore de Natal feita de caracteres, com enfeites que piscam e uma estrela dourada — enquanto FELIZ NATAL / MERRY CHRISTMAS é decifrado letra por letra até a tela dizer ACCESS GRANTED.",
+    "matrix_hints": ["Passe o mouse sobre a chuva para acelerar as gotas.", "Use os controles para pausar, mudar a velocidade e trocar a paleta de cores.", "Respeita a configuração de movimento reduzido do seu sistema."],
+    "matrix_open": "🖥️ Abrir em tela cheia",
+    "matrix_frame": "Matrix — Decifrando o Natal"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "en": {
+    "title": "Welcome to gerivan.me! 👋",
+    "text": "Install this site as an app and keep the projects, security tools and news one tap away.",
+    "perks": ["⚡ Opens in its own window — fast and distraction-free", "📌 An icon on your home screen, taskbar or Start menu", "🧹 No account needed — uninstall anytime in one click"],
+    "question": "Would you like to install gerivan.me?",
+    "yes": "⤓ Install the app",
+    "yes_other": "⤓ Install in English",
+    "no": "Not now",
+    "close": "Close",
+    "lang_label": "Language",
+    "ios": "On iPhone or iPad: tap Share ⬆️ in Safari and then “Add to Home Screen” ➕.",
+    "ios_ok": "Got it",
+    "installed": "Installed! Look for gerivan.me among your apps. 🎉"
+  },
+  "pt": {
+    "title": "Bem-vindo ao gerivan.me! 👋",
+    "text": "Instale este site como um aplicativo e deixe os projetos, as ferramentas de segurança e as novidades a um toque de distância.",
+    "perks": ["⚡ Abre na própria janela — rápido e sem distrações", "📌 Um ícone na tela inicial, na barra de tarefas ou no menu Iniciar", "🧹 Não precisa de conta — desinstale quando quiser, com um clique"],
+    "question": "Deseja instalar o gerivan.me?",
+    "yes": "⤓ Instalar o aplicativo",
+    "yes_other": "⤓ Instalar em português",
+    "no": "Agora não",
+    "close": "Fechar",
+    "lang_label": "Idioma",
+    "ios": "No iPhone ou iPad: toque em Compartilhar ⬆️ no Safari e depois em “Adicionar à Tela de Início” ➕.",
+    "ios_ok": "Entendi",
+    "installed": "Instalado! Procure o gerivan.me entre os seus aplicativos. 🎉"
+  }
+}

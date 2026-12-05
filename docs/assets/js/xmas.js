@@ -151,9 +151,22 @@
     });
   }
 
+  /* ---------------------------------------------------------------- Matrix iframe: pause the rain while it is off-screen
+     The frame is sandboxed (opaque origin), so the message goes out with targetOrigin '*'; it only carries a
+     visibility flag, and matrix.js accepts it only from its parent window. */
+  function matrixVisibility() {
+    var fr = D.querySelector('.xm-frame iframe');
+    if (!fr || !('IntersectionObserver' in window)) return;
+    new IntersectionObserver(function (es) {
+      var vis = es[0].isIntersecting;
+      try { fr.contentWindow.postMessage({ type: 'matrix-visibility', visible: vis }, '*'); } catch (e) {}
+    }, { rootMargin: '120px' }).observe(fr);
+  }
+
   function init() {
     start(); garland();
     if (X && sec) { tick(); gifts(); }
+    matrixVisibility();
   }
   if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', init); else init();
 })();

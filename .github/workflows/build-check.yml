@@ -1,0 +1,33 @@
+# Rebuilds the site from build_site.py + content/ and fails if docs/ is not exactly what the
+# sources produce, if any page breaks the strict CSP, or if the content tests fail.
+# Read-only: it never commits or deploys anything (GitHub Pages keeps publishing docs/ as before).
+name: build-check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - name: Unit tests (stdlib unittest, zero dependencies)
+        run: python -m unittest discover -s tests -v
+      - name: docs/ = what the sources generate
+        run: python check_build.py

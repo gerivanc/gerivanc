@@ -1,0 +1,9 @@
+# Keeps the SHA-pinned GitHub Actions up to date (weekly pull requests, nothing is merged automatically).
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "ci"

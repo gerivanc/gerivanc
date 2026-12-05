@@ -1,0 +1,49 @@
+{
+  "ui": {
+    "hero_eyebrow": "// gerivan.me · secure holidays edition · 2026",
+    "hero_words": ["SECURE HOLIDAYS", "ENTROPY", "ZERO TRUST", "2FA BEFORE GIFTS", "FIDO2", "HO HO HTTPS"],
+    "typer": ["turn on 2FA before opening the gifts. 🎁", "security you can see, run and audit.", "entropy measured to the decimal.", "SPF · DKIM · DMARC · MTA-STS.", "passwords born from a CSPRNG.", "merry Christmas — and a safe New Year. 🎄"],
+    "boot_extra": ["[ 0.233 ] season    xmas.2026 · snow engine ........", " ❄ online ✓"],
+    "foot_motto": "🎄 Merry Christmas and a prosperous, secure New Year! 🎅",
+    "nav_xmas": "Holidays"
+  },
+  "xmas": {
+    "tag": "Secure Holidays",
+    "echo": "XMAS",
+    "h": "Happy holidays — with strong authentication.",
+    "intro": "A live countdown to Christmas and the New Year, a security gift for every one of the 12 days, and a Matrix that decrypts Christmas letter by letter.",
+    "cd_title": "🎅 Live countdown",
+    "xmas": "🎄 Christmas",
+    "ny": "🎆 New Year",
+    "units": ["days", "hours", "min", "sec"],
+    "unit1": ["day", "hour", "min", "sec"],
+    "xmas_now": "Merry Christmas! 🎄",
+    "ny_now": "Happy New Year {y}! 🎆",
+    "locale": "en-US",
+    "local_time": "Counted in your own local time.",
+    "gifts_title": "🎁 12 Days of Secure Christmas",
+    "gifts_intro": "One practical security habit per day. Open today's gift — and keep it for the whole year.",
+    "gift": "🎁 Open today's security gift",
+    "next": "🎁 Next gift",
+    "day": "Day",
+    "tips": [
+      "Turn on 2FA for your main email first — it is the master key that resets every other account.",
+      "Prefer FIDO2 security keys or passkeys: they are phishing-resistant by design, unlike SMS codes.",
+      "Use a password manager and one unique password per site. Reuse turns one leak into many.",
+      "Length beats complexity: a long random passphrase is stronger than a short 'P@ssw0rd!'.",
+      "Got a 'holiday deal' email? Check SPF, DKIM and DMARC results in the headers before you click.",
+      "'Your package is on hold' text messages are a classic smishing lure. Go to the carrier's site yourself.",
+      "Keep your 2FA recovery codes offline, somewhere safe — not in the same inbox they protect.",
+      "Update phones and laptops before you travel: patches close holes attackers already know about.",
+      "Skip banking on public Wi-Fi. Use mobile data or a VPN you trust.",
+      "A 'boss' asking for gift cards by message is a scam. Confirm through another channel.",
+      "Review which apps can access your Google or Microsoft account and revoke the ones you no longer use.",
+      "Give yourself a backup: the 3-2-1 rule — 3 copies, 2 different media, 1 off-site."
+    ],
+    "matrix_title": "🎄 Matrix — Decrypting Christmas",
+    "matrix_text": "The classic Matrix code rain turned into a decryption process: every drop that passes over a hidden cell decrypts it, slowly revealing a Christmas tree made of glyphs, with twinkling ornaments and a golden star — while FELIZ NATAL / MERRY CHRISTMAS is decrypted letter by letter until the screen says ACCESS GRANTED.",
+    "matrix_hints": ["Hover the rain to speed up the drops.", "Use the controls to pause, change the speed and switch the color palette.", "Respects your system's reduced-motion setting."],
+    "matrix_open": "🖥️ Open full screen",
+    "matrix_frame": "Matrix — Decrypting Christmas"
+  }
+}
