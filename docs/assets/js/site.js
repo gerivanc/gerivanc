@@ -26,6 +26,24 @@
 
   var yr = $('#year'); if (yr) yr.textContent = String(new Date().getFullYear());
 
+  /* ---------------------------------------------------------------- top bar fit
+     Desktop widths, browser zoom, text size A+/A++ and the longer PT labels can make the bar wider than the
+     screen. Step by step until it fits: compact nav -> no nav (links stay in the side rail/footer) -> no counter. */
+  var tbIn = $('.tb-in');
+  function fitTopbar() {
+    if (!tbIn) return;
+    tbIn.classList.remove('tb-compact', 'tb-nonav', 'tb-noviews');
+    ['tb-compact', 'tb-nonav', 'tb-noviews'].some(function (c) {
+      if (tbIn.scrollWidth <= tbIn.clientWidth + 1) return true;
+      tbIn.classList.add(c); return false;
+    });
+  }
+  fitTopbar();
+  addEventListener('resize', fitTopbar);
+  addEventListener('load', fitTopbar);
+  if (D.fonts && D.fonts.ready) D.fonts.ready.then(fitTopbar);
+  var tbImg = $('.tb-views img'); if (tbImg && !tbImg.complete) tbImg.addEventListener('load', fitTopbar);
+
   /* ---------------------------------------------------------------- toast */
   var toastT;
   function toast(msg) {
@@ -100,7 +118,7 @@
     });
     var tc = $('meta[name="theme-color"]'); if (tc) tc.setAttribute('content', dark() ? '#000000' : '#eef5f8');
   }
-  function setPref(k, v) { R.setAttribute('data-' + k, v); store(k, v); syncSeg(); if (k === 'motion' || k === 'theme') redrawStatic(); }
+  function setPref(k, v) { R.setAttribute('data-' + k, v); store(k, v); syncSeg(); if (k === 'motion' || k === 'theme') redrawStatic(); if (k === 'fs') fitTopbar(); }
   $$('.seg button').forEach(function (b) {
     b.addEventListener('click', function () { setPref(b.parentNode.getAttribute('data-pref'), b.getAttribute('data-v')); });
   });
