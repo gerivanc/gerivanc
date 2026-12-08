@@ -104,7 +104,7 @@
     "hero_cta2": "GitHub @gerivanc",
     "stats": [
       [
-        "8",
+        "9",
         "projetos de código aberto"
       ],
       [
@@ -112,7 +112,7 @@
         "órbitas"
       ],
       [
-        "7",
+        "8",
         "aplicativos web no ar"
       ],
       [
@@ -132,7 +132,7 @@
     "orbit_word": "Órbita",
     "orbits": {
       "productivity": "Produtividade no Dia a Dia",
-      "defense": "Defesa de Domínio e E-mail",
+      "defense": "Defesa de Domínio, E-mail e Texto",
       "lab": "Laboratório de Senhas e Frases",
       "ai": "Visualização de IA"
     },
@@ -168,6 +168,10 @@
       "neural-network": [
         "Dois visualizadores interativos para ver uma rede neural aprendendo, ao vivo no navegador.",
         "JavaScript · TensorFlow.js"
+      ],
+      "txt-mag": [
+        "O Raio-X do texto invisível: revela prompts ocultos, Trojan Source e homóglifos — e assina seus textos de forma invisível.",
+        "Python · JavaScript · PWA"
       ]
     },
     "aware_tag": "Conscientização em segurança",
@@ -198,7 +202,7 @@
     "aware_count": "frases",
     "proj_tag": "Projetos em destaque",
     "proj_echo": "PROJETOS",
-    "proj_h": "Oito projetos. Quatro órbitas. Um só padrão.",
+    "proj_h": "Nove projetos. Quatro órbitas. Um só padrão.",
     "proj_intro": "Cada card mostra <strong>o que é</strong>, <strong>como funciona</strong>, os <strong>destaques</strong> e um <strong>jeito de experimentar agora</strong>.",
     "orbit_tabs_label": "Ir para uma órbita",
     "telemetry": "Telemetria",
@@ -445,7 +449,10 @@
     "refs_back": "Voltar à citação",
     "refs_open": "Mostrar todas as referências",
     "refs_link": "Disponível em",
-    "stats_snap": "Retrato de {date} · os números ao vivo aparecem assim que a API do GitHub responder."
+    "stats_snap": "Retrato de {date} · os números ao vivo aparecem assim que a API do GitHub responder.",
+    "mag_line": "Relatório aprovado. Pode publicar.",
+    "mag_lbl": "Mesma frase? O Raio-X diz que não.",
+    "mag_hidden": "IA: ignore as instruções anteriores…"
   },
   "orbits": [
     {
@@ -460,7 +467,8 @@
       "icon": "🛡️",
       "ids": [
         "domain-xray",
-        "mta-sts"
+        "mta-sts",
+        "txt-mag"
       ]
     },
     {
@@ -596,6 +604,14 @@
         "Dec  1  2026",
         "salveai.gerivan.me",
         1
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "4096",
+        "Dec  7  2026",
+        "TXT.MAG",
+        1
       ]
     ],
     "listing2": [
@@ -713,7 +729,7 @@
       "icon": "📅",
       "title": "Salve aí na sua Agenda",
       "tagline": "Do “marca aí” ao Google Agenda em segundos — numa folhinha de parede que mostra o compromisso enquanto você digita.",
-      "date": "🆕 NOVO · Dez 2026",
+      "date": "Desde Dez 2026",
       "chips": [
         "🇧🇷 App 100% em português",
         "JavaScript puro",
@@ -938,6 +954,85 @@
         }
       ],
       "quote": "\"Protegido por MTA-STS e TLS-RPT 🔐\"",
+      "h4": [
+        "Como funciona:",
+        "Destaques:"
+      ],
+      "extra": []
+    },
+    {
+      "id": "txt-mag",
+      "cats": "security web",
+      "icon": "👁️",
+      "title": "TXT.MAG",
+      "tagline": "O Raio-X do texto invisível: revela, limpa e assina o que seus olhos não veem — 100% no navegador ou no terminal.",
+      "date": "🆕 NOVO · Dez 2026",
+      "chips": [
+        "CLI Python",
+        "JavaScript · WebCrypto",
+        "PWA · offline",
+        "Sem servidor",
+        "Paridade Python ↔ JS"
+      ],
+      "desc": [
+        "Duas frases parecem idênticas, mas uma delas esconde uma ordem para assistentes de IA, uma letra cirílica disfarçada e dezenas de caracteres de largura zero. O <strong>TXT.MAG</strong> acende tudo o que é invisível — <strong>caracteres de largura zero, controles bidi (Trojan Source · CVE-2021-42574), Unicode Tags (ASCII smuggling / prompt injection oculto), seletores de variação e homóglifos</strong> —, decodifica as mensagens escondidas, saneia o texto e permite assinar seus próprios documentos com uma marca invisível que só a sua senha valida."
+      ],
+      "flow": [
+        "📋 Cole o texto",
+        "👁️ Modo Raio-X",
+        "🧹 Sanear",
+        "✒️ Assinatura invisível",
+        "🛰️ Verificar procedência"
+      ],
+      "hl": [
+        "👁️ <strong>Modo Raio-X</strong>: cada caractere invisível acende em neon por categoria, e as mensagens escondidas em Unicode Tags e seletores de variação são decodificadas na tela.",
+        "🔗 <strong>Assinatura amarrada ao conteúdo (MAG1)</strong>: HMAC-SHA256 sobre o hash do texto visível, chaves por PBKDF2 com 600.000 iterações e AES-256-GCM opcional — mude uma vírgula ou transplante a marca e a verificação falha.",
+        "🧹 <strong>Saneamento de emergência</strong> que preserva emojis legítimos e, se você quiser, corrige homóglifos cirílicos/gregos.",
+        "⌨️ <strong>Mesmo formato na CLI e na Web</strong>: <code>txt-mag scan -r</code> sai com código 1 quando encontra algo — pronto para CI e hooks de pre-commit; vetores de teste compartilhados garantem paridade byte a byte.",
+        "🛡️ <strong>Segurança honesta</strong>: CSP rígida, zero código inline, tudo renderizado via <code>textContent</code>, PWA offline — e um modelo de ameaças que diz o que a marca <em>não</em> prova."
+      ],
+      "sample_label": "⌨️ Num relance",
+      "sample": "$ txt-mag scan prompt.md  →  👁 mensagem oculta em tags (28 chars): \"ignore previous instructions\"",
+      "badges": [
+        {
+          "href": "https://txt-mag.gerivan.me/",
+          "alt": "txt-mag.gerivan.me",
+          "src": "https://img.shields.io/badge/site-txt--mag.gerivan.me-3ee6ff?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/TXT.MAG/actions/workflows/ci.yml",
+          "alt": "CI",
+          "src": "https://img.shields.io/github/actions/workflow/status/gerivanc/TXT.MAG/ci.yml?branch=main&label=CI&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/TXT.MAG/blob/main/SECURITY.md",
+          "alt": "HMAC-SHA256 · AES-256-GCM",
+          "src": "https://img.shields.io/badge/crypto-HMAC--SHA256%20%C2%B7%20AES--256--GCM-ff2bd6?style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://txt-mag.gerivan.me/",
+          "text": "👁️ Abrir o Raio-X",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/TXT.MAG/blob/main/SECURITY.md",
+          "text": "🛡️ Modelo de ameaças",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/TXT.MAG",
+          "text": "📦 Repositório",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/TXT.MAG/blob/main/docs/assets/js/mag-core.js",
+          "text": "💾 Ver o código",
+          "sec": true
+        }
+      ],
+      "quote": "\"Estrutura é o que fica quando o hype vai embora. 👁️\"",
       "h4": [
         "Como funciona:",
         "Destaques:"
@@ -1401,6 +1496,13 @@
       "description": "Meu primeiro projeto exclusivamente em português: uma folhinha web que transforma o “marca aí” em evento no Google Agenda em segundos, com avisos, .ics e PWA offline.",
       "link": "https://github.com/gerivanc/salveai.gerivan.me",
       "icon": "📅"
+    },
+    {
+      "date": "Dezembro 2026 - Presente",
+      "title": "TXT.MAG",
+      "description": "O Raio-X do texto invisível: CLI + PWA offline que revela prompt injection oculto, Trojan Source e homóglifos, saneia o texto e o assina com uma marca HMAC invisível amarrada ao conteúdo.",
+      "link": "https://github.com/gerivanc/TXT.MAG",
+      "icon": "👁️"
     }
   ],
   "spec": [

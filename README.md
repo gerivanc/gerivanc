@@ -26,7 +26,7 @@ Here you'll find projects that blend innovation with purpose, always focused on 
 
 ## 🔐 Featured Projects
 
-> **Eight open-source projects · four orbits · one standard.** Every project below follows the same anatomy — *what it is, how it works, highlights and a way to try it now*.
+> **Nine open-source projects · four orbits · one standard.** Every project below follows the same anatomy — *what it is, how it works, highlights and a way to try it now*.
 
 <a id="project-map"></a>
 
@@ -34,9 +34,10 @@ Here you'll find projects that blend innovation with purpose, always focused on 
 
 | | Project | What it delivers | Stack | Try it | Repo |
 |:--:|---|---|---|---|---|
-| 📅 | **[Salve aí na sua Agenda](#salveai)** 🆕 | From a spoken “marca aí” to Google Calendar in seconds, on a live wall-calendar sheet. | JavaScript · PWA · 🇧🇷 PT-BR | [Live](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
+| 📅 | **[Salve aí na sua Agenda](#salveai)** | From a spoken “marca aí” to Google Calendar in seconds, on a live wall-calendar sheet. | JavaScript · PWA · 🇧🇷 PT-BR | [Live](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
 | 🛰️ | **[DOMAIN X-RAY · url-status](#domain-xray)** | A personal satellite that X-rays any domain and grades its security from A+ to F. | JavaScript · GitHub Actions | [Live](https://url-status.gerivan.me/) | [Repo](https://github.com/gerivanc/url-status) |
 | 🔐 | **[MTA-STS · gerivan.me](#mta-sts)** | The invisible gatekeeper that forces every email to @gerivan.me through an encrypted tunnel. | RFC 8461 · RFC 8460 | [Live](https://mta-sts.gerivan.me/) | [Repo](https://github.com/gerivanc/mta-sts.gerivan.me) |
+| 👁️ | **[TXT.MAG](#txt-mag)** 🆕 | The X-ray for invisible text: reveals hidden prompts, Trojan Source and homoglyphs — and signs your texts invisibly. | Python · JavaScript · PWA | [Live](https://txt-mag.gerivan.me/) | [Repo](https://github.com/gerivanc/TXT.MAG) |
 | 🧩 | **[XPhrase Generation v2.0.0](#xphrase)** | Meaningful passphrases in Portuguese, English and German — with entropy measured to the decimal. | Python · JavaScript · PWA | [Live](https://xphrase.gerivan.me/xphrase.html) | [Repo](https://github.com/gerivanc/xphrase) |
 | 🧬 | **[DNAPass Password Generator](#dnapass)** | Passwords inspired by DNA nucleotide sequences, written in modern C++ — unique like every living being. | C++ · CMake · PWA | [Live](https://dnapass.gerivan.me/dnapass.html) | [Repo](https://github.com/gerivanc/dnapass-password-generator) |
 | 🌐 | **[EntroPy Password Generator · Web](#entropy-web)** | EntroPy in the browser: 20 ready-made modes, custom lengths and a live entropy meter. | JavaScript · Web | [Live](https://entropy.gerivan.me/entropyweb.html) | [Repo](https://github.com/gerivanc/entropy-password-web) |
@@ -49,7 +50,7 @@ Here you'll find projects that blend innovation with purpose, always focused on 
 
 <a id="salveai"></a>
 
-#### 📅 Salve aí na sua Agenda &nbsp;![🆕 NEW](https://img.shields.io/badge/NEW-Dec%202026-FFCF3A?style=flat-square&labelColor=E3242B)
+#### 📅 Salve aí na sua Agenda &nbsp;<sub>`since Dec 2026`</sub>
 
 > *From a spoken “marca aí” to Google Calendar in seconds — on a wall-calendar sheet that shows the appointment while you type.*
 
@@ -78,7 +79,7 @@ https://salveai.gerivan.me/?titulo=Plantão&local=Biblioteca&hora=14:00&duracao=
 
 ---
 
-### 🛡️ Orbit · Domain & Email Defense
+### 🛡️ Orbit · Domain, Email & Text Defense
 
 <a id="domain-xray"></a>
 
@@ -135,6 +136,35 @@ version: STSv1 · mode: testing · mx: mail.protonmail.ch · mx: mailsec.protonm
 [![MTA-STS RFC 8461](https://img.shields.io/badge/Protocol-MTA--STS%20(RFC%208461)-00ffff?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8461) [![TLS-RPT RFC 8460](https://img.shields.io/badge/Reporting-TLS--RPT%20(RFC%208460)-ffcc00?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8460) [![Domain X-Ray A+ 99/100](https://img.shields.io/badge/Domain%20X--Ray-A%2B%20·%2099%2F100-00ff9d?style=for-the-badge&labelColor=0d001a)](https://url-status.gerivan.me/)
 
 **[🔐 Open the gateway](https://mta-sts.gerivan.me/)** · **[📜 Live policy](https://mta-sts.gerivan.me/.well-known/mta-sts.txt)** · **[📦 Repository](https://github.com/gerivanc/mta-sts.gerivan.me)** · **[💾 View the code](https://github.com/gerivanc/mta-sts.gerivan.me/blob/main/docs/.well-known/mta-sts.txt)**
+
+<sub>[⬆️ Back to the map](#project-map)</sub>
+
+<a id="txt-mag"></a>
+
+#### 👁️ TXT.MAG &nbsp;![🆕 NEW](https://img.shields.io/badge/NEW-Dec%202026-3ee6ff?style=flat-square&labelColor=E3242B)
+
+> *The X-ray for invisible text: reveals, cleans and signs what your eyes can't see — 100% in the browser or the terminal.*
+
+Two sentences look identical, but one of them hides an order for AI assistants, a Cyrillic look-alike letter and dozens of zero-width characters. **TXT.MAG** lights up everything that is invisible — **zero-width characters, bidi controls (Trojan Source · CVE-2021-42574), Unicode Tags (ASCII smuggling / hidden prompt injection), variation selectors and homoglyphs** — decodes the hidden messages, sanitizes the text and lets you sign your own documents with an invisible mark that only your passphrase can validate. A satellite of the [STRUCTURA](https://structura01.github.io/structura/) ecosystem.
+
+**How it works:** `📋 Paste the text` → `👁️ X-ray mode` → `🧹 Sanitize` → `✒️ Invisible signature` → `🛰️ Verify provenance`
+
+**Highlights:**
+- 👁️ **X-ray mode**: every invisible character lights up in neon by category, and hidden messages in Unicode Tags and variation selectors are decoded on screen.
+- 🔗 **Content-bound signature (MAG1)**: HMAC-SHA256 over the hash of the visible text, keys from PBKDF2 with 600,000 iterations and optional AES-256-GCM — change one comma or transplant the mark and verification fails.
+- 🧹 **Emergency sanitizer** that keeps legitimate emoji sequences and optionally fixes Cyrillic/Greek homoglyphs.
+- ⌨️ **Same format, CLI and Web**: `txt-mag scan -r` exits 1 on findings — ready for CI and pre-commit hooks; shared test vectors guarantee byte-for-byte parity.
+- 🛡️ **Honest security**: strict CSP, no inline code, everything rendered via `textContent`, offline PWA — and a threat model that says what the mark does *not* prove.
+
+**⌨️ At a glance**
+
+```text
+$ txt-mag scan prompt.md  →  👁 hidden message in tags (28 chars): "ignore previous instructions"
+```
+
+[![txt-mag.gerivan.me](https://img.shields.io/badge/site-txt--mag.gerivan.me-3ee6ff?style=for-the-badge&labelColor=0d001a)](https://txt-mag.gerivan.me/) [![CI](https://img.shields.io/github/actions/workflow/status/gerivanc/TXT.MAG/ci.yml?branch=main&label=CI&style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/TXT.MAG/actions/workflows/ci.yml) [![HMAC-SHA256 · AES-256-GCM](https://img.shields.io/badge/crypto-HMAC--SHA256%20%C2%B7%20AES--256--GCM-ff2bd6?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/TXT.MAG/blob/main/SECURITY.md)
+
+**[👁️ Open the X-ray](https://txt-mag.gerivan.me/)** · **[🛡️ Threat model](https://github.com/gerivanc/TXT.MAG/blob/main/SECURITY.md)** · **[📦 Repository](https://github.com/gerivanc/TXT.MAG)** · **[💾 View the code](https://github.com/gerivanc/TXT.MAG/blob/main/docs/assets/js/mag-core.js)**
 
 <sub>[⬆️ Back to the map](#project-map)</sub>
 

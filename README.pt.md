@@ -26,7 +26,7 @@ Aqui você encontrará projetos que unem inovação e propósito, sempre com foc
 
 ## 🔐 Projetos em Destaque
 
-> **Oito projetos de código aberto · quatro órbitas · um só padrão.** Todos os projetos abaixo seguem a mesma anatomia — *o que é, como funciona, destaques e um jeito de experimentar agora*.
+> **Nove projetos de código aberto · quatro órbitas · um só padrão.** Todos os projetos abaixo seguem a mesma anatomia — *o que é, como funciona, destaques e um jeito de experimentar agora*.
 
 <a id="project-map"></a>
 
@@ -34,9 +34,10 @@ Aqui você encontrará projetos que unem inovação e propósito, sempre com foc
 
 | | Projeto | O que entrega | Tecnologia | Experimente | Repo |
 |:--:|---|---|---|---|---|
-| 📅 | **[Salve aí na sua Agenda](#salveai)** 🆕 | Do “marca aí” ao Google Agenda em segundos, numa folhinha que mostra o compromisso ao vivo. | JavaScript · PWA · 🇧🇷 PT-BR | [Ao vivo](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
+| 📅 | **[Salve aí na sua Agenda](#salveai)** | Do “marca aí” ao Google Agenda em segundos, numa folhinha que mostra o compromisso ao vivo. | JavaScript · PWA · 🇧🇷 PT-BR | [Ao vivo](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
 | 🛰️ | **[DOMAIN X-RAY · url-status](#domain-xray)** | Um satélite pessoal que faz o raio-X de qualquer domínio e dá nota de segurança de A+ a F. | JavaScript · GitHub Actions | [Ao vivo](https://url-status.gerivan.me/) | [Repo](https://github.com/gerivanc/url-status) |
 | 🔐 | **[MTA-STS · gerivan.me](#mta-sts)** | O porteiro invisível que obriga todo e-mail para @gerivan.me a viajar num túnel criptografado. | RFC 8461 · RFC 8460 | [Ao vivo](https://mta-sts.gerivan.me/) | [Repo](https://github.com/gerivanc/mta-sts.gerivan.me) |
+| 👁️ | **[TXT.MAG](#txt-mag)** 🆕 | O Raio-X do texto invisível: revela prompts ocultos, Trojan Source e homóglifos — e assina seus textos de forma invisível. | Python · JavaScript · PWA | [Ao vivo](https://txt-mag.gerivan.me/) | [Repo](https://github.com/gerivanc/TXT.MAG) |
 | 🧩 | **[XPhrase Generation v2.0.0](#xphrase)** | Frases-senha com sentido em português, inglês e alemão — com entropia medida até a casa decimal. | Python · JavaScript · PWA | [Ao vivo](https://xphrase.gerivan.me/xphrase.html) | [Repo](https://github.com/gerivanc/xphrase) |
 | 🧬 | **[DNAPass Password Generator](#dnapass)** | Senhas inspiradas em sequências de nucleotídeos do DNA, escritas em C++ moderno — únicas como cada ser vivo. | C++ · CMake · PWA | [Ao vivo](https://dnapass.gerivan.me/dnapass.html) | [Repo](https://github.com/gerivanc/dnapass-password-generator) |
 | 🌐 | **[EntroPy Password Generator · Web](#entropy-web)** | O EntroPy no navegador: 20 modos prontos, tamanho personalizado e medidor de entropia ao vivo. | JavaScript · Web | [Ao vivo](https://entropy.gerivan.me/entropyweb.html) | [Repo](https://github.com/gerivanc/entropy-password-web) |
@@ -49,7 +50,7 @@ Aqui você encontrará projetos que unem inovação e propósito, sempre com foc
 
 <a id="salveai"></a>
 
-#### 📅 Salve aí na sua Agenda &nbsp;![🆕 NOVO](https://img.shields.io/badge/NOVO-Dez%202026-FFCF3A?style=flat-square&labelColor=E3242B)
+#### 📅 Salve aí na sua Agenda &nbsp;<sub>`desde Dez 2026`</sub>
 
 > *Do “marca aí” ao Google Agenda em segundos — numa folhinha de parede que mostra o compromisso enquanto você digita.*
 
@@ -78,7 +79,7 @@ https://salveai.gerivan.me/?titulo=Plantão&local=Biblioteca&hora=14:00&duracao=
 
 ---
 
-### 🛡️ Órbita · Defesa de Domínio e E-mail
+### 🛡️ Órbita · Defesa de Domínio, E-mail e Texto
 
 <a id="domain-xray"></a>
 
@@ -135,6 +136,35 @@ version: STSv1 · mode: testing · mx: mail.protonmail.ch · mx: mailsec.protonm
 [![MTA-STS RFC 8461](https://img.shields.io/badge/Protocol-MTA--STS%20(RFC%208461)-00ffff?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8461) [![TLS-RPT RFC 8460](https://img.shields.io/badge/Reporting-TLS--RPT%20(RFC%208460)-ffcc00?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8460) [![Domain X-Ray A+ 99/100](https://img.shields.io/badge/Domain%20X--Ray-A%2B%20·%2099%2F100-00ff9d?style=for-the-badge&labelColor=0d001a)](https://url-status.gerivan.me/)
 
 **[🔐 Abrir o portal](https://mta-sts.gerivan.me/)** · **[📜 Política ao vivo](https://mta-sts.gerivan.me/.well-known/mta-sts.txt)** · **[📦 Repositório](https://github.com/gerivanc/mta-sts.gerivan.me)** · **[💾 Ver o código](https://github.com/gerivanc/mta-sts.gerivan.me/blob/main/docs/.well-known/mta-sts.txt)**
+
+<sub>[⬆️ Voltar ao mapa](#project-map)</sub>
+
+<a id="txt-mag"></a>
+
+#### 👁️ TXT.MAG &nbsp;![🆕 NOVO](https://img.shields.io/badge/NOVO-Dez%202026-3ee6ff?style=flat-square&labelColor=E3242B)
+
+> *O Raio-X do texto invisível: revela, limpa e assina o que seus olhos não veem — 100% no navegador ou no terminal.*
+
+Duas frases parecem idênticas, mas uma delas esconde uma ordem para assistentes de IA, uma letra cirílica disfarçada e dezenas de caracteres de largura zero. O **TXT.MAG** acende tudo o que é invisível — **caracteres de largura zero, controles bidi (Trojan Source · CVE-2021-42574), Unicode Tags (ASCII smuggling / prompt injection oculto), seletores de variação e homóglifos** —, decodifica as mensagens escondidas, saneia o texto e permite assinar seus próprios documentos com uma marca invisível que só a sua senha valida. Um satélite do ecossistema [STRUCTURA](https://structura01.github.io/structura/).
+
+**Como funciona:** `📋 Cole o texto` → `👁️ Modo Raio-X` → `🧹 Sanear` → `✒️ Assinatura invisível` → `🛰️ Verificar procedência`
+
+**Destaques:**
+- 👁️ **Modo Raio-X**: cada caractere invisível acende em neon por categoria, e as mensagens escondidas em Unicode Tags e seletores de variação são decodificadas na tela.
+- 🔗 **Assinatura amarrada ao conteúdo (MAG1)**: HMAC-SHA256 sobre o hash do texto visível, chaves por PBKDF2 com 600.000 iterações e AES-256-GCM opcional — mude uma vírgula ou transplante a marca e a verificação falha.
+- 🧹 **Saneamento de emergência** que preserva emojis legítimos e, se você quiser, corrige homóglifos cirílicos/gregos.
+- ⌨️ **Mesmo formato na CLI e na Web**: `txt-mag scan -r` sai com código 1 quando encontra algo — pronto para CI e hooks de pre-commit; vetores de teste compartilhados garantem paridade byte a byte.
+- 🛡️ **Segurança honesta**: CSP rígida, zero código inline, tudo renderizado via `textContent`, PWA offline — e um modelo de ameaças que diz o que a marca *não* prova.
+
+**⌨️ Num relance**
+
+```text
+$ txt-mag scan prompt.md  →  👁 mensagem oculta em tags (28 chars): "ignore previous instructions"
+```
+
+[![txt-mag.gerivan.me](https://img.shields.io/badge/site-txt--mag.gerivan.me-3ee6ff?style=for-the-badge&labelColor=0d001a)](https://txt-mag.gerivan.me/) [![CI](https://img.shields.io/github/actions/workflow/status/gerivanc/TXT.MAG/ci.yml?branch=main&label=CI&style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/TXT.MAG/actions/workflows/ci.yml) [![HMAC-SHA256 · AES-256-GCM](https://img.shields.io/badge/crypto-HMAC--SHA256%20%C2%B7%20AES--256--GCM-ff2bd6?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/TXT.MAG/blob/main/SECURITY.md)
+
+**[👁️ Abrir o Raio-X](https://txt-mag.gerivan.me/)** · **[🛡️ Modelo de ameaças](https://github.com/gerivanc/TXT.MAG/blob/main/SECURITY.md)** · **[📦 Repositório](https://github.com/gerivanc/TXT.MAG)** · **[💾 Ver o código](https://github.com/gerivanc/TXT.MAG/blob/main/docs/assets/js/mag-core.js)**
 
 <sub>[⬆️ Voltar ao mapa](#project-map)</sub>
 

@@ -95,6 +95,11 @@ def hud(pid, u):
   <div class="cal-ev"><span class="cal-dot"></span>{E(u['cal_event'])}</div></div>
   <div class="cal-sheet cal-tear" aria-hidden="true"><div class="cal-month">&nbsp;</div><div class="cal-day">13</div></div>
   <div class="cal-ok">{E(u['cal_sent'])}</div></div>'''
+    if pid == "txt-mag":
+        first, rest = (u["mag_line"].split(" ", 1) + [""])[:2]
+        return f'''<div class="hud-mag" data-hud="mag"><div class="mg-row"><b>A</b><span>{E(u['mag_line'])}</span></div>
+  <div class="mg-row mg-b"><b>B</b><span>{E(first)} <i class="mg-zw">▪</i>{E(rest)}<i class="mg-zw mg-tag">▪×74</i></span></div>
+  <div class="mg-cap">{E(u['mag_lbl'])}</div><pre class="mg-out">👁 tags → "{E(u['mag_hidden'])}"</pre></div>'''
     if pid == "domain-xray":
         labels = ["DNS", "RDAP", "BGP", "GeoIP", "CT", "WebCrypto"]
         lab = "".join(f'<span class="rx-l rx-l{i}">{l}</span>' for i, l in enumerate(labels))
