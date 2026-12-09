@@ -48,8 +48,13 @@ Opções do `build_site.py`:
 ## Publicar
 
 - **Natal (dezembro/2026):** `docs/` já está com a edição natalina — commit + push.
-- **Janeiro/2027:** a branch `janeiro-2027` já tem a edição regular pronta em `docs/`. Em 01/01/2027,
-  abra um Pull Request de `janeiro-2027` para `main` (ou rode `python3 build_site.py` e faça commit).
+- **Janeiro/2027 (automático):** o workflow `.github/workflows/publish-2027.yml` (PR #5, branch `publish-2027`)
+  troca o site para a edição regular em **01/01/2027 às 12:00 (Cuiabá)**: gera `docs/` a partir de `content/`
+  da `main`, roda os testes e o `check_build.py`, faz o commit e pede o build do Pages.
+  ⚠️ **O PR #5 precisa estar mesclado na `main` antes de 01/01/2027**, porque workflows agendados só rodam
+  a partir do branch padrão. Plano B manual: `python3 build_site.py` + commit + push.
+- A antiga branch `janeiro-2027` foi **apagada em 09/12/2026**: tinha parado em 04/12 e não tinha o TXT.MAG.
+  Não recrie a edição de janeiro a partir dela.
 - O workflow **build-check** roda em todo push e pull request: testes + `check_build.py`.
   Ele só lê o repositório; não publica nem altera nada.
 
