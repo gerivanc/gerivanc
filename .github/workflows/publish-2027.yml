@@ -1,0 +1,99 @@
+# Switches gerivan.me from the Christmas edition to the regular 2027 edition on
+# 01/01/2027 at 12:00 America/Cuiaba (16:00 UTC).
+#
+# It regenerates docs/ with `build_site.py --offline` (regular edition, same command
+# check_build.py uses), runs the tests and check_build.py, then commits docs/ to main.
+# GitHub Pages republishes docs/ after that push.
+#
+# Safety:
+# - never runs before 2027-01-01T16:00:00Z, even if started by hand;
+# - does nothing if docs/ already holds the regular edition (safe to run again);
+# - extra cron times are retries in case GitHub delays or drops the first one.
+name: publish-2027
+
+on:
+  schedule:
+    - cron: "0 16 1 1 *"
+    - cron: "30 16 1 1 *"
+    - cron: "0 18 1 1 *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-2027
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - name: Not before 01/01/2027 12:00 (Cuiaba)
+        id: gate
+        run: |
+          now=$(date -u +%s)
+          go=$(date -u -d "2027-01-01T16:00:00Z" +%s)
+          if [ "$now" -lt "$go" ]; then
+            echo "Too early: $(date -u). Publishing is allowed from 2027-01-01 16:00 UTC."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.gate.outputs.ok == 'true'
+        with:
+          ref: main
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.gate.outputs.ok == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Is the Christmas edition still live?
+        id: edition
+        if: steps.gate.outputs.ok == 'true'
+        run: |
+          if grep -q 'data-season="xmas"' docs/index.html; then
+            echo "switch=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "docs/ already holds the regular edition: nothing to do."
+            echo "switch=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build the regular 2027 edition into docs/
+        if: steps.edition.outputs.switch == 'true'
+        run: |
+          python build_legal.py
+          python build_site.py --offline
+          if grep -q 'data-season="xmas"' docs/index.html docs/index-pt.html; then
+            echo "Christmas markup still in docs/ after the build"; exit 1
+          fi
+
+      - name: Tests + build check
+        if: steps.edition.outputs.switch == 'true'
+        run: |
+          python -m unittest discover -s tests -v
+          python check_build.py
+
+      - name: Commit and push to main
+        if: steps.edition.outputs.switch == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git commit -m "Publish the regular 2027 edition (scheduled: 01/01/2027 12:00 America/Cuiaba)"
+          git push origin HEAD:main
+
+      # A push made with GITHUB_TOKEN does not start a Pages build by itself,
+      # so ask GitHub Pages to rebuild docs/ from main.
+      - name: Request a GitHub Pages build
+        if: steps.edition.outputs.switch == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"
