@@ -154,6 +154,7 @@ Two sentences look identical, but one of them hides an order for AI assistants, 
 - 🔗 **Content-bound signature (MAG1)**: HMAC-SHA256 over the hash of the visible text, keys from PBKDF2 with 600,000 iterations and optional AES-256-GCM — change one comma or transplant the mark and verification fails.
 - 🧹 **Emergency sanitizer** that keeps legitimate emoji sequences and optionally fixes Cyrillic/Greek homoglyphs.
 - ⌨️ **Same format, CLI and Web**: `txt-mag scan -r` exits 1 on findings — ready for CI and pre-commit hooks; shared test vectors guarantee byte-for-byte parity.
+- 📂 **Files in, nothing out** (v1.0.5): open or drag-and-drop a file into any tab, see the line and column of every invisible character — same format as the CLI — and run with `Ctrl+Enter`. Still 100% local.
 - 🛡️ **Honest security**: strict CSP, no inline code, everything rendered via `textContent`, offline PWA — and a threat model that says what the mark does *not* prove.
 
 **⌨️ At a glance**

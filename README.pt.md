@@ -154,6 +154,7 @@ Duas frases parecem idênticas, mas uma delas esconde uma ordem para assistentes
 - 🔗 **Assinatura amarrada ao conteúdo (MAG1)**: HMAC-SHA256 sobre o hash do texto visível, chaves por PBKDF2 com 600.000 iterações e AES-256-GCM opcional — mude uma vírgula ou transplante a marca e a verificação falha.
 - 🧹 **Saneamento de emergência** que preserva emojis legítimos e, se você quiser, corrige homóglifos cirílicos/gregos.
 - ⌨️ **Mesmo formato na CLI e na Web**: `txt-mag scan -r` sai com código 1 quando encontra algo — pronto para CI e hooks de pre-commit; vetores de teste compartilhados garantem paridade byte a byte.
+- 📂 **Entra arquivo, não sai nada** (v1.0.5): abra ou arraste um arquivo para qualquer aba, veja a linha e a coluna de cada caractere invisível — no mesmo formato da CLI — e execute com `Ctrl+Enter`. Continua 100% local.
 - 🛡️ **Segurança honesta**: CSP rígida, zero código inline, tudo renderizado via `textContent`, PWA offline — e um modelo de ameaças que diz o que a marca *não* prova.
 
 **⌨️ Num relance**
