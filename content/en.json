@@ -989,7 +989,7 @@
         "🔗 <strong>Content-bound signature (MAG1)</strong>: HMAC-SHA256 over the hash of the visible text, keys from PBKDF2 with 600,000 iterations and optional AES-256-GCM — change one comma or transplant the mark and verification fails.",
         "🧹 <strong>Emergency sanitizer</strong> that keeps legitimate emoji sequences and optionally fixes Cyrillic/Greek homoglyphs.",
         "⌨️ <strong>Same format, CLI and Web</strong>: <code>txt-mag scan -r</code> exits 1 on findings — ready for CI and pre-commit hooks; shared test vectors guarantee byte-for-byte parity.",
-        "📂 <strong>Files in, nothing out</strong> (v1.0.5): open or drag-and-drop a file into any tab, see the line and column of every invisible character — same format as the CLI — and run with Ctrl+Enter. Still 100% local.",
+        "📂 <strong>Files in, nothing out</strong> (v1.0.6): open or drag-and-drop a text file into any tab, see the line and column of every invisible character — same format as the CLI — and get warned about <strong>extraction loss</strong> (U+FFFD from PDFs whose emojis had no text mapping). PDFs, DOCX and images are refused with instructions. Still 100% local.",
         "🛡️ <strong>Honest security</strong>: strict CSP, no inline code, everything rendered via <code>textContent</code>, offline PWA — and a threat model that says what the mark does <em>not</em> prove."
       ],
       "sample_label": "⌨️ At a glance",
