@@ -124,7 +124,7 @@
     "welcome_tag": "Welcome",
     "welcome_echo": "UNIVERSE",
     "welcome_h": "Welcome to my Digital Universe",
-    "welcome_quote": "If your security relies solely on fingerprints and SMS codes, congrats — you've already lost to the hacker and the nosy aunt who watched you unlock your phone.",
+    "welcome_quote": "If your authentication strategy relies only on biometrics and SMS OTPs, your protection may seem adequate, but it's often weakest at the exact moment resilience matters most.",
     "welcome_p1": "I'm <strong>Gerivan Costa</strong> — a developer passionate about <strong>security, science and creativity</strong>. Here you'll find projects that blend innovation with purpose, always focused on continuous learning and meaningful contributions to the open-source community.",
     "welcome_p2": "My work orbits one idea: <strong>security you can see, run and audit</strong>. Every project below follows the same anatomy — <em>what it is, how it works, highlights and a way to try it now</em> — so you can find the right tool in seconds. Pick an orbit and jump straight in:",
     "new": "NEW",
