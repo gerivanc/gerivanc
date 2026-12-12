@@ -26,7 +26,7 @@ Aqui você encontrará projetos que unem inovação e propósito, sempre com foc
 
 ## 🔐 Projetos em Destaque
 
-> **Nove projetos de código aberto · quatro órbitas · um só padrão.** Todos os projetos abaixo seguem a mesma anatomia — *o que é, como funciona, destaques e um jeito de experimentar agora*.
+> **Dez projetos de código aberto · quatro órbitas · um só padrão.** Todos os projetos abaixo seguem a mesma anatomia — *o que é, como funciona, destaques e um jeito de experimentar agora*.
 
 <a id="project-map"></a>
 
@@ -35,9 +35,10 @@ Aqui você encontrará projetos que unem inovação e propósito, sempre com foc
 | | Projeto | O que entrega | Tecnologia | Experimente | Repo |
 |:--:|---|---|---|---|---|
 | 📅 | **[Salve aí na sua Agenda](#salveai)** | Do “marca aí” ao Google Agenda em segundos, numa folhinha que mostra o compromisso ao vivo. | JavaScript · PWA · 🇧🇷 PT-BR | [Ao vivo](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
+| 💬 | **[ZapDirect](#zapdirect)** 🆕 | Do número ao WhatsApp — sem salvar o contato na agenda. | JavaScript · PWA | [Ao vivo](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
 | 🛰️ | **[DOMAIN X-RAY · url-status](#domain-xray)** | Um satélite pessoal que faz o raio-X de qualquer domínio e dá nota de segurança de A+ a F. | JavaScript · GitHub Actions | [Ao vivo](https://url-status.gerivan.me/) | [Repo](https://github.com/gerivanc/url-status) |
 | 🔐 | **[MTA-STS · gerivan.me](#mta-sts)** | O porteiro invisível que obriga todo e-mail para @gerivan.me a viajar num túnel criptografado. | RFC 8461 · RFC 8460 | [Ao vivo](https://mta-sts.gerivan.me/) | [Repo](https://github.com/gerivanc/mta-sts.gerivan.me) |
-| 👁️ | **[TXT.MAG](#txt-mag)** 🆕 | O Raio-X do texto invisível: revela prompts ocultos, Trojan Source e homóglifos — e assina seus textos de forma invisível. | Python · JavaScript · PWA | [Ao vivo](https://txt-mag.gerivan.me/) | [Repo](https://github.com/gerivanc/TXT.MAG) |
+| 👁️ | **[TXT.MAG](#txt-mag)** | O Raio-X do texto invisível: revela prompts ocultos, Trojan Source e homóglifos — e assina seus textos de forma invisível. | Python · JavaScript · PWA | [Ao vivo](https://txt-mag.gerivan.me/) | [Repo](https://github.com/gerivanc/TXT.MAG) |
 | 🧩 | **[XPhrase Generation v2.0.0](#xphrase)** | Frases-senha com sentido em português, inglês e alemão — com entropia medida até a casa decimal. | Python · JavaScript · PWA | [Ao vivo](https://xphrase.gerivan.me/xphrase.html) | [Repo](https://github.com/gerivanc/xphrase) |
 | 🧬 | **[DNAPass Password Generator](#dnapass)** | Senhas inspiradas em sequências de nucleotídeos do DNA, escritas em C++ moderno — únicas como cada ser vivo. | C++ · CMake · PWA | [Ao vivo](https://dnapass.gerivan.me/dnapass.html) | [Repo](https://github.com/gerivanc/dnapass-password-generator) |
 | 🌐 | **[EntroPy Password Generator · Web](#entropy-web)** | O EntroPy no navegador: 20 modos prontos, tamanho personalizado e medidor de entropia ao vivo. | JavaScript · Web | [Ao vivo](https://entropy.gerivan.me/entropyweb.html) | [Repo](https://github.com/gerivanc/entropy-password-web) |
@@ -74,6 +75,35 @@ https://salveai.gerivan.me/?titulo=Plantão&local=Biblioteca&hora=14:00&duracao=
 [![salveai.gerivan.me](https://img.shields.io/badge/site-salveai.gerivan.me-FFCF3A?style=for-the-badge&labelColor=0d001a)](https://salveai.gerivan.me/) [![CI](https://img.shields.io/github/actions/workflow/status/gerivanc/salveai.gerivan.me/ci.yml?branch=main&label=CI&style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/salveai.gerivan.me/actions/workflows/ci.yml) [![PWA](https://img.shields.io/badge/PWA-installable%20%26%20offline-E3242B?style=for-the-badge&labelColor=0d001a)](https://salveai.gerivan.me/)
 
 **[🌍 Demo ao vivo](https://salveai.gerivan.me/)** · **[📚 Documentação](https://github.com/gerivanc/salveai.gerivan.me#readme)** · **[📦 Repositório](https://github.com/gerivanc/salveai.gerivan.me)** · **[💾 Ver o código](https://github.com/gerivanc/salveai.gerivan.me/blob/main/docs/core.js)**
+
+<sub>[⬆️ Voltar ao mapa](#project-map)</sub>
+
+<a id="zapdirect"></a>
+
+#### 💬 ZapDirect &nbsp;![🆕 NOVO](https://img.shields.io/badge/NOVO-Dez%202026-25D366?style=flat-square&labelColor=E3242B)
+
+> *Do número ao WhatsApp, sem salvar o contato. Cole o celular do jeito que ele chegou até você e a conversa abre na hora.*
+
+Um número solto — de um anúncio, da indicação do vizinho, do e-mail de um cliente — costuma virar **um contato salvo que você nunca mais vai usar**, só para mandar uma mensagem no WhatsApp. O **ZapDirect** pula essa etapa: cole o número em qualquer formato, como `(66) 99987-77-99`, e o app limpa, confere o DDD e a quantidade de dígitos, monta o link oficial `wa.me` e abre a conversa no app do celular ou no WhatsApp Web — nada é salvo e nada sai do navegador.
+
+**Como funciona:** `📋 Cole o número` → `🌍 Escolha o país` → `🧹 Limpa e valida` → `🔗 Link wa.me` → `💬 A conversa abre`
+
+**Destaques:**
+- 🧹 **Aceita qualquer formato**: parênteses, espaços, traços, sinal de `+` ou o prefixo internacional `00` — tudo vira os dígitos E.164 que o WhatsApp espera (até 15).
+- 🇧🇷 **Regras brasileiras com avisos claros**: confere DDD e quantidade de dígitos, avisa quando o celular parece estar sem o 9 e aceita fixo para o WhatsApp Business.
+- 🌍 **19 países** no seletor de DDI, Brasil (+55) como padrão, e mensagem inicial opcional de até 300 caracteres codificada no próprio link.
+- 🛡️ **Privacidade auditável**: sem backend, sem cookies, sem `localStorage`, sem analytics; CSP `default-src 'none'` em que o CSS e o JS embutidos só rodam pelo hash SHA-256 — a página não consegue nem fazer uma requisição.
+- 📲 **Limpo e mobile first**: feito para quem não é técnico, com atalho para a demonstração, avisos lidos por leitor de tela, PWA instalável e metodologia de cálculo documentada.
+
+**⌨️ Num relance**
+
+```text
+(66) 99987-77-99  →  https://wa.me/5566999877799
+```
+
+[![zap.gerivan.me](https://img.shields.io/badge/site-zap.gerivan.me-25D366?style=for-the-badge&labelColor=0d001a)](https://zap.gerivan.me/) [![Deploy](https://img.shields.io/github/actions/workflow/status/gerivanc/ZapDirect/static.yml?branch=main&label=deploy&style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/ZapDirect/actions/workflows/static.yml) [![CSP · hash SHA-256](https://img.shields.io/badge/CSP-SHA--256%20hash-FFCF3A?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/ZapDirect/blob/main/README.md#️-segurança-do-front-end)
+
+**[🌍 Demo ao vivo](https://zap.gerivan.me/)** · **[📚 Documentação](https://github.com/gerivanc/ZapDirect#readme)** · **[📦 Repositório](https://github.com/gerivanc/ZapDirect)** · **[🧮 Metodologia de cálculo](https://github.com/gerivanc/ZapDirect/blob/main/ZAPDIRECTCALCULATION.md)**
 
 <sub>[⬆️ Voltar ao mapa](#project-map)</sub>
 
@@ -141,7 +171,7 @@ version: STSv1 · mode: testing · mx: mail.protonmail.ch · mx: mailsec.protonm
 
 <a id="txt-mag"></a>
 
-#### 👁️ TXT.MAG &nbsp;![🆕 NOVO](https://img.shields.io/badge/NOVO-Dez%202026-3ee6ff?style=flat-square&labelColor=E3242B)
+#### 👁️ TXT.MAG &nbsp;<sub>`desde Dez 2026`</sub>
 
 > *O Raio-X do texto invisível: revela, limpa e assina o que seus olhos não veem — 100% no navegador ou no terminal.*
 
