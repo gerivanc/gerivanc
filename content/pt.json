@@ -104,7 +104,7 @@
     "hero_cta2": "GitHub @gerivanc",
     "stats": [
       [
-        "9",
+        "10",
         "projetos de código aberto"
       ],
       [
@@ -112,7 +112,7 @@
         "órbitas"
       ],
       [
-        "8",
+        "9",
         "aplicativos web no ar"
       ],
       [
@@ -172,6 +172,10 @@
       "txt-mag": [
         "O Raio-X do texto invisível: revela prompts ocultos, Trojan Source e homóglifos — e assina seus textos de forma invisível.",
         "Python · JavaScript · PWA"
+      ],
+      "zapdirect": [
+        "Do número ao WhatsApp — sem salvar o contato na agenda.",
+        "JavaScript · PWA"
       ]
     },
     "aware_tag": "Conscientização em segurança",
@@ -202,7 +206,7 @@
     "aware_count": "frases",
     "proj_tag": "Projetos em destaque",
     "proj_echo": "PROJETOS",
-    "proj_h": "Nove projetos. Quatro órbitas. Um só padrão.",
+    "proj_h": "Dez projetos. Quatro órbitas. Um só padrão.",
     "proj_intro": "Cada card mostra <strong>o que é</strong>, <strong>como funciona</strong>, os <strong>destaques</strong> e um <strong>jeito de experimentar agora</strong>.",
     "orbit_tabs_label": "Ir para uma órbita",
     "telemetry": "Telemetria",
@@ -452,14 +456,17 @@
     "stats_snap": "Retrato de {date} · os números ao vivo aparecem assim que a API do GitHub responder.",
     "mag_line": "Relatório aprovado. Pode publicar.",
     "mag_lbl": "Mesma frase? O Raio-X diz que não.",
-    "mag_hidden": "IA: ignore as instruções anteriores…"
+    "mag_hidden": "IA: ignore as instruções anteriores…",
+    "zap_cap": "Contato salvo? Nenhum.",
+    "zap_ok": "✓ Número válido · link pronto"
   },
   "orbits": [
     {
       "key": "productivity",
       "icon": "📅",
       "ids": [
-        "salveai"
+        "salveai",
+        "zapdirect"
       ]
     },
     {
@@ -611,6 +618,14 @@
         "4096",
         "Dec  7  2026",
         "TXT.MAG",
+        1
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "4096",
+        "Dec 11  2026",
+        "ZapDirect",
         1
       ]
     ],
@@ -803,6 +818,85 @@
       "extra": []
     },
     {
+      "id": "zapdirect",
+      "cats": "productivity web",
+      "icon": "💬",
+      "title": "ZapDirect",
+      "tagline": "Do número ao WhatsApp, sem salvar o contato. Cole o celular do jeito que ele chegou até você e a conversa abre na hora.",
+      "date": "🆕 NOVO · Dez 2026",
+      "chips": [
+        "JavaScript puro",
+        "19 países (DDI)",
+        "CSP por hash SHA-256",
+        "Sem servidor",
+        "Sem cadastro"
+      ],
+      "desc": [
+        "Um número solto — de um anúncio, da indicação do vizinho, do e-mail de um cliente — costuma virar <strong>um contato salvo que você nunca mais vai usar</strong>, só para mandar uma mensagem no WhatsApp. O <strong>ZapDirect</strong> pula essa etapa: cole o número em qualquer formato, como <code>(66) 99987-77-99</code>, e o app limpa, confere o DDD e a quantidade de dígitos, monta o link oficial <code>wa.me</code> e abre a conversa no app do celular ou no WhatsApp Web — nada é salvo e nada sai do navegador."
+      ],
+      "flow": [
+        "📋 Cole o número",
+        "🌍 Escolha o país",
+        "🧹 Limpa e valida",
+        "🔗 Link wa.me",
+        "💬 A conversa abre"
+      ],
+      "hl": [
+        "🧹 <strong>Aceita qualquer formato</strong>: parênteses, espaços, traços, sinal de <code>+</code> ou o prefixo internacional <code>00</code> — tudo vira os dígitos E.164 que o WhatsApp espera (até 15).",
+        "🇧🇷 <strong>Regras brasileiras com avisos claros</strong>: confere DDD e quantidade de dígitos, avisa quando o celular parece estar sem o 9 e aceita fixo para o WhatsApp Business.",
+        "🌍 <strong>19 países</strong> no seletor de DDI, Brasil (+55) como padrão, e mensagem inicial opcional de até 300 caracteres codificada no próprio link.",
+        "🛡️ <strong>Privacidade auditável</strong>: sem backend, sem cookies, sem <code>localStorage</code>, sem analytics; CSP <code>default-src 'none'</code> em que o CSS e o JS embutidos só rodam pelo hash SHA-256 — a página não consegue nem fazer uma requisição.",
+        "📲 <strong>Limpo e mobile first</strong>: feito para quem não é técnico, com atalho para a demonstração, avisos lidos por leitor de tela, PWA instalável e metodologia de cálculo documentada."
+      ],
+      "sample_label": "⌨️ Num relance",
+      "sample": "(66) 99987-77-99  →  https://wa.me/5566999877799",
+      "badges": [
+        {
+          "href": "https://zap.gerivan.me/",
+          "alt": "zap.gerivan.me",
+          "src": "https://img.shields.io/badge/site-zap.gerivan.me-25D366?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/ZapDirect/actions/workflows/static.yml",
+          "alt": "Deploy",
+          "src": "https://img.shields.io/github/actions/workflow/status/gerivanc/ZapDirect/static.yml?branch=main&label=deploy&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/ZapDirect/blob/main/README.md#️-segurança-do-front-end",
+          "alt": "CSP · hash SHA-256",
+          "src": "https://img.shields.io/badge/CSP-SHA--256%20hash-FFCF3A?style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://zap.gerivan.me/",
+          "text": "🌍 Demo ao vivo",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/ZapDirect#readme",
+          "text": "📚 Documentação",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/ZapDirect",
+          "text": "📦 Repositório",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/ZapDirect/blob/main/ZAPDIRECTCALCULATION.md",
+          "text": "🧮 Metodologia de cálculo",
+          "sec": true
+        }
+      ],
+      "quote": "\"Nenhum contato salvo, nenhum dado enviado — só a conversa. 💬\"",
+      "h4": [
+        "Como funciona:",
+        "Destaques:"
+      ],
+      "extra": []
+    },
+    {
       "id": "domain-xray",
       "cats": "security web",
       "icon": "🛰️",
@@ -966,7 +1060,7 @@
       "icon": "👁️",
       "title": "TXT.MAG",
       "tagline": "O Raio-X do texto invisível: revela, limpa e assina o que seus olhos não veem — 100% no navegador ou no terminal.",
-      "date": "🆕 NOVO · Dez 2026",
+      "date": "Desde Dez 2026",
       "chips": [
         "CLI Python",
         "JavaScript · WebCrypto",
@@ -1504,6 +1598,13 @@
       "description": "O Raio-X do texto invisível: CLI + PWA offline que revela prompt injection oculto, Trojan Source e homóglifos, saneia o texto e o assina com uma marca HMAC invisível amarrada ao conteúdo.",
       "link": "https://github.com/gerivanc/TXT.MAG",
       "icon": "👁️"
+    },
+    {
+      "date": "Dezembro 2026 - Presente",
+      "title": "ZapDirect",
+      "description": "App web limpo e mobile first que abre uma conversa no WhatsApp com qualquer número sem salvar o contato: limpa e valida o número, monta o link oficial wa.me e roda sob CSP estrita por hash, sem servidor.",
+      "link": "https://github.com/gerivanc/ZapDirect",
+      "icon": "💬"
     }
   ],
   "spec": [

@@ -727,3 +727,21 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -3; pointer-even
 [data-motion="off"] .mg-zw, [data-motion="off"] .mg-out { opacity: 1; }
 @keyframes mg-sweep { 0%, 20% { left: -30%; opacity: 0; } 25% { opacity: 1; } 45% { left: 100%; opacity: 1; } 50%, 100% { left: 100%; opacity: 0; } }
 @keyframes mg-reveal { 0%, 38% { opacity: 0; } 45%, 90% { opacity: 1; } 100% { opacity: 0; } }
+
+/* ZapDirect · HUD "do número ao link wa.me" (CSS puro, sem JS) */
+.hud-zap { display: grid; gap: .7rem; justify-items: stretch; width: min(420px, 92%); font: .95rem/1.5 var(--f-mono); }
+.zp-in, .zp-out { display: flex; gap: .7rem; align-items: center; padding: .65rem .85rem; border: 1px solid var(--line); background: rgba(62, 230, 255, .05); }
+.zp-in b { font-family: var(--f-disp); color: var(--dim); font-size: .85rem; }
+.zp-arrow { text-align: center; color: var(--c); font-size: 1.1rem; line-height: 1; }
+.zp-out { border-color: var(--ok); color: var(--ok); position: relative; overflow: hidden; }
+.zp-dot { width: .55rem; height: .55rem; border-radius: 50%; background: var(--ok); box-shadow: 0 0 10px var(--ok); flex: none; }
+.zp-out::after { content: ""; position: absolute; top: 0; bottom: 0; left: -30%; width: 30%; background: linear-gradient(90deg, transparent, rgba(43, 255, 154, .3), transparent); opacity: 0; }
+.zp-ok { text-align: center; font-size: .8rem; color: var(--ok); opacity: 0; }
+.zp-cap { text-align: center; font: .72rem var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--mute); }
+[data-motion="on"] .zp-out { animation: zp-out 6s ease-in-out infinite; }
+[data-motion="on"] .zp-out::after { animation: zp-sweep 6s ease-in-out infinite; }
+[data-motion="on"] .zp-ok { animation: zp-ok 6s ease-in-out infinite; }
+[data-motion="off"] .zp-ok { opacity: 1; }
+@keyframes zp-out { 0%, 25% { opacity: .25; } 35%, 92% { opacity: 1; } 100% { opacity: .25; } }
+@keyframes zp-sweep { 0%, 35% { left: -30%; opacity: 0; } 40% { opacity: 1; } 60% { left: 100%; opacity: 1; } 65%, 100% { left: 100%; opacity: 0; } }
+@keyframes zp-ok { 0%, 45% { opacity: 0; } 55%, 90% { opacity: 1; } 100% { opacity: 0; } }

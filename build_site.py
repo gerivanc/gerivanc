@@ -95,6 +95,11 @@ def hud(pid, u):
   <div class="cal-ev"><span class="cal-dot"></span>{E(u['cal_event'])}</div></div>
   <div class="cal-sheet cal-tear" aria-hidden="true"><div class="cal-month">&nbsp;</div><div class="cal-day">13</div></div>
   <div class="cal-ok">{E(u['cal_sent'])}</div></div>'''
+    if pid == "zapdirect":
+        return f'''<div class="hud-zap" data-hud="zap"><div class="zp-in"><b>☎</b><span>(66) 99987-77-99</span></div>
+  <div class="zp-arrow" aria-hidden="true">↓</div>
+  <div class="zp-out"><span class="zp-dot"></span><span>wa.me/5566999877799</span></div>
+  <div class="zp-ok">{E(u['zap_ok'])}</div><div class="zp-cap">{E(u['zap_cap'])}</div></div>'''
     if pid == "txt-mag":
         first, rest = (u["mag_line"].split(" ", 1) + [""])[:2]
         return f'''<div class="hud-mag" data-hud="mag"><div class="mg-row"><b>A</b><span>{E(u['mag_line'])}</span></div>
