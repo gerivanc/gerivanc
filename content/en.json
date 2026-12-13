@@ -947,7 +947,7 @@
         "🛡️ <strong>Strict CSP without <code>unsafe-inline</code></strong>, no cookies, analytics or third-party scripts — checked by CI on every push, together with automated tests of the math engine, the themes, the unit converter and the Bhaskara formula."
       ],
       "sample_label": "⌨️ At a glance",
-      "sample": "200 + 10%  =  220   ·   2,5 kg  =  2.500 g   ·   x² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1",
+      "sample": "200 + 10%  =  220\n2,5 kg  =  2.500 g\nx² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1",
       "badges": [
         {
           "href": "https://calc.gerivan.me/",
