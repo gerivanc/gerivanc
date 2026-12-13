@@ -178,7 +178,7 @@
         "JavaScript · PWA"
       ],
       "calcdirect": [
-        "The phone calculator with zero ads — standard and scientific, even offline.",
+        "The phone calculator with zero ads — standard, scientific, unit converter and Bhaskara, even offline.",
         "JavaScript · PWA"
       ]
     },
@@ -915,17 +915,20 @@
       "cats": "productivity web",
       "icon": "🧮",
       "title": "CalcDirect",
-      "tagline": "The phone calculator without ads. Standard and scientific, full screen, it works even in airplane mode — with 27 color themes.",
+      "tagline": "The phone calculator without ads. Standard and scientific, plus a unit converter and the quadratic formula (Bhaskara) — full screen, it works even in airplane mode, with 27 color themes.",
       "date": "🆕 NEW · Dec 2026",
       "chips": [
         "Vanilla JavaScript",
         "Own parser · no eval()",
         "Offline-first PWA",
+        "Unit converter · 8 quantities",
+        "Bhaskara · Δ and roots",
         "27 color themes",
         "Zero ads"
       ],
       "desc": [
-        "You are at the supermarket, want to add up the cart or check a discount, open the phone calculator — and an ad pops up. <strong>CalcDirect</strong> is a free <strong>standard and scientific</strong> calculator that runs in the browser and installs on the phone like an app: it opens full screen straight to the keypad, keeps working with no signal after the first visit, asks for no permission at all and shows <strong>no ads, ever</strong>."
+        "You are at the supermarket, want to add up the cart or check a discount, open the phone calculator — and an ad pops up. <strong>CalcDirect</strong> is a free <strong>standard and scientific</strong> calculator that runs in the browser and installs on the phone like an app: it opens full screen straight to the keypad, keeps working with no signal after the first visit, asks for no permission at all and shows <strong>no ads, ever</strong>.",
+        "From the side menu (☰) it also opens a <strong>unit-of-measure converter</strong> and a <strong>quadratic-equation solver (Bhaskara formula)</strong>, both with the step-by-step working, made for students and for anyone who needs to check an answer."
       ],
       "flow": [
         "🧮 Type the expression",
@@ -937,12 +940,14 @@
       "hl": [
         "➗ <strong>A standard keypad done right</strong>: smart percentage (<code>200 + 10%</code> = <code>220</code>; <code>200 × 10%</code> = <code>20</code>), smart parentheses, a <code>00</code> key and the Brazilian decimal comma with thousands separator (<code>1.250,75</code>).",
         "📐 <strong>Scientific mode</strong>: <code>sin</code>, <code>cos</code>, <code>tan</code> and their inverses in DEG or RAD, <code>ln</code>, <code>log</code>, <code>√</code>, <code>xʸ</code>, <code>n!</code>, <code>π</code>, <code>e</code>, EXP, Ans and implicit multiplication (<code>2π</code>, <code>3(4+1)</code>).",
+        "📏 <strong>Units of measure</strong>: 8 quantities (mass, volume, pressure, temperature, length, heat energy, time and mole) with instant conversion, the <strong>rule of three step by step</strong>, the value in every unit and worked examples (<code>2.5 kg</code> = <code>2,500 g</code>; <code>2 atm</code> = <code>202.65 kPa</code>).",
+        "🔢 <strong>Bhaskara formula</strong>: type <em>a</em>, <em>b</em> and <em>c</em> and get Δ, x₁ and x₂ with every step (<code>x² − 10x + 9 = 0</code> → Δ = 64, x₁ = 9, x₂ = 1), complex roots when Δ &lt; 0, a parabola graph, vertex, sum and product of the roots, factored form and its own history; a numerically stable formula keeps precision.",
         "🧠 <strong>Its own recursive-descent parser, no <code>eval()</code></strong>: nothing you type runs as code, and results show up to 12 significant digits, so <code>0.1 + 0.2</code> is simply <code>0.3</code>.",
-        "📲 <strong>Offline-first installable PWA</strong>: a service-worker cache versioned on every deploy, its own install prompt on Android and a step-by-step guide on iPhone, a 50-item history and 27 light and dark color themes.",
-        "🛡️ <strong>Strict CSP without <code>unsafe-inline</code></strong>, no cookies, analytics or third-party scripts — checked by CI on every push, together with automated tests of the math engine and the themes."
+        "📲 <strong>Offline-first installable PWA</strong>: a service-worker cache and version-stamped assets on every deploy (pages never open with an old stylesheet), its own install prompt on Android and a step-by-step guide on iPhone, a 50-item history and 27 light and dark color themes.",
+        "🛡️ <strong>Strict CSP without <code>unsafe-inline</code></strong>, no cookies, analytics or third-party scripts — checked by CI on every push, together with automated tests of the math engine, the themes, the unit converter and the Bhaskara formula."
       ],
       "sample_label": "⌨️ At a glance",
-      "sample": "200 + 10%  =  220   ·   2π  =  6,28318530718   ·   0,1 + 0,2  =  0,3",
+      "sample": "200 + 10%  =  220   ·   2,5 kg  =  2.500 g   ·   x² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1",
       "badges": [
         {
           "href": "https://calc.gerivan.me/",
@@ -1702,7 +1707,7 @@
     {
       "date": "December 2026 - Present",
       "title": "CalcDirect",
-      "description": "An ad-free standard and scientific calculator that installs on the phone as an offline-first PWA: its own parser without eval(), 27 color themes and a strict CSP checked by CI.",
+      "description": "An ad-free standard and scientific calculator that installs on the phone as an offline-first PWA, now with a unit converter and the Bhaskara formula (step by step): its own parser without eval(), 27 color themes and a strict CSP checked by CI.",
       "link": "https://github.com/gerivanc/CalcDirect",
       "icon": "🧮"
     }

@@ -178,7 +178,7 @@
         "JavaScript · PWA"
       ],
       "calcdirect": [
-        "A calculadora do celular sem anúncios — padrão e científica, até offline.",
+        "A calculadora do celular sem anúncios — padrão, científica, unidades de medida e Bhaskara, até offline.",
         "JavaScript · PWA"
       ]
     },
@@ -915,17 +915,20 @@
       "cats": "productivity web",
       "icon": "🧮",
       "title": "CalcDirect",
-      "tagline": "A calculadora do celular sem anúncios. Padrão e científica, abre em tela cheia, funciona até no modo avião — e vem com 27 temas de cores.",
+      "tagline": "A calculadora do celular sem anúncios. Padrão e científica, com conversor de unidades de medida e fórmula de Bhaskara — abre em tela cheia, funciona até no modo avião e vem com 27 temas de cores.",
       "date": "🆕 NOVO · Dez 2026",
       "chips": [
         "JavaScript puro",
         "Interpretador próprio · sem eval()",
         "PWA offline-first",
+        "Unidades de medida · 8 grandezas",
+        "Bhaskara · Δ e raízes",
         "27 temas de cores",
         "Zero anúncios"
       ],
       "desc": [
-        "Você está no mercado, quer somar o carrinho ou conferir um desconto, abre a calculadora do celular — e aparece um anúncio. A <strong>CalcDirect</strong> é uma calculadora gratuita, <strong>padrão e científica</strong>, que roda no navegador e se instala no celular como um aplicativo: abre em tela cheia direto no teclado, continua funcionando sem sinal depois da primeira visita, não pede nenhuma permissão e <strong>não mostra anúncio nenhum</strong>."
+        "Você está no mercado, quer somar o carrinho ou conferir um desconto, abre a calculadora do celular — e aparece um anúncio. A <strong>CalcDirect</strong> é uma calculadora gratuita, <strong>padrão e científica</strong>, que roda no navegador e se instala no celular como um aplicativo: abre em tela cheia direto no teclado, continua funcionando sem sinal depois da primeira visita, não pede nenhuma permissão e <strong>não mostra anúncio nenhum</strong>.",
+        "Pelo menu lateral (☰) ela abre também um <strong>conversor de unidades de medida</strong> e a <strong>fórmula de Bhaskara</strong> para equações do 2º grau, os dois com a conta passo a passo, feitos para estudantes e para quem precisa conferir um resultado."
       ],
       "flow": [
         "🧮 Digite a conta",
@@ -937,12 +940,14 @@
       "hl": [
         "➗ <strong>Teclado padrão bem resolvido</strong>: porcentagem inteligente (<code>200 + 10%</code> = <code>220</code>; <code>200 × 10%</code> = <code>20</code>), parênteses inteligentes, tecla <code>00</code> e vírgula decimal com separador de milhar no padrão brasileiro (<code>1.250,75</code>).",
         "📐 <strong>Modo científico</strong>: <code>sin</code>, <code>cos</code>, <code>tan</code> e as inversas em DEG ou RAD, <code>ln</code>, <code>log</code>, <code>√</code>, <code>xʸ</code>, <code>n!</code>, <code>π</code>, <code>e</code>, EXP, Ans e multiplicação implícita (<code>2π</code>, <code>3(4+1)</code>).",
+        "📏 <strong>Unidades de medida</strong>: 8 grandezas (massa, volume, pressão, temperatura, comprimento, energia na forma de calor, tempo e mol) com conversão na hora, a <strong>regra de três passo a passo</strong>, o valor em todas as unidades e exemplos resolvidos (<code>2,5 kg</code> = <code>2.500 g</code>; <code>2 atm</code> = <code>202,65 kPa</code>).",
+        "🔢 <strong>Fórmula de Bhaskara</strong>: digite <em>a</em>, <em>b</em> e <em>c</em> e veja Δ, x₁ e x₂ com todos os passos (<code>x² − 10x + 9 = 0</code> → Δ = 64, x₁ = 9, x₂ = 1), raízes complexas quando Δ &lt; 0, gráfico da parábola, vértice, soma e produto das raízes, forma fatorada e histórico próprio; a forma numericamente estável da fórmula preserva a precisão.",
         "🧠 <strong>Interpretador descendente recursivo próprio, sem <code>eval()</code></strong>: nada do que você digita roda como código, e o resultado aparece com até 12 algarismos significativos — <code>0,1 + 0,2</code> dá simplesmente <code>0,3</code>.",
-        "📲 <strong>PWA instalável e offline-first</strong>: cache do service worker versionado a cada deploy, convite de instalação próprio no Android e passo a passo no iPhone, histórico das últimas 50 contas e 27 temas de cores claros e escuros.",
-        "🛡️ <strong>CSP rígida sem <code>unsafe-inline</code></strong>, sem cookies, analytics ou scripts de terceiros — conferida pelo CI a cada push, junto com os testes automáticos do motor de cálculo e dos temas."
+        "📲 <strong>PWA instalável e offline-first</strong>: cache do service worker e arquivos com a versão no endereço a cada deploy (nenhuma página abre com estilo antigo), convite de instalação próprio no Android e passo a passo no iPhone, histórico das últimas 50 contas e 27 temas de cores claros e escuros.",
+        "🛡️ <strong>CSP rígida sem <code>unsafe-inline</code></strong>, sem cookies, analytics ou scripts de terceiros — conferida pelo CI a cada push, junto com os testes automáticos do motor de cálculo, dos temas, do conversor de unidades e da fórmula de Bhaskara."
       ],
       "sample_label": "⌨️ Num relance",
-      "sample": "200 + 10%  =  220   ·   2π  =  6,28318530718   ·   0,1 + 0,2  =  0,3",
+      "sample": "200 + 10%  =  220   ·   2,5 kg  =  2.500 g   ·   x² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1",
       "badges": [
         {
           "href": "https://calc.gerivan.me/",
@@ -1702,7 +1707,7 @@
     {
       "date": "Dezembro 2026 - Presente",
       "title": "CalcDirect",
-      "description": "Calculadora padrão e científica sem anúncios que se instala no celular como PWA offline-first: interpretador próprio sem eval(), 27 temas de cores e CSP rígida conferida pelo CI.",
+      "description": "Calculadora padrão e científica sem anúncios que se instala no celular como PWA offline-first, agora com conversor de unidades de medida e fórmula de Bhaskara (passo a passo): interpretador próprio sem eval(), 27 temas de cores e CSP rígida conferida pelo CI.",
       "link": "https://github.com/gerivanc/CalcDirect",
       "icon": "🧮"
     }
