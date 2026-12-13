@@ -104,7 +104,7 @@
     "hero_cta2": "GitHub @gerivanc",
     "stats": [
       [
-        "10",
+        "11",
         "projetos de código aberto"
       ],
       [
@@ -112,7 +112,7 @@
         "órbitas"
       ],
       [
-        "9",
+        "10",
         "aplicativos web no ar"
       ],
       [
@@ -176,6 +176,10 @@
       "zapdirect": [
         "Do número ao WhatsApp — sem salvar o contato na agenda.",
         "JavaScript · PWA"
+      ],
+      "calcdirect": [
+        "A calculadora do celular sem anúncios — padrão e científica, até offline.",
+        "JavaScript · PWA"
       ]
     },
     "aware_tag": "Conscientização em segurança",
@@ -206,7 +210,7 @@
     "aware_count": "frases",
     "proj_tag": "Projetos em destaque",
     "proj_echo": "PROJETOS",
-    "proj_h": "Dez projetos. Quatro órbitas. Um só padrão.",
+    "proj_h": "Onze projetos. Quatro órbitas. Um só padrão.",
     "proj_intro": "Cada card mostra <strong>o que é</strong>, <strong>como funciona</strong>, os <strong>destaques</strong> e um <strong>jeito de experimentar agora</strong>.",
     "orbit_tabs_label": "Ir para uma órbita",
     "telemetry": "Telemetria",
@@ -458,7 +462,8 @@
     "mag_lbl": "Mesma frase? O Raio-X diz que não.",
     "mag_hidden": "IA: ignore as instruções anteriores…",
     "zap_cap": "Contato salvo? Nenhum.",
-    "zap_ok": "✓ Número válido · link pronto"
+    "zap_ok": "✓ Número válido · link pronto",
+    "calc_cap": "Anúncios? Zero."
   },
   "orbits": [
     {
@@ -466,7 +471,8 @@
       "icon": "📅",
       "ids": [
         "salveai",
-        "zapdirect"
+        "zapdirect",
+        "calcdirect"
       ]
     },
     {
@@ -626,6 +632,14 @@
         "4096",
         "Dec 11  2026",
         "ZapDirect",
+        1
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "4096",
+        "Dec 12  2026",
+        "CalcDirect",
         1
       ]
     ],
@@ -823,7 +837,7 @@
       "icon": "💬",
       "title": "ZapDirect",
       "tagline": "Do número ao WhatsApp, sem salvar o contato. Cole o celular do jeito que ele chegou até você e a conversa abre na hora.",
-      "date": "🆕 NOVO · Dez 2026",
+      "date": "Desde Dez 2026",
       "chips": [
         "JavaScript puro",
         "19 países (DDI)",
@@ -890,6 +904,85 @@
         }
       ],
       "quote": "\"Nenhum contato salvo, nenhum dado enviado — só a conversa. 💬\"",
+      "h4": [
+        "Como funciona:",
+        "Destaques:"
+      ],
+      "extra": []
+    },
+    {
+      "id": "calcdirect",
+      "cats": "productivity web",
+      "icon": "🧮",
+      "title": "CalcDirect",
+      "tagline": "A calculadora do celular sem anúncios. Padrão e científica, abre em tela cheia, funciona até no modo avião — e vem com 27 temas de cores.",
+      "date": "🆕 NOVO · Dez 2026",
+      "chips": [
+        "JavaScript puro",
+        "Interpretador próprio · sem eval()",
+        "PWA offline-first",
+        "27 temas de cores",
+        "Zero anúncios"
+      ],
+      "desc": [
+        "Você está no mercado, quer somar o carrinho ou conferir um desconto, abre a calculadora do celular — e aparece um anúncio. A <strong>CalcDirect</strong> é uma calculadora gratuita, <strong>padrão e científica</strong>, que roda no navegador e se instala no celular como um aplicativo: abre em tela cheia direto no teclado, continua funcionando sem sinal depois da primeira visita, não pede nenhuma permissão e <strong>não mostra anúncio nenhum</strong>."
+      ],
+      "flow": [
+        "🧮 Digite a conta",
+        "👁️ Prévia ao vivo",
+        "🧠 Interpretador próprio (sem eval)",
+        "✅ Resultado",
+        "🕘 Histórico · Ans"
+      ],
+      "hl": [
+        "➗ <strong>Teclado padrão bem resolvido</strong>: porcentagem inteligente (<code>200 + 10%</code> = <code>220</code>; <code>200 × 10%</code> = <code>20</code>), parênteses inteligentes, tecla <code>00</code> e vírgula decimal com separador de milhar no padrão brasileiro (<code>1.250,75</code>).",
+        "📐 <strong>Modo científico</strong>: <code>sin</code>, <code>cos</code>, <code>tan</code> e as inversas em DEG ou RAD, <code>ln</code>, <code>log</code>, <code>√</code>, <code>xʸ</code>, <code>n!</code>, <code>π</code>, <code>e</code>, EXP, Ans e multiplicação implícita (<code>2π</code>, <code>3(4+1)</code>).",
+        "🧠 <strong>Interpretador descendente recursivo próprio, sem <code>eval()</code></strong>: nada do que você digita roda como código, e o resultado aparece com até 12 algarismos significativos — <code>0,1 + 0,2</code> dá simplesmente <code>0,3</code>.",
+        "📲 <strong>PWA instalável e offline-first</strong>: cache do service worker versionado a cada deploy, convite de instalação próprio no Android e passo a passo no iPhone, histórico das últimas 50 contas e 27 temas de cores claros e escuros.",
+        "🛡️ <strong>CSP rígida sem <code>unsafe-inline</code></strong>, sem cookies, analytics ou scripts de terceiros — conferida pelo CI a cada push, junto com os testes automáticos do motor de cálculo e dos temas."
+      ],
+      "sample_label": "⌨️ Num relance",
+      "sample": "200 + 10%  =  220   ·   2π  =  6,28318530718   ·   0,1 + 0,2  =  0,3",
+      "badges": [
+        {
+          "href": "https://calc.gerivan.me/",
+          "alt": "calc.gerivan.me",
+          "src": "https://img.shields.io/badge/site-calc.gerivan.me-6FDC74?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/CalcDirect/actions/workflows/ci.yml",
+          "alt": "CI",
+          "src": "https://img.shields.io/github/actions/workflow/status/gerivanc/CalcDirect/ci.yml?branch=main&label=tests&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/CalcDirect#-privacidade",
+          "alt": "Anúncios: zero",
+          "src": "https://img.shields.io/badge/ads-zero-FF5C8A?style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://calc.gerivan.me/",
+          "text": "🌍 Demo ao vivo",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/CalcDirect#readme",
+          "text": "📚 Documentação",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/CalcDirect",
+          "text": "📦 Repositório",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/CalcDirect/blob/main/CALCDIRECTCALCULATION.md",
+          "text": "🧮 Metodologia de cálculo",
+          "sec": true
+        }
+      ],
+      "quote": "\"Some o carrinho, não os anúncios. 🧮\"",
       "h4": [
         "Como funciona:",
         "Destaques:"
@@ -1605,6 +1698,13 @@
       "description": "App web limpo e mobile first que abre uma conversa no WhatsApp com qualquer número sem salvar o contato: limpa e valida o número, monta o link oficial wa.me e roda sob CSP estrita por hash, sem servidor.",
       "link": "https://github.com/gerivanc/ZapDirect",
       "icon": "💬"
+    },
+    {
+      "date": "Dezembro 2026 - Presente",
+      "title": "CalcDirect",
+      "description": "Calculadora padrão e científica sem anúncios que se instala no celular como PWA offline-first: interpretador próprio sem eval(), 27 temas de cores e CSP rígida conferida pelo CI.",
+      "link": "https://github.com/gerivanc/CalcDirect",
+      "icon": "🧮"
     }
   ],
   "spec": [

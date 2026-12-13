@@ -26,7 +26,7 @@ Aqui você encontrará projetos que unem inovação e propósito, sempre com foc
 
 ## 🔐 Projetos em Destaque
 
-> **Dez projetos de código aberto · quatro órbitas · um só padrão.** Todos os projetos abaixo seguem a mesma anatomia — *o que é, como funciona, destaques e um jeito de experimentar agora*.
+> **Onze projetos de código aberto · quatro órbitas · um só padrão.** Todos os projetos abaixo seguem a mesma anatomia — *o que é, como funciona, destaques e um jeito de experimentar agora*.
 
 <a id="project-map"></a>
 
@@ -35,7 +35,8 @@ Aqui você encontrará projetos que unem inovação e propósito, sempre com foc
 | | Projeto | O que entrega | Tecnologia | Experimente | Repo |
 |:--:|---|---|---|---|---|
 | 📅 | **[Salve aí na sua Agenda](#salveai)** | Do “marca aí” ao Google Agenda em segundos, numa folhinha que mostra o compromisso ao vivo. | JavaScript · PWA · 🇧🇷 PT-BR | [Ao vivo](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
-| 💬 | **[ZapDirect](#zapdirect)** 🆕 | Do número ao WhatsApp — sem salvar o contato na agenda. | JavaScript · PWA | [Ao vivo](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
+| 💬 | **[ZapDirect](#zapdirect)** | Do número ao WhatsApp — sem salvar o contato na agenda. | JavaScript · PWA | [Ao vivo](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
+| 🧮 | **[CalcDirect](#calcdirect)** 🆕 | A calculadora do celular sem anúncios — padrão e científica, até offline. | JavaScript · PWA | [Ao vivo](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
 | 🛰️ | **[DOMAIN X-RAY · url-status](#domain-xray)** | Um satélite pessoal que faz o raio-X de qualquer domínio e dá nota de segurança de A+ a F. | JavaScript · GitHub Actions | [Ao vivo](https://url-status.gerivan.me/) | [Repo](https://github.com/gerivanc/url-status) |
 | 🔐 | **[MTA-STS · gerivan.me](#mta-sts)** | O porteiro invisível que obriga todo e-mail para @gerivan.me a viajar num túnel criptografado. | RFC 8461 · RFC 8460 | [Ao vivo](https://mta-sts.gerivan.me/) | [Repo](https://github.com/gerivanc/mta-sts.gerivan.me) |
 | 👁️ | **[TXT.MAG](#txt-mag)** | O Raio-X do texto invisível: revela prompts ocultos, Trojan Source e homóglifos — e assina seus textos de forma invisível. | Python · JavaScript · PWA | [Ao vivo](https://txt-mag.gerivan.me/) | [Repo](https://github.com/gerivanc/TXT.MAG) |
@@ -80,7 +81,7 @@ https://salveai.gerivan.me/?titulo=Plantão&local=Biblioteca&hora=14:00&duracao=
 
 <a id="zapdirect"></a>
 
-#### 💬 ZapDirect &nbsp;![🆕 NOVO](https://img.shields.io/badge/NOVO-Dez%202026-25D366?style=flat-square&labelColor=E3242B)
+#### 💬 ZapDirect &nbsp;<sub>`desde Dez 2026`</sub>
 
 > *Do número ao WhatsApp, sem salvar o contato. Cole o celular do jeito que ele chegou até você e a conversa abre na hora.*
 
@@ -104,6 +105,35 @@ Um número solto — de um anúncio, da indicação do vizinho, do e-mail de um 
 [![zap.gerivan.me](https://img.shields.io/badge/site-zap.gerivan.me-25D366?style=for-the-badge&labelColor=0d001a)](https://zap.gerivan.me/) [![Deploy](https://img.shields.io/github/actions/workflow/status/gerivanc/ZapDirect/static.yml?branch=main&label=deploy&style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/ZapDirect/actions/workflows/static.yml) [![CSP · hash SHA-256](https://img.shields.io/badge/CSP-SHA--256%20hash-FFCF3A?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/ZapDirect/blob/main/README.md#️-segurança-do-front-end)
 
 **[🌍 Demo ao vivo](https://zap.gerivan.me/)** · **[📚 Documentação](https://github.com/gerivanc/ZapDirect#readme)** · **[📦 Repositório](https://github.com/gerivanc/ZapDirect)** · **[🧮 Metodologia de cálculo](https://github.com/gerivanc/ZapDirect/blob/main/ZAPDIRECTCALCULATION.md)**
+
+<sub>[⬆️ Voltar ao mapa](#project-map)</sub>
+
+<a id="calcdirect"></a>
+
+#### 🧮 CalcDirect &nbsp;![🆕 NOVO](https://img.shields.io/badge/NOVO-Dez%202026-6FDC74?style=flat-square&labelColor=E3242B)
+
+> *A calculadora do celular sem anúncios. Padrão e científica, abre em tela cheia, funciona até no modo avião — e vem com 27 temas de cores.*
+
+Você está no mercado, quer somar o carrinho ou conferir um desconto, abre a calculadora do celular — e aparece um anúncio. A **CalcDirect** é uma calculadora gratuita, **padrão e científica**, que roda no navegador e se instala no celular como um aplicativo: abre em tela cheia direto no teclado, continua funcionando sem sinal depois da primeira visita, não pede nenhuma permissão e **não mostra anúncio nenhum**.
+
+**Como funciona:** `🧮 Digite a conta` → `👁️ Prévia ao vivo` → `🧠 Interpretador próprio (sem eval)` → `✅ Resultado` → `🕘 Histórico · Ans`
+
+**Destaques:**
+- ➗ **Teclado padrão bem resolvido**: porcentagem inteligente (`200 + 10%` = `220`; `200 × 10%` = `20`), parênteses inteligentes, tecla `00` e vírgula decimal com separador de milhar no padrão brasileiro (`1.250,75`).
+- 📐 **Modo científico**: `sin`, `cos`, `tan` e as inversas em DEG ou RAD, `ln`, `log`, `√`, `xʸ`, `n!`, `π`, `e`, EXP, Ans e multiplicação implícita (`2π`, `3(4+1)`).
+- 🧠 **Interpretador descendente recursivo próprio, sem `eval()`**: nada do que você digita roda como código, e o resultado aparece com até 12 algarismos significativos — `0,1 + 0,2` dá simplesmente `0,3`.
+- 📲 **PWA instalável e offline-first**: cache do service worker versionado a cada deploy, convite de instalação próprio no Android e passo a passo no iPhone, histórico das últimas 50 contas e 27 temas de cores claros e escuros.
+- 🛡️ **CSP rígida sem `unsafe-inline`**, sem cookies, analytics ou scripts de terceiros — conferida pelo CI a cada push, junto com os testes automáticos do motor de cálculo e dos temas.
+
+**⌨️ Num relance**
+
+```text
+200 + 10%  =  220   ·   2π  =  6,28318530718   ·   0,1 + 0,2  =  0,3
+```
+
+[![calc.gerivan.me](https://img.shields.io/badge/site-calc.gerivan.me-6FDC74?style=for-the-badge&labelColor=0d001a)](https://calc.gerivan.me/) [![CI](https://img.shields.io/github/actions/workflow/status/gerivanc/CalcDirect/ci.yml?branch=main&label=tests&style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/CalcDirect/actions/workflows/ci.yml) [![Anúncios: zero](https://img.shields.io/badge/ads-zero-FF5C8A?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/CalcDirect#-privacidade)
+
+**[🌍 Demo ao vivo](https://calc.gerivan.me/)** · **[📚 Documentação](https://github.com/gerivanc/CalcDirect#readme)** · **[📦 Repositório](https://github.com/gerivanc/CalcDirect)** · **[🧮 Metodologia de cálculo](https://github.com/gerivanc/CalcDirect/blob/main/CALCDIRECTCALCULATION.md)**
 
 <sub>[⬆️ Voltar ao mapa](#project-map)</sub>
 
