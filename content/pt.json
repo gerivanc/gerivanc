@@ -947,7 +947,7 @@
         "🛡️ <strong>CSP rígida sem <code>unsafe-inline</code></strong>, sem cookies, analytics ou scripts de terceiros — conferida pelo CI a cada push, junto com os testes automáticos do motor de cálculo, dos temas, do conversor de unidades e da fórmula de Bhaskara."
       ],
       "sample_label": "⌨️ Num relance",
-      "sample": "200 + 10%  =  220   ·   2,5 kg  =  2.500 g   ·   x² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1",
+      "sample": "200 + 10%  =  220\n2,5 kg  =  2.500 g\nx² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1",
       "badges": [
         {
           "href": "https://calc.gerivan.me/",

@@ -132,7 +132,9 @@ Pelo menu lateral (☰) ela abre também um **conversor de unidades de medida** 
 **⌨️ Num relance**
 
 ```text
-200 + 10%  =  220   ·   2,5 kg  =  2.500 g   ·   x² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1
+200 + 10%  =  220
+2,5 kg  =  2.500 g
+x² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1
 ```
 
 [![calc.gerivan.me](https://img.shields.io/badge/site-calc.gerivan.me-6FDC74?style=for-the-badge&labelColor=0d001a)](https://calc.gerivan.me/) [![CI](https://img.shields.io/github/actions/workflow/status/gerivanc/CalcDirect/ci.yml?branch=main&label=tests&style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/CalcDirect/actions/workflows/ci.yml) [![Anúncios: zero](https://img.shields.io/badge/ads-zero-FF5C8A?style=for-the-badge&labelColor=0d001a)](https://github.com/gerivanc/CalcDirect#-privacidade)
