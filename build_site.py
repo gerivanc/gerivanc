@@ -95,6 +95,11 @@ def hud(pid, u):
   <div class="cal-ev"><span class="cal-dot"></span>{E(u['cal_event'])}</div></div>
   <div class="cal-sheet cal-tear" aria-hidden="true"><div class="cal-month">&nbsp;</div><div class="cal-day">13</div></div>
   <div class="cal-ok">{E(u['cal_sent'])}</div></div>'''
+    if pid == "calcdirect":
+        calc_keys = ["C", "( )", "%", "÷", "7", "8", "9", "×", "4", "5", "6", "−", "1", "2", "3", "+", "0", "00", ",", "="]
+        keys = "".join('<span class="cl-eq">=</span>' if k == "=" else f"<span>{k}</span>" for k in calc_keys)
+        return f'''<div class="hud-calc" data-hud="calc"><div class="cl-screen"><span class="cl-exp">200 + 10%</span><span class="cl-res">220</span></div>
+  <div class="cl-keys" aria-hidden="true">{keys}</div><div class="cl-cap">{E(u['calc_cap'])}</div></div>'''
     if pid == "zapdirect":
         return f'''<div class="hud-zap" data-hud="zap"><div class="zp-in"><b>☎</b><span>(66) 99987-77-99</span></div>
   <div class="zp-arrow" aria-hidden="true">↓</div>

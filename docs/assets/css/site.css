@@ -745,3 +745,17 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -3; pointer-even
 @keyframes zp-out { 0%, 25% { opacity: .25; } 35%, 92% { opacity: 1; } 100% { opacity: .25; } }
 @keyframes zp-sweep { 0%, 35% { left: -30%; opacity: 0; } 40% { opacity: 1; } 60% { left: 100%; opacity: 1; } 65%, 100% { left: 100%; opacity: 0; } }
 @keyframes zp-ok { 0%, 45% { opacity: 0; } 55%, 90% { opacity: 1; } 100% { opacity: 0; } }
+
+/* CalcDirect · HUD "calculadora sem anúncios" (CSS puro, sem JS) */
+.hud-calc { display: grid; gap: .6rem; width: min(300px, 86%); font-family: var(--f-mono); }
+.cl-screen { display: grid; justify-items: end; gap: .15rem; padding: .7rem .9rem; border: 1px solid var(--line); background: rgba(62, 230, 255, .05); }
+.cl-exp { color: var(--dim); font-size: .9rem; }
+.cl-res { color: var(--ok); font: 700 1.7rem/1.1 var(--f-mono); }
+.cl-keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: .35rem; }
+.cl-keys span { display: grid; place-items: center; height: 1.95rem; border: 1px solid var(--line); color: var(--dim); font-size: .8rem; }
+.cl-keys .cl-eq { grid-column: span 1; border-color: var(--ok); color: var(--ok); }
+.cl-cap { text-align: center; font: .72rem var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--mute); }
+[data-motion="on"] .cl-res { animation: cl-res 5s ease-in-out infinite; }
+[data-motion="on"] .cl-keys .cl-eq { animation: cl-eq 5s ease-in-out infinite; }
+@keyframes cl-res { 0%, 30% { opacity: .15; } 40%, 92% { opacity: 1; } 100% { opacity: .15; } }
+@keyframes cl-eq { 0%, 28% { background: transparent; } 32%, 38% { background: rgba(43, 255, 154, .25); } 45%, 100% { background: transparent; } }
