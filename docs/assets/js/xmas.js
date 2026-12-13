@@ -1,6 +1,6 @@
 /* =====================================================================
    gerivan.me · 🎄 Christmas edition 2026 — snow, garland, live countdown,
-   12 Days of Secure Christmas. No inline code (strict CSP friendly).
+   25 Days of Secure Christmas (Dec 1 → 25). No inline code (strict CSP friendly).
    ===================================================================== */
 (function () {
   'use strict';
@@ -125,16 +125,21 @@
     setTimeout(tick, 1000 - (Date.now() % 1000) + 5);
   }
 
-  // Day of the 12 gifts: Dec 14 → 1 … Dec 25 → 12; outside that window, a rotating gift of the day
+  // One gift per day, advent-calendar style: Dec 1 → 1 … Dec 25 → 25 (visitor's local date).
+  // Outside Dec 1–25 there is no gift of the day: the gift card leaves the page (-1).
   function todayIdx() {
-    var now = new Date(), m = now.getMonth(), d = now.getDate(), n = X.tips.length;
-    if (m === 11 && d >= 14 && d <= 25) return d - 14;
-    return (m === 11 ? d - 1 : d + 30) % n;
+    var now = new Date(), m = now.getMonth(), d = now.getDate();
+    return (m === 11 && d <= 25) ? Math.min(d, X.tips.length) - 1 : -1;
   }
   function gifts() {
     var box = sec.querySelector('.xm-gifts'), btn = D.getElementById('xmGiftBtn'), tip = D.getElementById('xmTip');
     var dots = Array.prototype.slice.call(sec.querySelectorAll('.xm-days li'));
     var idx = null, today = todayIdx();
+    if (today < 0) {   // after Christmas the gift leaves the stage; the countdown takes the full width
+      box.hidden = true;
+      sec.querySelector('.xm-grid').classList.add('xm-solo');
+      return;
+    }
     function paint(cur) { dots.forEach(function (li, i) { li.className = i === cur ? 'now' : (i < today ? 'lit' : ''); }); }
     paint(today);
     btn.addEventListener('click', function () {
