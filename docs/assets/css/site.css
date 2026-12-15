@@ -759,3 +759,7 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -3; pointer-even
 [data-motion="on"] .cl-keys .cl-eq { animation: cl-eq 5s ease-in-out infinite; }
 @keyframes cl-res { 0%, 30% { opacity: .15; } 40%, 92% { opacity: 1; } 100% { opacity: .15; } }
 @keyframes cl-eq { 0%, 28% { background: transparent; } 32%, 38% { background: rgba(43, 255, 154, .25); } 45%, 100% { background: transparent; } }
+
+/* Desktop: mesmo visual do zoom de 80% do navegador: coluna de 992 px na tela, bordas laterais maiores e leitura mais confortável.
+   Só em telas a partir de 1200 px; celular e tablet não mudam. O botão "Aa" continua aumentando o texto. */
+@media (min-width: 1200px) { html { zoom: .8; } }
