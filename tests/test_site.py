@@ -47,6 +47,8 @@ class ContentParity(unittest.TestCase):
         self.assertEqual(set(xe["ui"]), set(xp["ui"]))
         self.assertEqual(set(xe["xmas"]), set(xp["xmas"]))
         self.assertEqual(len(xe["xmas"]["tips"]), len(xp["xmas"]["tips"]))
+        # xmas.js shows one gift per day from Dec 1 to Dec 25 (advent calendar)
+        self.assertEqual(len(xe["xmas"]["tips"]), 25)
 
     def test_pwa_texts_parity(self):
         p = load("pwa.json")

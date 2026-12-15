@@ -178,7 +178,7 @@
         "JavaScript · PWA"
       ],
       "calcdirect": [
-        "The phone calculator with zero ads — standard, scientific, unit converter and Bhaskara, even offline.",
+        "The phone calculator with zero ads — standard, scientific, programmer, graphing, dates, currency and 13 unit converters, even offline.",
         "JavaScript · PWA"
       ]
     },
@@ -915,20 +915,24 @@
       "cats": "productivity web",
       "icon": "🧮",
       "title": "CalcDirect",
-      "tagline": "The phone calculator without ads. Standard and scientific, plus a unit converter and the quadratic formula (Bhaskara) — full screen, it works even in airplane mode, with 27 color themes.",
-      "date": "🆕 NEW · Dec 2026",
+      "tagline": "The phone calculator without ads. Standard and scientific, plus programmer mode, function graphing, date calculation, currency and unit converters and the Bhaskara formula — full screen, it works even in airplane mode, with 27 color themes.",
+      "date": "🆕 UPDATED · v1.6 · Dec 2026",
       "chips": [
         "Vanilla JavaScript",
         "Own parser · no eval()",
         "Offline-first PWA",
-        "Unit converter · 8 quantities",
+        "Programmer · HEX/DEC/OCT/BIN",
+        "Graphing · up to 8 functions",
+        "Dates · business days",
+        "160+ currencies",
+        "13 quantities · 160 units",
         "Bhaskara · Δ and roots",
         "27 color themes",
         "Zero ads"
       ],
       "desc": [
         "You are at the supermarket, want to add up the cart or check a discount, open the phone calculator — and an ad pops up. <strong>CalcDirect</strong> is a free <strong>standard and scientific</strong> calculator that runs in the browser and installs on the phone like an app: it opens full screen straight to the keypad, keeps working with no signal after the first visit, asks for no permission at all and shows <strong>no ads, ever</strong>.",
-        "From the side menu (☰) it also opens a <strong>unit-of-measure converter</strong> and a <strong>quadratic-equation solver (Bhaskara formula)</strong>, both with the step-by-step working, made for students and for anyone who needs to check an answer."
+        "From the side menu (☰) it becomes a full toolbox: a <strong>programmer calculator</strong>, <strong>function graphing</strong>, <strong>date calculation</strong>, a <strong>currency converter</strong> with more than 160 currencies, a <strong>unit converter in the style of the Windows calculator</strong> (13 quantities, 160 units) and the <strong>Bhaskara formula</strong> step by step — made for students, programmers and anyone who needs to check an answer."
       ],
       "flow": [
         "🧮 Type the expression",
@@ -940,14 +944,18 @@
       "hl": [
         "➗ <strong>A standard keypad done right</strong>: smart percentage (<code>200 + 10%</code> = <code>220</code>; <code>200 × 10%</code> = <code>20</code>), smart parentheses, a <code>00</code> key and the Brazilian decimal comma with thousands separator (<code>1.250,75</code>).",
         "📐 <strong>Scientific mode</strong>: <code>sin</code>, <code>cos</code>, <code>tan</code> and their inverses in DEG or RAD, <code>ln</code>, <code>log</code>, <code>√</code>, <code>xʸ</code>, <code>n!</code>, <code>π</code>, <code>e</code>, EXP, Ans and implicit multiplication (<code>2π</code>, <code>3(4+1)</code>).",
-        "📏 <strong>Units of measure</strong>: 8 quantities (mass, volume, pressure, temperature, length, heat energy, time and mole) with instant conversion, the <strong>rule of three step by step</strong>, the value in every unit and worked examples (<code>2.5 kg</code> = <code>2,500 g</code>; <code>2 atm</code> = <code>202.65 kPa</code>).",
+        "💻 <strong>Programmer</strong>: <strong>HEX, DEC, OCT and BIN</strong> side by side, <strong>QWORD, DWORD, WORD and BYTE</strong> (64 to 8 bits, two's complement), <code>AND</code>, <code>OR</code>, <code>XOR</code>, <code>NAND</code>, <code>NOR</code>, <code>NOT</code>, arithmetic and logical shifts, rotation and a <strong>bit keypad</strong> to flip each bit — on BigInt, without <code>eval()</code>.",
+        "📈 <strong>Function graphing</strong>: up to <strong>8 colored functions</strong> (<code>x² − 4</code>, <code>2sin(x)</code>, <code>|x| − 3</code>…) with drag, pinch and zoom, point-by-point values, <strong>roots</strong> and the y-intercept, radians or degrees, and <strong>save as image</strong>.",
+        "📅 <strong>Date calculation</strong>: the difference between two dates in years, months and days, total days and weeks and <strong>business days with Brazil's national holidays</strong>; add or subtract years, months and days.",
+        "💱 <strong>Currency</strong>: <strong>more than 160 currencies</strong> with the day's reference rate, both fields editable and <strong>offline use with the last rate</strong>. GitHub Actions downloads the rates once a day and publishes them on the site itself, so <strong>your device never talks to the rates service</strong> and the strict CSP stays intact.",
+        "📏 <strong>Unit converter, Windows-calculator style</strong>: <strong>13 quantities and 160 units</strong> (mass, volume, pressure, temperature, length, heat energy, time, mole, area, speed, power, data and angle), with Brazilian units such as the São Paulo and Goiás <em>alqueire</em>, kitchen cups and spoons, BTU/h and kWh; instant conversion, the <strong>rule of three step by step</strong> and the value in every unit (<code>2.5 kg</code> = <code>2,500 g</code>; <code>1 kWh</code> = <code>3,600 kJ</code>).",
         "🔢 <strong>Bhaskara formula</strong>: type <em>a</em>, <em>b</em> and <em>c</em> and get Δ, x₁ and x₂ with every step (<code>x² − 10x + 9 = 0</code> → Δ = 64, x₁ = 9, x₂ = 1), complex roots when Δ &lt; 0, a parabola graph, vertex, sum and product of the roots, factored form and its own history; a numerically stable formula keeps precision.",
         "🧠 <strong>Its own recursive-descent parser, no <code>eval()</code></strong>: nothing you type runs as code, and results show up to 12 significant digits, so <code>0.1 + 0.2</code> is simply <code>0.3</code>.",
-        "📲 <strong>Offline-first installable PWA</strong>: a service-worker cache and version-stamped assets on every deploy (pages never open with an old stylesheet), its own install prompt on Android and a step-by-step guide on iPhone, a 50-item history and 27 light and dark color themes.",
-        "🛡️ <strong>Strict CSP without <code>unsafe-inline</code></strong>, no cookies, analytics or third-party scripts — checked by CI on every push, together with automated tests of the math engine, the themes, the unit converter and the Bhaskara formula."
+        "📲 <strong>Offline-first installable PWA</strong>: a service-worker cache and version-stamped assets on every deploy (pages never open with an old stylesheet), its own install prompt on Android and a step-by-step guide on iPhone, a 50-item history and 27 light and dark color themes (<strong>Mint</strong> by default) in a single card.",
+        "🛡️ <strong>Strict CSP without <code>unsafe-inline</code></strong>, no cookies, analytics or third-party scripts — checked by CI on every push, together with automated tests of the math engine, the programmer, the graphing, the dates, the currency, the themes, the unit converter and the Bhaskara formula."
       ],
       "sample_label": "⌨️ At a glance",
-      "sample": "200 + 10%  =  220\n2,5 kg  =  2.500 g\nx² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1",
+      "sample": "200 + 10%  =  220\n0xFF AND 0x0F  =  15  (1111)\nf(x) = x² − 4  →  roots −2 and 2\nx² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1",
       "badges": [
         {
           "href": "https://calc.gerivan.me/",
@@ -1707,7 +1715,7 @@
     {
       "date": "December 2026 - Present",
       "title": "CalcDirect",
-      "description": "An ad-free standard and scientific calculator that installs on the phone as an offline-first PWA, now with a unit converter and the Bhaskara formula (step by step): its own parser without eval(), 27 color themes and a strict CSP checked by CI.",
+      "description": "An ad-free standard and scientific calculator that installs on the phone as an offline-first PWA, now a full toolbox (v1.6): programmer mode, function graphing, date calculation, a currency converter (160+ currencies) and a Windows-style unit converter (13 quantities, 160 units), plus the Bhaskara formula — its own parser without eval(), 27 color themes and a strict CSP checked by CI.",
       "link": "https://github.com/gerivanc/CalcDirect",
       "icon": "🧮"
     }
