@@ -36,7 +36,7 @@ Here you'll find projects that blend innovation with purpose, always focused on 
 |:--:|---|---|---|---|---|
 | 📅 | **[Salve aí na sua Agenda](#salveai)** | From a spoken “marca aí” to Google Calendar in seconds, on a live wall-calendar sheet. | JavaScript · PWA · 🇧🇷 PT-BR | [Live](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
 | 💬 | **[ZapDirect](#zapdirect)** | From a phone number to a WhatsApp chat — without saving the contact. | JavaScript · PWA | [Live](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
-| 🧮 | **[CalcDirect](#calcdirect)** 🆕 | The phone calculator with zero ads — standard, scientific, unit converter and Bhaskara, even offline. | JavaScript · PWA | [Live](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
+| 🧮 | **[CalcDirect](#calcdirect)** 🆕 | The phone calculator with zero ads — standard, scientific, programmer, graphing, dates, currency and 13 unit converters, even offline. | JavaScript · PWA | [Live](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
 | 🛰️ | **[DOMAIN X-RAY · url-status](#domain-xray)** | A personal satellite that X-rays any domain and grades its security from A+ to F. | JavaScript · GitHub Actions | [Live](https://url-status.gerivan.me/) | [Repo](https://github.com/gerivanc/url-status) |
 | 🔐 | **[MTA-STS · gerivan.me](#mta-sts)** | The invisible gatekeeper that forces every email to @gerivan.me through an encrypted tunnel. | RFC 8461 · RFC 8460 | [Live](https://mta-sts.gerivan.me/) | [Repo](https://github.com/gerivanc/mta-sts.gerivan.me) |
 | 👁️ | **[TXT.MAG](#txt-mag)** | The X-ray for invisible text: reveals hidden prompts, Trojan Source and homoglyphs — and signs your texts invisibly. | Python · JavaScript · PWA | [Live](https://txt-mag.gerivan.me/) | [Repo](https://github.com/gerivanc/TXT.MAG) |
@@ -110,30 +110,35 @@ A loose phone number — from an ad, a neighbor's recommendation, a client's e-m
 
 <a id="calcdirect"></a>
 
-#### 🧮 CalcDirect &nbsp;![🆕 NEW](https://img.shields.io/badge/NEW-Dec%202026-6FDC74?style=flat-square&labelColor=E3242B)
+#### 🧮 CalcDirect &nbsp;![🆕 UPDATED](https://img.shields.io/badge/UPDATED-v1.6%20·%20Dec%202026-6FDC74?style=flat-square&labelColor=E3242B)
 
-> *The phone calculator without ads. Standard and scientific, plus a unit converter and the quadratic formula (Bhaskara) — full screen, it works even in airplane mode, with 27 color themes.*
+> *The phone calculator without ads. Standard and scientific, plus programmer mode, function graphing, date calculation, currency and unit converters and the Bhaskara formula — full screen, it works even in airplane mode, with 27 color themes.*
 
 You are at the supermarket, want to add up the cart or check a discount, open the phone calculator — and an ad pops up. **CalcDirect** is a free **standard and scientific** calculator that runs in the browser and installs on the phone like an app: it opens full screen straight to the keypad, keeps working with no signal after the first visit, asks for no permission at all and shows **no ads, ever**.
 
-From the side menu (☰) it also opens a **unit-of-measure converter** and a **quadratic-equation solver (Bhaskara formula)**, both with the step-by-step working, made for students and for anyone who needs to check an answer.
+From the side menu (☰) it becomes a full toolbox: a **programmer calculator**, **function graphing**, **date calculation**, a **currency converter** with more than 160 currencies, a **unit converter in the style of the Windows calculator** (13 quantities, 160 units) and the **Bhaskara formula** step by step — made for students, programmers and anyone who needs to check an answer.
 
 **How it works:** `🧮 Type the expression` → `👁️ Live preview` → `🧠 Own parser (no eval)` → `✅ Result` → `🕘 History · Ans`
 
 **Highlights:**
 - ➗ **A standard keypad done right**: smart percentage (`200 + 10%` = `220`; `200 × 10%` = `20`), smart parentheses, a `00` key and the Brazilian decimal comma with thousands separator (`1.250,75`).
 - 📐 **Scientific mode**: `sin`, `cos`, `tan` and their inverses in DEG or RAD, `ln`, `log`, `√`, `xʸ`, `n!`, `π`, `e`, EXP, Ans and implicit multiplication (`2π`, `3(4+1)`).
-- 🧠 **Its own recursive-descent parser, no `eval()`**: nothing you type runs as code, and results show up to 12 significant digits, so `0.1 + 0.2` is simply `0.3`.
-- 📏 **Units of measure**: 8 quantities (mass, volume, pressure, temperature, length, heat energy, time and mole) with instant conversion, the **rule of three step by step**, the value in every unit and worked examples (`2.5 kg` = `2,500 g`; `2 atm` = `202.65 kPa`).
+- 💻 **Programmer**: **HEX, DEC, OCT and BIN** side by side, **QWORD, DWORD, WORD and BYTE** (64 to 8 bits, two's complement), `AND`, `OR`, `XOR`, `NAND`, `NOR`, `NOT`, arithmetic and logical shifts, rotation and a **bit keypad** to flip each bit — on BigInt, without `eval()`.
+- 📈 **Function graphing**: up to **8 colored functions** (`x² − 4`, `2sin(x)`, `|x| − 3`…) with drag, pinch and zoom, point-by-point values, **roots** and the y-intercept, radians or degrees, and **save as image**.
+- 📅 **Date calculation**: the difference between two dates in years, months and days, total days and weeks and **business days with Brazil's national holidays**; add or subtract years, months and days.
+- 💱 **Currency**: **more than 160 currencies** with the day's reference rate, both fields editable and **offline use with the last rate**. GitHub Actions downloads the rates once a day and publishes them on the site itself, so **your device never talks to the rates service** and the strict CSP stays intact.
+- 📏 **Unit converter, Windows-calculator style**: **13 quantities and 160 units** (mass, volume, pressure, temperature, length, heat energy, time, mole, area, speed, power, data and angle), with Brazilian units such as the São Paulo and Goiás *alqueire*, kitchen cups and spoons, BTU/h and kWh; instant conversion, the **rule of three step by step** and the value in every unit (`2.5 kg` = `2,500 g`; `1 kWh` = `3,600 kJ`).
 - 🔢 **Bhaskara formula**: type *a*, *b* and *c* and get Δ, x₁ and x₂ with every step (`x² − 10x + 9 = 0` → Δ = 64, x₁ = 9, x₂ = 1), complex roots when Δ < 0, a parabola graph, vertex, sum and product of the roots, factored form and its own history; a numerically stable formula keeps precision.
-- 📲 **Offline-first installable PWA**: a service-worker cache and version-stamped assets on every deploy (pages never open with an old stylesheet), its own install prompt on Android and a step-by-step guide on iPhone, a 50-item history and 27 light and dark color themes.
-- 🛡️ **Strict CSP without `unsafe-inline`**, no cookies, analytics or third-party scripts — checked by CI on every push, together with automated tests of the math engine, the themes, the unit converter and the Bhaskara formula.
+- 🧠 **Its own recursive-descent parser, no `eval()`**: nothing you type runs as code, and results show up to 12 significant digits, so `0.1 + 0.2` is simply `0.3`.
+- 📲 **Offline-first installable PWA**: a service-worker cache and version-stamped assets on every deploy (pages never open with an old stylesheet), its own install prompt on Android and a step-by-step guide on iPhone, a 50-item history and 27 light and dark color themes (**Mint** by default) in a single card.
+- 🛡️ **Strict CSP without `unsafe-inline`**, no cookies, analytics or third-party scripts — checked by CI on every push, together with automated tests of the math engine, the programmer, the graphing, the dates, the currency, the themes, the unit converter and the Bhaskara formula.
 
 **⌨️ At a glance**
 
 ```text
 200 + 10%  =  220
-2,5 kg  =  2.500 g
+0xFF AND 0x0F  =  15  (1111)
+f(x) = x² − 4  →  roots −2 and 2
 x² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1
 ```
 

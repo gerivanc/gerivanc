@@ -36,7 +36,7 @@ Aqui você encontrará projetos que unem inovação e propósito, sempre com foc
 |:--:|---|---|---|---|---|
 | 📅 | **[Salve aí na sua Agenda](#salveai)** | Do “marca aí” ao Google Agenda em segundos, numa folhinha que mostra o compromisso ao vivo. | JavaScript · PWA · 🇧🇷 PT-BR | [Ao vivo](https://salveai.gerivan.me/) | [Repo](https://github.com/gerivanc/salveai.gerivan.me) |
 | 💬 | **[ZapDirect](#zapdirect)** | Do número ao WhatsApp — sem salvar o contato na agenda. | JavaScript · PWA | [Ao vivo](https://zap.gerivan.me/) | [Repo](https://github.com/gerivanc/ZapDirect) |
-| 🧮 | **[CalcDirect](#calcdirect)** 🆕 | A calculadora do celular sem anúncios — padrão, científica, unidades de medida e Bhaskara, até offline. | JavaScript · PWA | [Ao vivo](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
+| 🧮 | **[CalcDirect](#calcdirect)** 🆕 | A calculadora do celular sem anúncios — padrão, científica, programador, gráficos, datas, moedas e 13 conversores, até offline. | JavaScript · PWA | [Ao vivo](https://calc.gerivan.me/) | [Repo](https://github.com/gerivanc/CalcDirect) |
 | 🛰️ | **[DOMAIN X-RAY · url-status](#domain-xray)** | Um satélite pessoal que faz o raio-X de qualquer domínio e dá nota de segurança de A+ a F. | JavaScript · GitHub Actions | [Ao vivo](https://url-status.gerivan.me/) | [Repo](https://github.com/gerivanc/url-status) |
 | 🔐 | **[MTA-STS · gerivan.me](#mta-sts)** | O porteiro invisível que obriga todo e-mail para @gerivan.me a viajar num túnel criptografado. | RFC 8461 · RFC 8460 | [Ao vivo](https://mta-sts.gerivan.me/) | [Repo](https://github.com/gerivanc/mta-sts.gerivan.me) |
 | 👁️ | **[TXT.MAG](#txt-mag)** | O Raio-X do texto invisível: revela prompts ocultos, Trojan Source e homóglifos — e assina seus textos de forma invisível. | Python · JavaScript · PWA | [Ao vivo](https://txt-mag.gerivan.me/) | [Repo](https://github.com/gerivanc/TXT.MAG) |
@@ -110,30 +110,35 @@ Um número solto — de um anúncio, da indicação do vizinho, do e-mail de um 
 
 <a id="calcdirect"></a>
 
-#### 🧮 CalcDirect &nbsp;![🆕 NOVO](https://img.shields.io/badge/NOVO-Dez%202026-6FDC74?style=flat-square&labelColor=E3242B)
+#### 🧮 CalcDirect &nbsp;![🆕 ATUALIZADO](https://img.shields.io/badge/ATUALIZADO-v1.6%20·%20Dez%202026-6FDC74?style=flat-square&labelColor=E3242B)
 
-> *A calculadora do celular sem anúncios. Padrão e científica, com conversor de unidades de medida e fórmula de Bhaskara — abre em tela cheia, funciona até no modo avião e vem com 27 temas de cores.*
+> *A calculadora do celular sem anúncios. Padrão e científica, com modo programador, representação gráfica, cálculo de data, conversores de moeda e de unidades e fórmula de Bhaskara — abre em tela cheia, funciona até no modo avião e vem com 27 temas de cores.*
 
 Você está no mercado, quer somar o carrinho ou conferir um desconto, abre a calculadora do celular — e aparece um anúncio. A **CalcDirect** é uma calculadora gratuita, **padrão e científica**, que roda no navegador e se instala no celular como um aplicativo: abre em tela cheia direto no teclado, continua funcionando sem sinal depois da primeira visita, não pede nenhuma permissão e **não mostra anúncio nenhum**.
 
-Pelo menu lateral (☰) ela abre também um **conversor de unidades de medida** e a **fórmula de Bhaskara** para equações do 2º grau, os dois com a conta passo a passo, feitos para estudantes e para quem precisa conferir um resultado.
+Pelo menu lateral (☰) ela vira uma caixa de ferramentas completa: **calculadora de programador**, **representação gráfica** de funções, **cálculo de data**, **conversor de moedas** com mais de 160 moedas, **conversor de unidades no padrão da Calculadora do Windows** (13 grandezas, 160 unidades) e a **fórmula de Bhaskara** passo a passo — feitos para estudantes, programadores e para quem precisa conferir um resultado.
 
 **Como funciona:** `🧮 Digite a conta` → `👁️ Prévia ao vivo` → `🧠 Interpretador próprio (sem eval)` → `✅ Resultado` → `🕘 Histórico · Ans`
 
 **Destaques:**
 - ➗ **Teclado padrão bem resolvido**: porcentagem inteligente (`200 + 10%` = `220`; `200 × 10%` = `20`), parênteses inteligentes, tecla `00` e vírgula decimal com separador de milhar no padrão brasileiro (`1.250,75`).
 - 📐 **Modo científico**: `sin`, `cos`, `tan` e as inversas em DEG ou RAD, `ln`, `log`, `√`, `xʸ`, `n!`, `π`, `e`, EXP, Ans e multiplicação implícita (`2π`, `3(4+1)`).
-- 🧠 **Interpretador descendente recursivo próprio, sem `eval()`**: nada do que você digita roda como código, e o resultado aparece com até 12 algarismos significativos — `0,1 + 0,2` dá simplesmente `0,3`.
-- 📏 **Unidades de medida**: 8 grandezas (massa, volume, pressão, temperatura, comprimento, energia na forma de calor, tempo e mol) com conversão na hora, a **regra de três passo a passo**, o valor em todas as unidades e exemplos resolvidos (`2,5 kg` = `2.500 g`; `2 atm` = `202,65 kPa`).
+- 💻 **Programador**: **HEX, DEC, OCT e BIN** ao mesmo tempo, **QWORD, DWORD, WORD e BYTE** (64 a 8 bits, complemento de dois), `AND`, `OR`, `XOR`, `NAND`, `NOR`, `NOT`, deslocamento aritmético e lógico, rotação e um **teclado de bits** para ligar e desligar cada bit — com BigInt, sem `eval()`.
+- 📈 **Representação gráfica**: até **8 funções coloridas** (`x² − 4`, `2sin(x)`, `|x| − 3`…) com arrastar, pinça e zoom, valores ponto a ponto, **raízes** e corte no eixo y, radianos ou graus e **salvar como imagem**.
+- 📅 **Cálculo de data**: diferença entre duas datas em anos, meses e dias, total de dias e semanas e **dias úteis com os feriados nacionais**; adicionar ou subtrair anos, meses e dias.
+- 💱 **Moeda**: **mais de 160 moedas** com a cotação de referência do dia, os dois valores editáveis e **funcionamento offline com a última cotação**. O GitHub Actions baixa as cotações uma vez por dia e as publica no próprio site: **o seu aparelho nunca fala com o serviço de cotações** e a CSP rígida continua intacta.
+- 📏 **Conversor de unidades no padrão do Windows**: **13 grandezas e 160 unidades** (massa, volume, pressão, temperatura, comprimento, energia na forma de calor, tempo, mol, área, velocidade, potência, dados e ângulo), com unidades do Brasil como o alqueire paulista e goiano, xícaras e colheres, BTU/h e kWh; conversão na hora, a **regra de três passo a passo** e o valor em todas as unidades (`2,5 kg` = `2.500 g`; `1 kWh` = `3,600 kJ`).
 - 🔢 **Fórmula de Bhaskara**: digite *a*, *b* e *c* e veja Δ, x₁ e x₂ com todos os passos (`x² − 10x + 9 = 0` → Δ = 64, x₁ = 9, x₂ = 1), raízes complexas quando Δ < 0, gráfico da parábola, vértice, soma e produto das raízes, forma fatorada e histórico próprio; a forma numericamente estável da fórmula preserva a precisão.
-- 📲 **PWA instalável e offline-first**: cache do service worker e arquivos com a versão no endereço a cada deploy (nenhuma página abre com estilo antigo), convite de instalação próprio no Android e passo a passo no iPhone, histórico das últimas 50 contas e 27 temas de cores claros e escuros.
-- 🛡️ **CSP rígida sem `unsafe-inline`**, sem cookies, analytics ou scripts de terceiros — conferida pelo CI a cada push, junto com os testes automáticos do motor de cálculo, dos temas, do conversor de unidades e da fórmula de Bhaskara.
+- 🧠 **Interpretador descendente recursivo próprio, sem `eval()`**: nada do que você digita roda como código, e o resultado aparece com até 12 algarismos significativos — `0,1 + 0,2` dá simplesmente `0,3`.
+- 📲 **PWA instalável e offline-first**: cache do service worker e arquivos com a versão no endereço a cada deploy (nenhuma página abre com estilo antigo), convite de instalação próprio no Android e passo a passo no iPhone, histórico das últimas 50 contas e 27 temas de cores claros e escuros (**Menta** como padrão) num card só.
+- 🛡️ **CSP rígida sem `unsafe-inline`**, sem cookies, analytics ou scripts de terceiros — conferida pelo CI a cada push, junto com os testes automáticos do motor de cálculo, do programador, dos gráficos, das datas, da moeda, dos temas, do conversor de unidades e da fórmula de Bhaskara.
 
 **⌨️ Num relance**
 
 ```text
 200 + 10%  =  220
-2,5 kg  =  2.500 g
+0xFF AND 0x0F  =  15  (1111)
+f(x) = x² − 4  →  raízes −2 e 2
 x² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1
 ```
 
