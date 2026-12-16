@@ -86,14 +86,14 @@
   /* ---------------------------------------------------------------- boot sequence (once per session) */
   (function boot() {
     var el = $('#boot');
-    if (!el || !moving() || sstore('boot') === '1') return;
+    if (!el || !moving() || sstore('boot') === '1') { R.removeAttribute('data-boot'); return; }
     sstore('boot', '1');
     var lines = json(el, 'data-lines'), log = $('#bootLog'), timers = [], done = false;
     function finish() {
       if (done) return; done = true;
       timers.forEach(clearTimeout);
       el.classList.add('open');
-      setTimeout(function () { el.classList.remove('on'); D.body.classList.add('booted'); }, 900);
+      setTimeout(function () { el.classList.remove('on'); R.removeAttribute('data-boot'); D.body.classList.add('booted'); }, 900);
       D.removeEventListener('keydown', finish, true);
     }
     el.classList.add('on');

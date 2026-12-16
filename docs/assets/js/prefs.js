@@ -11,6 +11,17 @@
   var contrast = g('contrast'); if (contrast !== 'normal' && contrast !== 'high') contrast = mq('(prefers-contrast: more)') ? 'high' : 'normal';
   d.setAttribute('data-theme', theme); d.setAttribute('data-fs', fs); d.setAttribute('data-motion', motion); d.setAttribute('data-contrast', contrast);
   d.className = d.className.replace(/\bno-js\b/, 'js');
+
+  /* boot intro (home page, once per session, animations on): decided HERE, before the first paint, so the page
+     never shows for a split second before the intro covers it. site.js plays it and removes data-boot when done;
+     if site.js never runs (blocked, error) the attribute is dropped at DOMContentLoaded so the page is not hidden. */
+  var boot = motion === 'on'; if (boot) { try { boot = sessionStorage.getItem('gm-boot') !== '1'; } catch (e) {} }
+  if (boot) {
+    d.setAttribute('data-boot', '');
+    document.addEventListener('DOMContentLoaded', function () {
+      var b = document.getElementById('boot'); if (!b || !b.classList.contains('on')) d.removeAttribute('data-boot');
+    });
+  }
   if (theme === 'light') { var tc = document.querySelector('meta[name="theme-color"]'); if (tc) tc.setAttribute('content', '#eef5f8'); }
 
   /* offline cache for the site's own files (installed app keeps opening without internet) — see /sw.js */
