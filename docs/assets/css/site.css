@@ -116,7 +116,8 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -3; pointer-even
 
 /* ---------- boot sequence ---------- */
 #boot { display: none; position: fixed; inset: 0; z-index: 4000; cursor: pointer; }
-.js #boot.on { display: block; }
+/* data-boot is set by prefs.js in <head>, so the intro covers the page from the very first paint (no flash) */
+.js #boot.on, .js[data-boot] #boot { display: block; }
 #boot .door { position: absolute; top: 0; bottom: 0; width: 50.2%; background: #000 linear-gradient(90deg, rgba(62, 230, 255, .05), transparent 30%); transition: transform .85s cubic-bezier(.75, 0, .2, 1); }
 #boot .door.l { left: 0; } #boot .door.r { right: 0; transform-origin: right; background: #000 linear-gradient(270deg, rgba(62, 230, 255, .05), transparent 30%); }
 #boot .seam { position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: var(--c); box-shadow: 0 0 22px 4px rgba(62, 230, 255, .8); transform: scaleY(0); transition: transform .5s ease, opacity .4s; }
