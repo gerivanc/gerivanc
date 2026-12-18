@@ -532,7 +532,7 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -3; pointer-even
 .foot-lang, .foot-legal { display: grid; gap: .45rem; }
 .foot-legal a, .foot-lang a { text-decoration: none; } .foot-legal a:hover, .foot-lang a:hover { text-decoration: underline; }
 .foot-motto { margin-top: 2rem; text-align: center; font: 700 .85rem var(--f-disp); letter-spacing: .15em; text-transform: uppercase; color: var(--c); }
-.foot-grid p + .foot-h { margin-top: 1.4rem; }
+.foot-grid p + .foot-h { margin-top: 1.6rem; } /* 2nd heading in a column (License → Ecosystem), same as STRUCTURA */
 .foot-orbit { margin: 1rem auto 0; max-width: 860px; text-align: center; color: var(--mute); font-size: 1.05rem; line-height: 1.7; text-wrap: balance; }
 .foot-orbit a { font-weight: 700; }
 .foot-copy, .foot-keys { margin-top: .7rem; text-align: center; color: var(--dim); font-size: .95rem; }
