@@ -670,11 +670,12 @@ def render(lang, d):
     <p class="foot-quote">“{E(u['foot_quote'])}”</p>
     <div class="foot-grid">
       <div><h2 class="foot-h">{E(u['lang_h'])}</h2><ul class="foot-lang"><li><span aria-current="page">{'🇺🇸' if lang == 'en' else '🇧🇷'} {E(u['lang_cur'])}</span></li><li><a href="{alt_href}" hreflang="{u['alt_lang']}">{'🇧🇷' if lang == 'en' else '🇺🇸'} {E(u['lang_alt'])}</a></li></ul></div>
-      <div><h2 class="foot-h">{E(u['license_h'])}</h2><p>{u['license_p']}</p></div>
+      <div><h2 class="foot-h">{E(u['license_h'])}</h2><p>{u['license_p']}</p><h2 class="foot-h">{E(u['ecosystem_h'])}</h2><p>{u['ecosystem_p']}</p></div>
       <nav aria-label="Legal"><ul class="foot-legal">{legal}</ul></nav>
     </div>
     <p class="foot-motto">{E(u['foot_motto'])}</p>
-    <p class="foot-copy">© 2025–<span id="year">2027</span> {E(u['copyright'])}</p>
+    <p class="foot-orbit">🛰️ {u['foot_orbit']}</p>
+    <p class="foot-copy">© <span id="year">2026</span> {E(u['copyright'])}</p>
     <p class="foot-keys">{u['keys']}</p>
   </div>
   <a class="totop" href="#top" aria-label="{E(u['top'])}">︿</a>

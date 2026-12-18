@@ -378,8 +378,11 @@
     "copied": "Copied!",
     "foot_quote": "It's not about how many lines you write. It's about the impact they make when executed.",
     "foot_motto": "Code with purpose. Build with passion. Share with the world.",
+    "foot_orbit": "This project <a href=\"https://gerivan.me/\">gerivan.me</a> · <a href=\"https://github.com/gerivanc\">@gerivanc</a> is a Satellite of the Ecosystem in Orbit <a href=\"https://structura01.github.io/structura/index.html\">STRUCTURA</a> · <a href=\"https://github.com/structura01\">@structura01</a> · Site: <a href=\"https://structura01.github.io/structura/index.html\">structura01.github.io/structura</a>",
     "license_h": "License",
     "license_p": "This repository is licensed under the <a href=\"https://github.com/gerivanc/gerivanc/blob/main/LICENSE.md\">MIT License</a>.",
+    "ecosystem_h": "Ecosystem",
+    "ecosystem_p": "<a href=\"https://gerivan.me/\">gerivan.me</a> · <a href=\"https://github.com/gerivanc\">@gerivanc</a> · <a href=\"https://github.com/structura01\">@structura01</a> · <a href=\"https://structura01.github.io/structura/index.html\">STRUCTURA</a>",
     "lang_h": "Language Support",
     "lang_cur": "English — you are here!",
     "lang_alt": "Versão em Português",
@@ -401,7 +404,7 @@
         "🟢 Site Status ↗"
       ]
     ],
-    "copyright": "Gerivan Costa dos Santos · All rights reserved",
+    "copyright": "STRUCTURA · GERIVAN COSTA DOS SANTOS · All rights reserved",
     "keys": "<kbd>T</kbd> theme · <kbd>L</kbd> language · <kbd>A</kbd> display options · <kbd>Home</kbd> top",
     "nojs": "This page works without JavaScript; the live visuals need it.",
     "gen_btn": "Generate",
