@@ -675,7 +675,7 @@ def render(lang, d):
     </div>
     <p class="foot-motto">{E(u['foot_motto'])}</p>
     <p class="foot-orbit">🛰️ {u['foot_orbit']}</p>
-    <p class="foot-copy">© <span id="year">2026</span> {E(u['copyright'])}</p>
+    <p class="foot-copy">© {E(u['copyright'])}</p>
     <p class="foot-keys">{u['keys']}</p>
   </div>
   <a class="totop" href="#top" aria-label="{E(u['top'])}">︿</a>
