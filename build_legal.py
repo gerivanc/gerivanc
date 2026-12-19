@@ -204,7 +204,7 @@ def render(page):
       <div class="lg-foot-btns"><a class="btn" id="lgHome2" href="/" data-href-en="/" data-href-pt="/index-pt.html">← {bi({"en": ui_en["home"], "pt": ui_pt["home"]})}</a></div>
     </div>
     <p class="foot-orbit">🛰️ {bi(orbit)}</p>
-    <p class="foot-copy">© 2026 STRUCTURA · GERIVAN COSTA DOS SANTOS · {bi({"en": ui_en["rights"], "pt": ui_pt["rights"]})}</p>
+    <p class="foot-copy">© 2022-2027 STRUCTURA · GERIVAN COSTA DOS SANTOS · {bi({"en": ui_en["rights"].upper(), "pt": ui_pt["rights"].upper()})}</p>
   </div>
   <a class="totop" href="#main" aria-label="{E(ui_en["top"])}">︿</a>
 </footer>

@@ -468,4 +468,4 @@ Este repositório está licenciado sob a [Licença MIT](https://github.com/geriv
 > _“Não é sobre quantas linhas você escreve. É sobre o impacto que elas causam quando são executadas.”_
 
 ---
-#### Copyright © 2025-2026 Gerivan Costa dos Santos
+#### © 2022-2027 STRUCTURA · GERIVAN COSTA DOS SANTOS · TODOS OS DIREITOS RESERVADOS
