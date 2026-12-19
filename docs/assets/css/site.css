@@ -535,6 +535,7 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -3; pointer-even
 .foot-grid p + .foot-h { margin-top: 1.6rem; } /* 2nd heading in a column (License → Ecosystem), same as STRUCTURA */
 .foot-orbit { margin: 1rem auto 0; max-width: 860px; text-align: center; color: var(--mute); font-size: 1.05rem; line-height: 1.7; text-wrap: balance; }
 .foot-orbit a { font-weight: 700; }
+.foot-grid + .foot-orbit { margin-top: 2rem; } /* no motto line (regular edition) */
 .foot-copy, .foot-keys { margin-top: .7rem; text-align: center; color: var(--dim); font-size: .95rem; }
 .totop { position: fixed; right: 18px; bottom: 18px; z-index: 900; width: 50px; height: 50px; display: grid; place-items: center; color: #001218; background: var(--c); text-decoration: none; font-size: 1.2rem; clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px)); opacity: 0; transform: translateY(20px); pointer-events: none; transition: opacity .3s, transform .3s; }
 .totop.show { opacity: 1; transform: none; pointer-events: auto; }

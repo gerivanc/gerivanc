@@ -673,8 +673,7 @@ def render(lang, d):
       <div><h2 class="foot-h">{E(u['license_h'])}</h2><p>{u['license_p']}</p><h2 class="foot-h">{E(u['ecosystem_h'])}</h2><p>{u['ecosystem_p']}</p></div>
       <nav aria-label="Legal"><ul class="foot-legal">{legal}</ul></nav>
     </div>
-    <p class="foot-motto">{E(u['foot_motto'])}</p>
-    <p class="foot-orbit">🛰️ {u['foot_orbit']}</p>
+    {f'<p class="foot-motto">{E(u["foot_motto"])}</p>' + chr(10) + '    ' if u.get('foot_motto') else ''}<p class="foot-orbit">🛰️ {u['foot_orbit']}</p>
     <p class="foot-copy">© <span id="year">2026</span> {E(u['copyright'])}</p>
     <p class="foot-keys">{u['keys']}</p>
   </div>
