@@ -35,6 +35,12 @@ BRAND_SVG = ('<svg viewBox="0 0 512 512" aria-hidden="true"><path class="b-f" d=
              '<path class="b-g" d="M352 172L324 144H188L144 188V324L188 368H324L368 324V262H262"/></svg>')
 
 
+def site_ui(lang):
+    """UI strings of the main site (content/<lang>.json), so shared footer text has one source."""
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "content", f"{lang}.json"), encoding="utf-8") as f:
+        return json.load(f)["ui"]
+
+
 def bi(d):
     """Inline bilingual label: shows the span of the active language."""
     return f'<span class="l-en">{d["en"]}</span><span class="l-pt" lang="pt-BR">{d["pt"]}</span>'
@@ -124,6 +130,7 @@ def lang_switch(cls):
 
 def render(page):
     ui_en, ui_pt = L.UI["en"], L.UI["pt"]
+    orbit = {lg: site_ui(lg)["foot_orbit"] for lg in LANGS}  # same STRUCTURA orbit line as the main footer
     t = {lg: f'{page["title"][lg]} · gerivan.me' for lg in LANGS}
     nav = "".join(
         f'<li><a class="lg-doclink" href="/{p["file"]}"{" aria-current=page" if p["id"] == page["id"] else ""}>'
@@ -196,7 +203,8 @@ def render(page):
       <div><h2 class="foot-h">{bi({"en": ui_en["related"], "pt": ui_pt["related"]})}</h2><ul class="lg-related">{related}</ul></div>
       <div class="lg-foot-btns"><a class="btn" id="lgHome2" href="/" data-href-en="/" data-href-pt="/index-pt.html">← {bi({"en": ui_en["home"], "pt": ui_pt["home"]})}</a></div>
     </div>
-    <p class="foot-copy">© 2025–2026 Gerivan Costa dos Santos · {bi({"en": ui_en["rights"], "pt": ui_pt["rights"]})}</p>
+    <p class="foot-orbit">🛰️ {bi(orbit)}</p>
+    <p class="foot-copy">© 2022-2027 STRUCTURA · GERIVAN COSTA DOS SANTOS · {bi({"en": ui_en["rights"].upper(), "pt": ui_pt["rights"].upper()})}</p>
   </div>
   <a class="totop" href="#main" aria-label="{E(ui_en["top"])}">︿</a>
 </footer>

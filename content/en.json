@@ -244,6 +244,8 @@
     "axon_tag": "Axon Connect",
     "axon_echo": "NEURAL",
     "axon_h": "Brain Wave Connect",
+    "axon_p": "A purely visual interface experiment: nothing is measured, collected or sent. Want to watch a real neural network learn instead?",
+    "axon_cta": "🧠 Open Transformers & Cyber Neural Network",
     "axon_init": "INITIALIZING NEURAL LINK",
     "axon_words": [
       "SECURITY",
@@ -319,6 +321,7 @@
       "On GitHub since"
     ],
     "stats_live_note": "Live from the GitHub API · refreshed every 6 hours",
+    "stats_repos_note": "Why 12 public repos for 11 projects? Each project in orbit has its own public repository, and the 12th is the repository of this site, gerivanc/gerivanc. Transformers & Cyber Neural Network are two visualizers inside one project.",
     "stats_offline": "GitHub API unavailable right now — open the profile for live numbers.",
     "graph_alt": [
       "GitHub contribution activity graph for gerivanc",
@@ -378,8 +381,11 @@
     "copied": "Copied!",
     "foot_quote": "It's not about how many lines you write. It's about the impact they make when executed.",
     "foot_motto": "Code with purpose. Build with passion. Share with the world.",
+    "foot_orbit": "This project <a href=\"https://gerivan.me/\">gerivan.me</a> · <a href=\"https://github.com/gerivanc\">@gerivanc</a> is the Core of the Ecosystem · <a href=\"https://structura01.github.io/structura/index.html\">STRUCTURA</a> · <a href=\"https://github.com/structura01\">@structura01</a> is its Satellite in orbit · Site: <a href=\"https://structura01.github.io/structura/index.html\">structura01.github.io/structura</a>",
     "license_h": "License",
     "license_p": "This repository is licensed under the <a href=\"https://github.com/gerivanc/gerivanc/blob/main/LICENSE.md\">MIT License</a>.",
+    "ecosystem_h": "Ecosystem",
+    "ecosystem_p": "<a href=\"https://gerivan.me/\">gerivan.me</a> · <a href=\"https://github.com/gerivanc\">@gerivanc</a> · <a href=\"https://github.com/structura01\">@structura01</a> · <a href=\"https://structura01.github.io/structura/index.html\">STRUCTURA</a>",
     "lang_h": "Language Support",
     "lang_cur": "English — you are here!",
     "lang_alt": "Versão em Português",
@@ -401,7 +407,7 @@
         "🟢 Site Status ↗"
       ]
     ],
-    "copyright": "Gerivan Costa dos Santos · All rights reserved",
+    "copyright": "2022-2027 STRUCTURA · GERIVAN COSTA DOS SANTOS · ALL RIGHTS RESERVED",
     "keys": "<kbd>T</kbd> theme · <kbd>L</kbd> language · <kbd>A</kbd> display options · <kbd>Home</kbd> top",
     "nojs": "This page works without JavaScript; the live visuals need it.",
     "gen_btn": "Generate",
