@@ -597,7 +597,7 @@ def render(lang, d):
 
 <section class="sec reveal" id="axon" aria-labelledby="axon-title">
   <div class="wrap">
-    {section_head(u, 'axon', E(u['axon_h']))}
+    {section_head(u, 'axon', E(u['axon_h']), '<p class="sec-intro">' + E(u['axon_p']) + ' <a href="#neural-network">' + E(u['axon_cta']) + ' <span aria-hidden="true">→</span></a></p>')}
     <div class="axon frame" data-holo='{E(json.dumps(u["axon_holo"], ensure_ascii=False))}' data-idle="{E(u['axon_idle'])}" data-scr="{E(u['axon_scrambled'])}" data-rst="{E(u['axon_reset'])}">
       <div class="ax-screen"><canvas id="axCv" width="900" height="260" aria-hidden="true"></canvas>
         <p class="ax-init">{E(u['axon_init'])}</p><div class="ax-words">{axw}</div><p class="ax-holo" id="axHolo" role="status">{E(u['axon_idle'])}</p></div>
@@ -634,6 +634,7 @@ def render(lang, d):
       <li class="frame"><b data-gh="since">{SNAP['since']}</b><span>{E(u['stats_live'][3])}</span></li>
     </ul>
     <p class="note dim gh-note" id="ghNote">{E(u['stats_live_note'])}</p>
+    <p class="note dim">{E(u['stats_repos_note'])}</p>
     <div class="graphs">
       <figure class="frame g-wide"><img src="https://github-readme-activity-graph.vercel.app/graph?username=gerivanc&amp;theme=react-dark&amp;bg_color=00000000&amp;color=5ce1ff&amp;line=3ee6ff&amp;point=ff2bd6&amp;area=true&amp;area_color=3ee6ff&amp;hide_border=true" alt="{E(u['graph_alt'][0])}" loading="lazy" decoding="async" width="1100" height="300"></figure>
       <figure class="frame"><img src="https://streak-stats.demolab.com/?user=gerivanc&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=3EE6FF&amp;fire=FF2BD6&amp;currStreakLabel=3EE6FF" alt="{E(u['graph_alt'][1])}" loading="lazy" decoding="async" width="495" height="195"></figure>
