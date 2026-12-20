@@ -168,7 +168,31 @@
     }, { rootMargin: '120px' }).observe(fr);
   }
 
+  /* ---------------------------------------------------------------- placement by date (visitor's local date)
+     Dec 1–25: first block after the hero. Dec 26 – Jan 1: moves below the projects, so the tools come first.
+     From Jan 2 (only if this edition is still online): the module leaves the page. */
+  function place() {
+    if (!sec) return;
+    var now = new Date(), m = now.getMonth(), d = now.getDate();
+    if (m === 11 && d <= 25) return;
+    var cue = D.querySelector('a.cue[href="#xmas"]');
+    if (cue) cue.setAttribute('href', '#welcome');
+    var railLi = D.querySelector('.rail a[data-sec="xmas"]');
+    railLi = railLi && railLi.parentNode;
+    if ((m === 11 && d >= 26) || (m === 0 && d === 1)) {
+      var proj = D.getElementById('projects');
+      if (proj && proj.parentNode) proj.parentNode.insertBefore(sec, proj.nextSibling);
+      var railProj = D.querySelector('.rail a[data-sec="projects"]');
+      if (railLi && railProj) railProj.parentNode.parentNode.insertBefore(railLi, railProj.parentNode.nextSibling);
+      return;
+    }
+    sec.hidden = true;
+    if (railLi) railLi.hidden = true;
+    Array.prototype.forEach.call(D.querySelectorAll('a[href="#xmas"]'), function (a) { if (a.parentNode && a.parentNode.tagName === 'LI') a.parentNode.hidden = true; });
+  }
+
   function init() {
+    place();
     start(); garland();
     if (X && sec) { tick(); gifts(); }
     matrixVisibility();

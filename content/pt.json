@@ -244,6 +244,8 @@
     "axon_tag": "Axon Connect",
     "axon_echo": "NEURAL",
     "axon_h": "Conexão de Ondas Cerebrais",
+    "axon_p": "Um experimento de interface puramente visual: nada é medido, coletado ou enviado. Quer ver uma rede neural de verdade aprendendo?",
+    "axon_cta": "🧠 Abrir Transformers & Cyber Neural Network",
     "axon_init": "INICIALIZANDO A CONEXÃO NEURAL",
     "axon_words": [
       "SEGURANÇA",
@@ -319,6 +321,7 @@
       "No GitHub desde"
     ],
     "stats_live_note": "Ao vivo pela API do GitHub · atualizado a cada 6 horas",
+    "stats_repos_note": "Por que 12 repositórios públicos para 11 projetos? Cada projeto em órbita tem o seu próprio repositório público, e o 12º é o repositório deste site, gerivanc/gerivanc. Transformers & Cyber Neural Network são dois visualizadores dentro de um único projeto.",
     "stats_offline": "API do GitHub indisponível agora — abra o perfil para ver os números ao vivo.",
     "graph_alt": [
       "Gráfico de atividade de contribuições de gerivanc no GitHub",
@@ -378,7 +381,7 @@
     "copied": "Copiado!",
     "foot_quote": "Não é sobre quantas linhas você escreve. É sobre o impacto que elas fazem quando executadas.",
     "foot_motto": "Código com propósito. Construído com paixão. Compartilhado com o mundo.",
-    "foot_orbit": "Este projeto <a href=\"https://gerivan.me/\">gerivan.me</a> · <a href=\"https://github.com/gerivanc\">@gerivanc</a> é um Satélite do Ecossistema em Órbita <a href=\"https://structura01.github.io/structura/index.html\">STRUCTURA</a> · <a href=\"https://github.com/structura01\">@structura01</a> · Site: <a href=\"https://structura01.github.io/structura/index.html\">structura01.github.io/structura</a>",
+    "foot_orbit": "Este projeto <a href=\"https://gerivan.me/\">gerivan.me</a> · <a href=\"https://github.com/gerivanc\">@gerivanc</a> é o Núcleo do Ecossistema · <a href=\"https://structura01.github.io/structura/index.html\">STRUCTURA</a> · <a href=\"https://github.com/structura01\">@structura01</a> é o seu Satélite em órbita · Site: <a href=\"https://structura01.github.io/structura/index.html\">structura01.github.io/structura</a>",
     "license_h": "Licença",
     "license_p": "Este repositório está licenciado sob a <a href=\"https://github.com/gerivanc/gerivanc/blob/main/LICENSE.md\">Licença MIT</a>.",
     "ecosystem_h": "Ecossistema",
