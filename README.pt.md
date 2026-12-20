@@ -216,7 +216,7 @@ version: STSv1 · mode: testing · mx: mail.protonmail.ch · mx: mailsec.protonm
 
 > *O Raio-X do texto invisível: revela, limpa e assina o que seus olhos não veem — 100% no navegador ou no terminal.*
 
-Duas frases parecem idênticas, mas uma delas esconde uma ordem para assistentes de IA, uma letra cirílica disfarçada e dezenas de caracteres de largura zero. O **TXT.MAG** acende tudo o que é invisível — **caracteres de largura zero, controles bidi (Trojan Source · CVE-2021-42574), Unicode Tags (ASCII smuggling / prompt injection oculto), seletores de variação e homóglifos** —, decodifica as mensagens escondidas, saneia o texto e permite assinar seus próprios documentos com uma marca invisível que só a sua senha valida. Um satélite do ecossistema [STRUCTURA](https://structura01.github.io/structura/).
+Duas frases parecem idênticas, mas uma delas esconde uma ordem para assistentes de IA, uma letra cirílica disfarçada e dezenas de caracteres de largura zero. O **TXT.MAG** acende tudo o que é invisível — **caracteres de largura zero, controles bidi (Trojan Source · CVE-2021-42574), Unicode Tags (ASCII smuggling / prompt injection oculto), seletores de variação e homóglifos** —, decodifica as mensagens escondidas, saneia o texto e permite assinar seus próprios documentos com uma marca invisível que só a sua senha valida. Parte do ecossistema cujo Núcleo é [@gerivanc](https://github.com/gerivanc), com a [STRUCTURA](https://structura01.github.io/structura/) como seu satélite em órbita.
 
 **Como funciona:** `📋 Cole o texto` → `👁️ Modo Raio-X` → `🧹 Sanear` → `✒️ Assinatura invisível` → `🛰️ Verificar procedência`
 

@@ -216,7 +216,7 @@ version: STSv1 · mode: testing · mx: mail.protonmail.ch · mx: mailsec.protonm
 
 > *The X-ray for invisible text: reveals, cleans and signs what your eyes can't see — 100% in the browser or the terminal.*
 
-Two sentences look identical, but one of them hides an order for AI assistants, a Cyrillic look-alike letter and dozens of zero-width characters. **TXT.MAG** lights up everything that is invisible — **zero-width characters, bidi controls (Trojan Source · CVE-2021-42574), Unicode Tags (ASCII smuggling / hidden prompt injection), variation selectors and homoglyphs** — decodes the hidden messages, sanitizes the text and lets you sign your own documents with an invisible mark that only your passphrase can validate. A satellite of the [STRUCTURA](https://structura01.github.io/structura/) ecosystem.
+Two sentences look identical, but one of them hides an order for AI assistants, a Cyrillic look-alike letter and dozens of zero-width characters. **TXT.MAG** lights up everything that is invisible — **zero-width characters, bidi controls (Trojan Source · CVE-2021-42574), Unicode Tags (ASCII smuggling / hidden prompt injection), variation selectors and homoglyphs** — decodes the hidden messages, sanitizes the text and lets you sign your own documents with an invisible mark that only your passphrase can validate. Part of the ecosystem whose Core is [@gerivanc](https://github.com/gerivanc), with [STRUCTURA](https://structura01.github.io/structura/) as its satellite in orbit.
 
 **How it works:** `📋 Paste the text` → `👁️ X-ray mode` → `🧹 Sanitize` → `✒️ Invisible signature` → `🛰️ Verify provenance`
 
