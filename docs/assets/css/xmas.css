@@ -11,6 +11,45 @@
 #snow { position: fixed; inset: 0; z-index: 2400; width: 100%; height: 100%; pointer-events: none; }
 @media print { #snow, .garland { display: none !important; } }
 
+/* ---------- Santa's sleigh: crosses the boot screen once, then the usual intro plays ----------
+   #boot.fly = sleigh on stage (class is in the page; site.js drops it after the flight). Never shown when
+   animations are off, because the whole intro is skipped then. */
+.sleigh { display: none; }
+#boot.fly .sleigh { display: block; position: absolute; left: 0; top: 50%; width: clamp(300px, 46vw, 720px); margin-top: calc(clamp(300px, 46vw, 720px) * -.17); transform: translateX(-110%); will-change: transform; }
+#boot.on.fly .sleigh { animation: slFly 2.55s linear both; }
+#boot.fly:not(.open) .boot-in { visibility: hidden; }
+#boot.fly .boot-g path { animation: none; }   /* the G starts drawing only after the flight */
+#boot.fly.open .sleigh { opacity: 0; transition: opacity .3s; }
+.sleigh svg { display: block; width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 0 10px rgba(255, 207, 58, .45)); }
+@keyframes slFly { 0% { transform: translate(-110%, 34%) rotate(-7deg); } 50% { transform: translate(calc(50vw - 50%), -8%) rotate(-1deg); } 100% { transform: translate(calc(100vw + 12%), -62%) rotate(-9deg); } }
+.sl-fur { fill: #a8683c; } .sl-tail { fill: #f3e3d0; }
+.sl-horn { fill: none; stroke: #f0d9a8; stroke-width: 3; stroke-linecap: round; }
+.sl-leg path { fill: none; stroke: #8a522d; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.sl-belt { fill: none; stroke: #ff3b5c; stroke-width: 4; }
+.sl-nose { fill: #ff3b5c; filter: drop-shadow(0 0 6px #ff3b5c); }
+.sl-rein { fill: none; stroke: #ffcf3a; stroke-width: 2.5; }
+.sl-sack { fill: #1c8f58; stroke: #2bff9a; stroke-width: 2; }
+.sl-gift { fill: #3ee6ff; stroke: #fff; stroke-width: 3; }
+.sl-coat { fill: #e0213f; } .sl-coat.arm { stroke: #e0213f; stroke-width: 13; stroke-linecap: round; }
+.sl-body { fill: #c8102e; stroke: #ffcf3a; stroke-width: 4; stroke-linejoin: round; }
+.sl-trim { fill: none; stroke: #ffcf3a; stroke-width: 3; }
+.sl-run { fill: none; stroke: #ffcf3a; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.sl-deer { animation: slHop .5s ease-in-out infinite alternate; } .sl-deer.d2 { animation-delay: -.17s; } .sl-deer.d3 { animation-delay: -.34s; }
+.sl-leg { transform-box: fill-box; transform-origin: 50% 0; animation: slLeg .25s ease-in-out infinite alternate; } .sl-leg.b { animation-direction: alternate-reverse; }
+@keyframes slHop { from { transform: translateY(3px); } to { transform: translateY(-5px); } }
+@keyframes slLeg { from { transform: rotate(-16deg); } to { transform: rotate(16deg); } }
+/* gold dust left behind */
+.sleigh i { position: absolute; right: 98%; top: 72%; width: 7px; height: 7px; border-radius: 50%; background: #ffcf3a; box-shadow: 0 0 10px 2px rgba(255, 207, 58, .8); animation: slDust .6s ease-out infinite alternate; }
+.sleigh i:nth-of-type(1) { right: 98%; top: 72%; width: 7px; height: 7px; animation-delay: -0.13s; }
+.sleigh i:nth-of-type(2) { right: 103%; top: 60%; width: 4px; height: 4px; animation-delay: -0.26s; }
+.sleigh i:nth-of-type(3) { right: 108%; top: 80%; width: 6px; height: 6px; animation-delay: -0.39s; }
+.sleigh i:nth-of-type(4) { right: 114%; top: 68%; width: 5px; height: 5px; animation-delay: -0.52s; }
+.sleigh i:nth-of-type(5) { right: 120%; top: 86%; width: 4px; height: 4px; animation-delay: -0.65s; }
+.sleigh i:nth-of-type(6) { right: 126%; top: 74%; width: 6px; height: 6px; animation-delay: -0.78s; }
+.sleigh i:nth-of-type(7) { right: 134%; top: 64%; width: 3px; height: 3px; animation-delay: -0.91s; }
+.sleigh i:nth-of-type(8) { right: 142%; top: 82%; width: 4px; height: 4px; animation-delay: -1.04s; }
+@keyframes slDust { from { opacity: .25; transform: scale(.6); } to { opacity: 1; transform: scale(1.25); } }
+
 /* ---------- Santa hat on the G logo ---------- */
 [data-season="xmas"] .brand { position: relative; }
 [data-season="xmas"] .brand::before { content: ""; position: absolute; left: 13px; top: -9px; width: 22px; height: 16px; background: linear-gradient(160deg, #ff5a75, #c8102e); clip-path: polygon(0 100%, 100% 100%, 78% 0); transform: rotate(-16deg); filter: drop-shadow(0 0 6px rgba(255, 59, 92, .6)); }
