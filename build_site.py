@@ -737,6 +737,36 @@ def xmas_section(u, x):
 </section>"""
 
 
+# Santa's sleigh: crosses the dark screen once, before the usual boot intro (site.js waits for it; see SLEIGH there).
+# Only in the Christmas pages. Presentation attributes and CSS classes only (strict CSP, no inline style).
+def _deer(x, y, cls, lead=False):
+    nose = '<circle class="sl-nose" cx="101" cy="31" r="5"/>' if lead else '<circle cx="100" cy="31" r="2.6" fill="#3a2115"/>'
+    return f"""<g transform="translate({x} {y})"><g class="sl-deer {cls}">
+      <g class="sl-leg a"><path d="M30 66L20 84L8 92"/></g><g class="sl-leg b"><path d="M36 66L36 86L26 98"/></g>
+      <g class="sl-leg b"><path d="M66 64L80 78L94 78"/></g><g class="sl-leg a"><path d="M62 66L70 86L84 92"/></g>
+      <path class="sl-fur" d="M22 50C24 42 40 42 54 43C64 43 68 36 74 25C77 19 84 18 89 21L101 28C105 31 102 36 97 36L87 36C84 48 78 62 68 67C54 71 36 72 27 66C21 62 20 56 22 50Z"/>
+      <path class="sl-tail" d="M23 50L12 43L20 57Z"/><path class="sl-fur" d="M77 22L67 16L74 27Z"/>
+      <path class="sl-horn" d="M81 20C80 10 74 6 66 3M79 11L85 2M73 6L74 -3M84 20C88 12 94 9 99 3M89 12L87 3"/>
+      <path class="sl-belt" d="M71 34L83 44M50 43L52 69"/><circle cx="87" cy="26" r="2" fill="#1a0f0a"/>{nose}</g></g>"""
+
+
+SLEIGH = f"""<div class="sleigh"><svg viewBox="-10 -14 640 214">
+    <path class="sl-rein" d="M158 92C230 62 260 98 300 88S390 70 430 72S520 52 566 54"/>
+    {_deer(230, 48, "d1")}{_deer(360, 32, "d2")}{_deer(490, 14, "d3", True)}
+    <path class="sl-sack" d="M34 96C14 70 26 44 50 40L46 30L66 30L62 40C88 46 96 74 82 100Z"/>
+    <path class="sl-gift" d="M70 52H92V76H70ZM81 52V76M70 63H92"/>
+    <path class="sl-coat" d="M96 116C94 84 104 66 122 66C142 66 150 86 148 116Z"/><path class="sl-coat arm" d="M124 80L160 90"/><circle cx="162" cy="91" r="6" fill="#fff"/>
+    <path d="M96 106H149V113H96Z" fill="#1a1a1a"/><path d="M119 105H130V114H119Z" fill="#ffcf3a"/>
+    <circle cx="125" cy="52" r="14" fill="#ffd9bd"/><path d="M112 54C110 76 122 82 130 80C142 77 143 64 139 56C132 62 120 60 112 54Z" fill="#fff"/>
+    <circle cx="131" cy="49" r="1.9" fill="#1a0f0a"/><circle cx="139" cy="53" r="3" fill="#ff9d86"/>
+    <path class="sl-coat" d="M110 43C108 24 120 18 132 24L139 42Z"/><path d="M126 21C114 14 102 20 98 32" fill="none" stroke="#e0213f" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="97" cy="35" r="6" fill="#fff"/><path d="M109 43L140 42" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+    <path class="sl-body" d="M10 74C0 72 -2 86 8 90C16 94 14 110 22 126C28 140 40 146 58 146H150C176 146 186 126 184 100C183 88 170 88 170 98C168 112 156 112 142 110H60C40 110 32 92 26 82C22 76 16 74 10 74Z"/>
+    <path class="sl-trim" d="M30 118C48 130 140 132 172 118"/>
+    <path class="sl-run" d="M52 146L46 168M140 146L146 168M12 168H176C200 168 208 150 196 142"/>
+  </svg><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>"""
+
+
 def apply_xmas(out, lang, d):
     u, x = d["ui"], d["xmas"]
     def sub(old, new, count=1):
@@ -748,6 +778,8 @@ def apply_xmas(out, lang, d):
     css, js = A('/assets/css/site.css'), A('/assets/js/site.js')
     sub(f'<link rel="stylesheet" href="{css}">', f'<link rel="stylesheet" href="{css}">\n<link rel="stylesheet" href="{A("/assets/css/xmas.css")}">')
     sub(f'<script src="{js}" defer></script>', f'<script src="{js}" defer></script>\n<script src="{A("/assets/js/xmas.js")}" defer></script>')
+    sub('<div id="boot" aria-hidden="true"', '<div id="boot" class="fly" aria-hidden="true"')
+    sub('\n  <p class="boot-skip">', '\n  ' + SLEIGH + '\n  <p class="boot-skip">')
     sub('<canvas id="fx" aria-hidden="true"></canvas>', '<canvas id="fx" aria-hidden="true"></canvas>\n<canvas id="snow" aria-hidden="true"></canvas>')
     sub('<div class="prog" id="prog"></div>', '<div class="prog" id="prog"></div>\n  <div class="garland" aria-hidden="true"><ul id="garland"></ul></div>')
     sub('<nav class="tb-nav"', '<nav class="tb-nav"')

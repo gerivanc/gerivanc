@@ -89,6 +89,11 @@
     if (!el || !moving() || sstore('boot') === '1') { R.removeAttribute('data-boot'); return; }
     sstore('boot', '1');
     var lines = json(el, 'data-lines'), log = $('#bootLog'), timers = [], done = false;
+    /* Christmas pages only: Santa's sleigh crosses first (#boot.fly, see xmas.css), then the intro plays as usual.
+       It retires by itself at 00:00 on Dec 26 (visitor's local date, like the gift in xmas.js). */
+    var now = new Date(), sleighSeason = now.getMonth() === 11 && now.getDate() <= 25;
+    if (!sleighSeason) el.classList.remove('fly');
+    var SLEIGH = el.classList.contains('fly') ? 2600 : 0;
     function finish() {
       if (done) return; done = true;
       timers.forEach(clearTimeout);
@@ -97,16 +102,17 @@
       D.removeEventListener('keydown', finish, true);
     }
     el.classList.add('on');
+    if (SLEIGH) timers.push(setTimeout(function () { el.classList.remove('fly'); }, SLEIGH));
     el.addEventListener('click', finish);
     D.addEventListener('keydown', finish, true);
     lines.forEach(function (l, i) {
       timers.push(setTimeout(function () {
         log.appendChild(D.createTextNode(l[0]));
         var s = D.createElement('span'); s.className = i === lines.length - 1 ? 'grant' : 'ok'; s.textContent = l[1] + '\n'; log.appendChild(s);
-      }, 700 + i * 230));
+      }, SLEIGH + 700 + i * 230));
     });
-    timers.push(setTimeout(function () { el.classList.add('lit'); }, 700 + lines.length * 230));
-    timers.push(setTimeout(finish, 1250 + lines.length * 230));
+    timers.push(setTimeout(function () { el.classList.add('lit'); }, SLEIGH + 700 + lines.length * 230));
+    timers.push(setTimeout(finish, SLEIGH + 1250 + lines.length * 230));
   })();
 
   /* ---------------------------------------------------------------- display preferences */
