@@ -1,18 +1,6 @@
 /* gerivan.me · Typing Animation — Security Tips (script moved out of the page for the strict CSP) */
-// Text phrases array - 216 COMPLETE sentences (12 Christmas phrases first)
+// Text phrases array - 204 COMPLETE sentences
 const texts = [
-    "Merry Christmas! The best gift for your accounts is 2FA!",
-    "Feliz Natal! O melhor presente para suas contas é o 2FA!",
-    "Santa checks his list twice. Check your logins with 2FA!",
-    "O Papai Noel confere a lista duas vezes. Confira seus logins com 2FA!",
-    "Unwrap gifts, not your passwords!",
-    "Abra presentes, não suas senhas!",
-    "A FIDO2 key under the tree: phishing-proof Christmas!",
-    "Uma chave FIDO2 debaixo da árvore: Natal à prova de phishing!",
-    "'Your package is delayed' text? Don't click, it's no Christmas gift!",
-    "SMS de 'encomenda retida'? Não clique, não é presente de Natal!",
-    "New Year's resolution: one unique password per account!",
-    "Resolução de Ano Novo: uma senha única para cada conta!",
     "Forgot your password? Better be unique!",
     "Esqueceu a senha? Melhor que seja única!",
     "Secure password with 120 characters + 2FA: impenetrable protection against the darkest tricks of hackers!",
