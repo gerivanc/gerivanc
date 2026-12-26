@@ -3,7 +3,6 @@
     "hero_eyebrow": "// gerivan.me · secure holidays edition · 2026",
     "hero_words": ["SECURE HOLIDAYS", "ENTROPY", "ZERO TRUST", "2FA BEFORE GIFTS", "FIDO2", "HO HO HTTPS"],
     "typer": ["turn on 2FA before opening the gifts. 🎁", "security you can see, run and audit.", "entropy measured to the decimal.", "SPF · DKIM · DMARC · MTA-STS.", "passwords born from a CSPRNG.", "merry Christmas — and a safe New Year. 🎄"],
-    "boot_extra": ["[ 0.233 ] season    xmas.2026 · snow engine ........", " ❄ online ✓"],
     "foot_motto": "🎄 Merry Christmas and a prosperous, secure New Year! 🎅",
     "nav_xmas": "Holidays"
   },

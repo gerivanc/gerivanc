@@ -4,7 +4,7 @@
 gerivan.me — static site generator (zero dependencies, Python 3.8+)
 
     python3 build_site.py            -> docs/        (regular site, January 2027)
-    python3 build_site.py --natal    -> docs-natal/  (Christmas edition: snow, lights,
+    python3 build_site.py --natal    -> docs-natal/  (Christmas edition: lights,
                                                       countdown, 12 security gifts, Matrix)
 
   Options
@@ -780,7 +780,6 @@ def apply_xmas(out, lang, d):
     sub(f'<script src="{js}" defer></script>', f'<script src="{js}" defer></script>\n<script src="{A("/assets/js/xmas.js")}" defer></script>')
     sub('<div id="boot" aria-hidden="true"', '<div id="boot" class="fly" aria-hidden="true"')
     sub('\n  <p class="boot-skip">', '\n  ' + SLEIGH + '\n  <p class="boot-skip">')
-    sub('<canvas id="fx" aria-hidden="true"></canvas>', '<canvas id="fx" aria-hidden="true"></canvas>\n<canvas id="snow" aria-hidden="true"></canvas>')
     sub('<div class="prog" id="prog"></div>', '<div class="prog" id="prog"></div>\n  <div class="garland" aria-hidden="true"><ul id="garland"></ul></div>')
     sub('<nav class="tb-nav"', '<nav class="tb-nav"')
     nav0 = f'<li><a href="{u["nav"][0][0]}">'

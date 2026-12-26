@@ -1,68 +1,11 @@
 /* =====================================================================
-   gerivan.me · 🎄 Christmas edition 2026 — snow, garland, live countdown,
+   gerivan.me · 🎄 Christmas edition 2026 — garland, live countdown,
    25 Days of Secure Christmas (Dec 1 → 25). No inline code (strict CSP friendly).
    ===================================================================== */
 (function () {
   'use strict';
   var D = document, R = D.documentElement;
   if (R.getAttribute('data-season') !== 'xmas') return;
-
-  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)');
-  function moving() { return R.getAttribute('data-motion') !== 'off' && !(reduce && reduce.matches); }
-  function dark() { return R.getAttribute('data-theme') !== 'light'; }
-
-  /* ---------------------------------------------------------------- snow */
-  var cv = D.getElementById('snow'), ctx = cv && cv.getContext('2d');
-  var flakes = [], W = 0, H = 0, raf = null, wind = 0, targetWind = 0, last = 0;
-  function flake(anyY) {
-    var z = Math.random();
-    return { x: Math.random() * W, y: anyY ? Math.random() * H : -8, z: z, r: .6 + z * 2.6, vy: .3 + z * 1.15,
-             ph: Math.random() * 6.283, sw: .2 + Math.random() * .5, gold: Math.random() < .07 };
-  }
-  function size() {
-    if (!cv) return;
-    var dpr = Math.min(window.devicePixelRatio || 1, 2);
-    W = innerWidth; H = innerHeight;
-    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    var n = Math.round(Math.min(160, W * H / 9000) * (moving() ? 1 : .45));
-    while (flakes.length < n) flakes.push(flake(true));
-    flakes.length = n;
-  }
-  function draw(dt) {
-    ctx.clearRect(0, 0, W, H);
-    wind += (targetWind - wind) * .02;
-    var dk = dark();
-    for (var i = 0; i < flakes.length; i++) {
-      var f = flakes[i];
-      if (dt) {
-        f.ph += .012 * dt;
-        f.y += f.vy * dt;
-        f.x += (Math.sin(f.ph) * f.sw + wind * (.4 + f.z)) * dt;
-        if (f.y > H + 6) { flakes[i] = flake(false); continue; }
-        if (f.x > W + 6) f.x = -6; else if (f.x < -6) f.x = W + 6;
-      }
-      var a = .35 + f.z * .55;
-      ctx.beginPath();
-      ctx.arc(f.x, f.y, f.r, 0, 6.283);
-      ctx.fillStyle = f.gold ? 'rgba(255,207,58,' + a + ')' : (dk ? 'rgba(236,248,252,' + a + ')' : 'rgba(0,84,106,' + (a * .55) + ')');
-      if (dk && f.z > .7) { ctx.shadowColor = f.gold ? '#ffcf3a' : '#9df6ff'; ctx.shadowBlur = 6; } else ctx.shadowBlur = 0;
-      ctx.fill();
-    }
-    ctx.shadowBlur = 0;
-  }
-  function loop(t) {
-    var dt = last ? Math.min(3, (t - last) / 16.7) : 1; last = t;
-    draw(dt);
-    raf = requestAnimationFrame(loop);
-  }
-  function start() {
-    if (!ctx) return;
-    stop(); size();
-    if (moving() && !D.hidden) { last = 0; raf = requestAnimationFrame(loop); } else draw(0);   // static snowfall
-  }
-  function stop() { if (raf) cancelAnimationFrame(raf); raf = null; }
-  addEventListener('pointermove', function (e) { targetWind = ((e.clientX / (W || 1)) - .5) * 1.6; }, { passive: true });
-  D.addEventListener('visibilitychange', function () { if (D.hidden) stop(); else start(); });
 
   /* ---------------------------------------------------------------- garland */
   var COLORS = ['#ff3b5c', '#ffcf3a', '#2bff9a', '#3ee6ff', '#ff8a3d'];
@@ -80,10 +23,7 @@
   }
 
   var rt;
-  addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { start(); garland(); }, 200); });
-  // theme / animation switches from the "Aa" panel redraw the snow at once
-  new MutationObserver(start).observe(R, { attributes: true, attributeFilter: ['data-theme', 'data-motion'] });
-  if (reduce && reduce.addEventListener) reduce.addEventListener('change', start);
+  addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(garland, 200); });
 
   /* ---------------------------------------------------------------- countdown + gifts */
   var sec = D.getElementById('xmas'), X = {};
@@ -193,7 +133,7 @@
 
   function init() {
     place();
-    start(); garland();
+    garland();
     if (X && sec) { tick(); gifts(); }
     matrixVisibility();
   }
