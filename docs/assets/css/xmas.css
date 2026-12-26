@@ -2,14 +2,12 @@
    gerivan.me · 🎄 Christmas edition 2026 — "Secure Holidays"
    Loaded only by the pages built with:  python3 build_site.py --natal
    Same Neon Chamfer design; the magenta accent becomes Christmas red,
-   plus gold and green, snow, a garland of lights and the #xmas section.
+   plus gold and green, a garland of lights and the #xmas section.
    ===================================================================== */
 [data-season="xmas"] { --m: #ff3b5c; --gold: #ffcf3a; --pine: #2bff9a; --berry: #ff3b5c; }
 [data-season="xmas"][data-theme="light"] { --m: #c8102e; --gold: #8a5a00; --pine: #007a45; --berry: #c8102e; }
 
-/* ---------- Snow (drawn by xmas.js) ---------- */
-#snow { position: fixed; inset: 0; z-index: 2400; width: 100%; height: 100%; pointer-events: none; }
-@media print { #snow, .garland { display: none !important; } }
+@media print { .garland { display: none !important; } }
 
 /* ---------- Santa's sleigh: crosses the boot screen once, then the usual intro plays ----------
    #boot.fly = sleigh on stage (class is in the page; site.js drops it after the flight). Never shown when
