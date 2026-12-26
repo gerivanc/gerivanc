@@ -3,7 +3,7 @@
 """
 gerivan.me — static site generator (zero dependencies, Python 3.8+)
 
-    python3 build_site.py            -> docs/        (regular site, January 2027)
+    python3 build_site.py            -> docs/        (regular site)
     python3 build_site.py --natal    -> docs-natal/  (Christmas edition: lights,
                                                       countdown, 12 security gifts, Matrix)
 
@@ -24,6 +24,7 @@ import argparse
 import json
 import os
 import re
+import shutil
 import sys
 
 import sitekit
@@ -876,13 +877,14 @@ def main(argv=None):
     if a.out:
         OUTDIR = os.path.abspath(a.out)
     elif natal:
-        # the Christmas edition is the regular site + xmas.css/xmas.js + new index pages
-        import shutil
+        # the Christmas edition is the regular site + seasonal/natal/ + new index pages
         OUTDIR = os.path.join(ROOT, "docs-natal")
         shutil.copytree(OUT, OUTDIR, dirs_exist_ok=True)
     else:
         OUTDIR = OUT
     os.makedirs(OUTDIR, exist_ok=True)
+    if natal:   # xmas.css/js and the Matrix page live outside docs/ so the regular site never publishes them
+        shutil.copytree(os.path.join(ROOT, "seasonal", "natal"), OUTDIR, dirs_exist_ok=True)
     label = os.path.relpath(OUTDIR, ROOT).replace(os.sep, "/") + "/"
     SNAP = gh_snapshot()
     with open(os.path.join(ROOT, "content", "pwa.json"), encoding="utf-8") as f:
