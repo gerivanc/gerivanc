@@ -1114,14 +1114,14 @@
         "📊 Relatório TLS-RPT"
       ],
       "hl": [
-        "📜 <strong>Política MTA-STS (RFC 8461)</strong>: <code>STSv1</code> com os servidores MX da Proton fixados, servida em <code>/.well-known/mta-sts.txt</code> (atualmente em modo <code>testing</code>).",
+        "📜 <strong>Política MTA-STS (RFC 8461)</strong>: <code>STSv1</code> com os servidores MX da Proton fixados, servida em <code>/.well-known/mta-sts.txt</code> (em modo <code>enforce</code> desde 30/12/2026).",
         "☠️ <strong>Bloqueia o downgrade do STARTTLS</strong>: impede ataques de intermediário, a volta ao texto puro e a entrega a servidores MX falsos.",
-        "📊 <strong>TLS-RPT (RFC 8460)</strong>: relatórios diários em JSON sobre sessões criptografadas e falhas tornam a passagem para <code>enforce</code> uma decisão baseada em evidências.",
+        "📊 <strong>TLS-RPT (RFC 8460)</strong>: relatórios diários em JSON sobre sessões criptografadas e falhas tornaram a passagem para <code>enforce</code> uma decisão baseada em evidências.",
         "🏰 <strong>Pilha completa de defesa de e-mail</strong>: SPF <code>-all</code>, DKIM, DMARC <code>p=reject</code>, MTA-STS, TLS-RPT, DNSSEC e CAA restrito à Let's Encrypt.",
         "📈 <strong>Da nota C para A+</strong>: o passo final que levou o gerivan.me de 70/100 para 99/100 no DOMAIN X-RAY."
       ],
       "sample_label": "⌨️ Num relance",
-      "sample": "version: STSv1 · mode: testing · mx: mail.protonmail.ch · mx: mailsec.protonmail.ch",
+      "sample": "version: STSv1 · mode: enforce · mx: mail.protonmail.ch · mx: mailsec.protonmail.ch",
       "badges": [
         {
           "href": "https://datatracker.ietf.org/doc/html/rfc8461",
