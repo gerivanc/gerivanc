@@ -192,16 +192,16 @@ SMTP was born in plain text (1982), and STARTTLS encryption is only **opportunis
 **How it works:** `🔎 DNS discovery` → `📥 HTTPS policy fetch` → `🧭 MX pinned` → `🔒 TLS + valid certificate` → `📊 TLS-RPT report`
 
 **Highlights:**
-- 📜 **MTA-STS policy (RFC 8461)**: `STSv1` with the Proton MX servers pinned, served at `/.well-known/mta-sts.txt` (currently in `testing` mode).
+- 📜 **MTA-STS policy (RFC 8461)**: `STSv1` with the Proton MX servers pinned, served at `/.well-known/mta-sts.txt` (in `enforce` mode since 2026-12-30).
 - ☠️ **Stops STARTTLS downgrade**: blocks man-in-the-middle attacks, plain-text fallback and delivery to rogue MX servers.
-- 📊 **TLS-RPT (RFC 8460)**: daily JSON reports on encrypted sessions and failures turn the move to `enforce` into an evidence-based decision.
+- 📊 **TLS-RPT (RFC 8460)**: daily JSON reports on encrypted sessions and failures made the move to `enforce` an evidence-based decision.
 - 🏰 **Complete email defense stack**: SPF `-all`, DKIM, DMARC `p=reject`, MTA-STS, TLS-RPT, DNSSEC and CAA restricted to Let's Encrypt.
 - 📈 **From grade C to A+**: the final step that took gerivan.me from 70/100 to 99/100 in DOMAIN X-RAY.
 
 **⌨️ At a glance**
 
 ```text
-version: STSv1 · mode: testing · mx: mail.protonmail.ch · mx: mailsec.protonmail.ch
+version: STSv1 · mode: enforce · mx: mail.protonmail.ch · mx: mailsec.protonmail.ch
 ```
 
 [![MTA-STS RFC 8461](https://img.shields.io/badge/Protocol-MTA--STS%20(RFC%208461)-00ffff?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8461) [![TLS-RPT RFC 8460](https://img.shields.io/badge/Reporting-TLS--RPT%20(RFC%208460)-ffcc00?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8460) [![Domain X-Ray A+ 99/100](https://img.shields.io/badge/Domain%20X--Ray-A%2B%20·%2099%2F100-00ff9d?style=for-the-badge&labelColor=0d001a)](https://url-status.gerivan.me/)

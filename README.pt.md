@@ -192,16 +192,16 @@ O SMTP nasceu em texto puro (1982) e a criptografia STARTTLS é apenas **oportun
 **Como funciona:** `🔎 Descoberta via DNS` → `📥 Política via HTTPS` → `🧭 MX fixados` → `🔒 TLS + certificado válido` → `📊 Relatório TLS-RPT`
 
 **Destaques:**
-- 📜 **Política MTA-STS (RFC 8461)**: `STSv1` com os servidores MX da Proton fixados, servida em `/.well-known/mta-sts.txt` (atualmente em modo `testing`).
+- 📜 **Política MTA-STS (RFC 8461)**: `STSv1` com os servidores MX da Proton fixados, servida em `/.well-known/mta-sts.txt` (em modo `enforce` desde 30/12/2026).
 - ☠️ **Bloqueia o downgrade do STARTTLS**: impede ataques de intermediário, a volta ao texto puro e a entrega a servidores MX falsos.
-- 📊 **TLS-RPT (RFC 8460)**: relatórios diários em JSON sobre sessões criptografadas e falhas tornam a passagem para `enforce` uma decisão baseada em evidências.
+- 📊 **TLS-RPT (RFC 8460)**: relatórios diários em JSON sobre sessões criptografadas e falhas tornaram a passagem para `enforce` uma decisão baseada em evidências.
 - 🏰 **Pilha completa de defesa de e-mail**: SPF `-all`, DKIM, DMARC `p=reject`, MTA-STS, TLS-RPT, DNSSEC e CAA restrito à Let's Encrypt.
 - 📈 **Da nota C para A+**: o passo final que levou o gerivan.me de 70/100 para 99/100 no DOMAIN X-RAY.
 
 **⌨️ Num relance**
 
 ```text
-version: STSv1 · mode: testing · mx: mail.protonmail.ch · mx: mailsec.protonmail.ch
+version: STSv1 · mode: enforce · mx: mail.protonmail.ch · mx: mailsec.protonmail.ch
 ```
 
 [![MTA-STS RFC 8461](https://img.shields.io/badge/Protocol-MTA--STS%20(RFC%208461)-00ffff?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8461) [![TLS-RPT RFC 8460](https://img.shields.io/badge/Reporting-TLS--RPT%20(RFC%208460)-ffcc00?style=for-the-badge&labelColor=0d001a)](https://datatracker.ietf.org/doc/html/rfc8460) [![Domain X-Ray A+ 99/100](https://img.shields.io/badge/Domain%20X--Ray-A%2B%20·%2099%2F100-00ff9d?style=for-the-badge&labelColor=0d001a)](https://url-status.gerivan.me/)

@@ -121,7 +121,7 @@ def hud(pid, u):
         rings = "".join(f'<i class="tn-r r{i}"></i>' for i in range(8))
         return f'''<div class="hud-tunnel" data-hud="tunnel"><div class="tn-stage">{rings}<span class="tn-mail">✉</span><span class="tn-lock">🔐</span></div>
   <div class="tn-cap">{E(u['tunnel_lbl'])}</div><pre class="tn-pol">version: STSv1
-mode: testing
+mode: enforce
 mx: mail.protonmail.ch
 mx: mailsec.protonmail.ch</pre></div>'''
     if pid == "xphrase":
