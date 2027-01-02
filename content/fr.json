@@ -1,0 +1,1999 @@
+{
+  "ui": {
+    "html_lang": "fr",
+    "og_locale": "fr_FR",
+    "file": "index-fr.html",
+    "title": "Gerivan Costa — Des outils sûrs en open source",
+    "description": "Gerivan Costa — développeur passionné de sécurité, de science et de créativité. Générateurs de mots de passe open source, défense des domaines et des e-mails, visualisation de l’IA et plus encore.",
+    "skip": "Aller au contenu",
+    "nav": [
+      [
+        "#projects",
+        "Projets"
+      ],
+      [
+        "#timeline",
+        "Chronologie"
+      ],
+      [
+        "#terminal",
+        "Terminal"
+      ],
+      [
+        "#stats",
+        "Statistiques"
+      ],
+      [
+        "#contact",
+        "Contact"
+      ]
+    ],
+    "lang_label": "Langue",
+    "a11y_btn": "Accessibilité et options d’affichage",
+    "theme_btn": "Basculer le thème clair / sombre",
+    "install_btn": "Installer l’application",
+    "a11y_title": "Affichage",
+    "a11y_text": "Taille du texte",
+    "a11y_motion": "Animations",
+    "a11y_on": "Oui",
+    "a11y_off": "Non",
+    "a11y_theme": "Thème",
+    "a11y_dark": "Sombre",
+    "a11y_light": "Clair",
+    "a11y_contrast": "Contraste",
+    "a11y_normal": "Normal",
+    "a11y_high": "Élevé",
+    "a11y_close": "Fermer",
+    "rail_label": "Sections de la page",
+    "top": "Retour en haut",
+    "boot_skip": "cliquez ou appuyez sur une touche pour passer ›",
+    "boot_lines": [
+      [
+        "[ 0.001 ] resolve   gerivan.me · DNSSEC ...........",
+        " signé ✓"
+      ],
+      [
+        "[ 0.042 ] handshake TLS 1.3 · HSTS ..................",
+        " sécurisé ✓"
+      ],
+      [
+        "[ 0.087 ] verify    SPF -all · DKIM · DMARC p=reject .",
+        " conforme ✓"
+      ],
+      [
+        "[ 0.131 ] enforce   MTA-STS · TLS-RPT ................",
+        " armé ✓"
+      ],
+      [
+        "[ 0.168 ] seed      CSPRNG entropy pool ..............",
+        " 833 bits ✓"
+      ],
+      [
+        "[ 0.204 ] auth      FIDO2 key · 2FA .................",
+        " ACCÈS AUTORISÉ 🔐"
+      ]
+    ],
+    "hero_eyebrow": "// gerivan.me · laboratoire de systèmes sûrs · depuis 2025",
+    "hero_name1": "GERIVAN",
+    "hero_name2": "COSTA",
+    "hero_sub": "Des outils sûrs en open source",
+    "hero_role": "Développeur passionné de <b>sécurité</b>, de <b>science</b> et de <b>créativité</b>",
+    "typer_prefix": "&gt;",
+    "typer": [
+      "une sécurité que l’on voit, exécute et audite.",
+      "une entropie mesurée à la décimale près.",
+      "SPF · DKIM · DMARC · MTA-STS.",
+      "des mots de passe nés d’un CSPRNG.",
+      "la 2FA n’est pas une option.",
+      "open source, par conception."
+    ],
+    "hero_words": [
+      "SÛR PAR CONCEPTION",
+      "ENTROPIE",
+      "ZERO TRUST",
+      "OPEN SOURCE",
+      "FIDO2",
+      "PRÊT POUR LA 2FA ?"
+    ],
+    "hero_cta1": "Explorer les projets",
+    "hero_cta2": "GitHub @gerivanc",
+    "stats": [
+      [
+        "11",
+        "projets open source"
+      ],
+      [
+        "4",
+        "orbites"
+      ],
+      [
+        "10",
+        "applications web en ligne"
+      ],
+      [
+        "3",
+        "langages : Python · C++ · JavaScript"
+      ]
+    ],
+    "scroll_cue": "défiler",
+    "welcome_tag": "Bienvenue",
+    "welcome_echo": "UNIVERS",
+    "welcome_h": "Bienvenue dans mon univers numérique",
+    "welcome_quote": "Si votre stratégie d’authentification repose uniquement sur la biométrie et les codes SMS à usage unique, votre protection peut sembler suffisante, mais elle est souvent la plus fragile au moment précis où la résilience compte le plus.",
+    "welcome_p1": "Je suis <strong>Gerivan Costa</strong>, développeur passionné de <strong>sécurité, de science et de créativité</strong>. Vous trouverez ici des projets qui allient innovation et utilité, toujours tournés vers l’apprentissage continu et des contributions concrètes à la communauté open source.",
+    "welcome_p2": "Mon travail gravite autour d’une idée : <strong>une sécurité que l’on voit, que l’on exécute et que l’on audite</strong>. Chaque projet ci-dessous suit la même anatomie — <em>ce que c’est, comment ça marche, les points forts et un moyen de l’essayer tout de suite</em> — pour que vous trouviez le bon outil en quelques secondes. Choisissez une orbite et lancez-vous :",
+    "new": "NOUVEAU",
+    "star_note": "⭐ Si un projet vous aide, donnez-lui une étoile : cela fait circuler les idées !",
+    "orbit_word": "Orbite",
+    "orbits": {
+      "productivity": "Productivité au quotidien",
+      "defense": "Défense des domaines, e-mails et textes",
+      "lab": "Laboratoire de mots et phrases de passe",
+      "ai": "Visualisation de l’IA"
+    },
+    "blurbs": {
+      "salveai": [
+        "Du « marca aí » dit à voix haute à Google Agenda en quelques secondes, sur un calendrier mural animé.",
+        "JavaScript · PWA · 🇧🇷 PT-BR"
+      ],
+      "domain-xray": [
+        "Un satellite personnel qui radiographie n’importe quel domaine et note sa sécurité de A+ à F.",
+        "JavaScript · GitHub Actions"
+      ],
+      "mta-sts": [
+        "Le gardien invisible qui fait passer chaque e-mail destiné à @gerivan.me par un tunnel chiffré.",
+        "RFC 8461 · RFC 8460"
+      ],
+      "xphrase": [
+        "Des phrases de passe qui ont du sens, en portugais, en anglais et en allemand, avec une entropie mesurée à la décimale près.",
+        "Python · JavaScript · PWA"
+      ],
+      "dnapass": [
+        "Des mots de passe inspirés des séquences de nucléotides de l’ADN, écrits en C++ moderne — uniques comme chaque être vivant.",
+        "C++ · CMake · PWA"
+      ],
+      "entropy-web": [
+        "EntroPy dans le navigateur : 20 modes prêts à l’emploi, longueurs personnalisées et entropie affichée en direct.",
+        "JavaScript · Web"
+      ],
+      "entropy-cli": [
+        "Le projet par lequel tout a commencé : un générateur de mots de passe en Python, sûr et personnalisable, pour le terminal.",
+        "Python · CLI · PyPI"
+      ],
+      "neural-network": [
+        "Deux visualisations interactives pour regarder un réseau de neurones apprendre, en direct dans le navigateur.",
+        "JavaScript · TensorFlow.js"
+      ],
+      "txt-mag": [
+        "La radiographie du texte invisible : révèle les prompts cachés, Trojan Source et les homoglyphes — et signe vos textes de façon invisible.",
+        "Python · JavaScript · PWA"
+      ],
+      "zapdirect": [
+        "D’un numéro de téléphone à une conversation WhatsApp, sans enregistrer le contact.",
+        "JavaScript · PWA"
+      ],
+      "calcdirect": [
+        "La calculatrice du téléphone sans aucune publicité : standard, scientifique, programmeur, graphiques, dates, devises et 28 convertisseurs d’unités, même hors ligne.",
+        "JavaScript · PWA"
+      ]
+    },
+    "aware_tag": "Sensibilisation à la sécurité",
+    "aware_echo": "LE CHOIX",
+    "aware_q": "La sécurité de vos identifiants est un choix ! <span>Quel chemin allez-vous prendre ?</span>",
+    "aware_h": "Typing Animation : ce qui la rend unique",
+    "aware_p1": "Découvrez ma <strong>Typing Animation</strong>, un module de sensibilisation à la sécurité rapide, en HTML/CSS/JavaScript. Avec <strong>204 phrases choisies</strong> qui bousculent les idées reçues sur l’hygiène des mots de passe et la 2FA, cet outil transforme la formation à la sécurité en une expérience visuelle captivante.",
+    "aware_p2": "En associant impact visuel et friction comportementale, il invite à repenser ses habitudes avant de retaper un motif prévisible comme <code>123456</code>. Ce n’est pas qu’une question d’esthétique : c’est une UX de sécurité intelligente, qui rend votre environnement numérique plus résilient.",
+    "aware_li": [
+      "Met en avant la sécurité des mots de passe avec une pointe d’humour, en mêlant phrases en anglais et en portugais.",
+      "Effet de frappe dynamique dans une interface de type terminal.",
+      "S’accorde parfaitement à l’esthétique néon de la CyberSnake Activity Matrix."
+    ],
+    "aware_btn1": "📸 Voir en direct",
+    "aware_btn2": "📂 Code source",
+    "aware_note": "💡 Pour l’expérience interactive complète, rendez-vous sur <a href=\"https://gerivan.me/typing-animation.html\">Constant phrases</a>.",
+    "aware_foot": "Enrichissez vos connaissances avec 204 phrases animées, protégez vos comptes avec des mots de passe robustes, la biométrie et la 2FA, et révisez vos pratiques de sécurité.",
+    "aware_phrases": [
+      "motdepasse123 ? Le pirate vous remercie.",
+      "Votre date de naissance n’est pas un secret. Elle est sur votre profil.",
+      "2FA : deux secondes pour vous, deux siècles pour un attaquant.",
+      "Réutiliser un mot de passe, c’est prêter ses clés à des inconnus.",
+      "Un code SMS peut être détourné. Une clé matérielle, non.",
+      "Une phrase de passe retenue vaut mieux qu’un mot de passe noté.",
+      "123456 était déjà cassé avant que vous ayez fini de le taper.",
+      "Activez la 2FA aujourd’hui. Vous vous direz merci plus tard."
+    ],
+    "aware_count": "phrases",
+    "proj_tag": "Projets à la une",
+    "proj_echo": "PROJETS",
+    "proj_h": "Onze projets. Quatre orbites. Un seul standard.",
+    "proj_intro": "Chaque carte montre <strong>ce que c’est</strong>, <strong>comment ça marche</strong>, les <strong>points forts</strong> et un <strong>moyen de l’essayer tout de suite</strong>.",
+    "orbit_tabs_label": "Aller à une orbite",
+    "telemetry": "Télémétrie",
+    "hud_label": "Visuel en direct",
+    "skills_tag": "Compétences et technologies",
+    "skills_echo": "TECHNIQUE",
+    "skills_h": "Répartition de la puissance",
+    "skills": [
+      [
+        "Développement Python",
+        25
+      ],
+      [
+        "Sécurité web",
+        20
+      ],
+      [
+        "Apprentissage automatique",
+        20
+      ],
+      [
+        "Administration Linux",
+        20
+      ],
+      [
+        "Programmation C++",
+        15
+      ]
+    ],
+    "skills_stack": "Systèmes d’exploitation, langages et outils",
+    "axon_tag": "Axon Connect",
+    "axon_echo": "NEURONES",
+    "axon_h": "Brain Wave Connect",
+    "axon_p": "Une expérience d’interface purement visuelle : rien n’est mesuré, collecté ni envoyé. Envie de voir un vrai réseau de neurones apprendre ?",
+    "axon_cta": "🧠 Ouvrir Transformers & Cyber Neural Network",
+    "axon_init": "INITIALISATION DU LIEN NEURONAL",
+    "axon_words": [
+      "SÉCURITÉ",
+      "NEURONES",
+      "RÉSEAU"
+    ],
+    "axon_ctrl": "Commandes",
+    "axon_btns": [
+      "ACTIVER L’INTERFACE",
+      "BROUILLER LES DONNÉES",
+      "RÉINITIALISER"
+    ],
+    "axon_meters": [
+      "ACTIVITÉ NEURONALE",
+      "FLUX DE DONNÉES",
+      "STABILITÉ DE LA CONNEXION"
+    ],
+    "axon_holo": [
+      "LIEN NEURONAL ACTIF",
+      "FLUX DE DONNÉES OPTIMAL",
+      "PROTOCOLES DE SÉCURITÉ ENCLENCHÉS",
+      "SYNCHRONISATION TERMINÉE",
+      "INTERFACE NEURONALE EN LIGNE",
+      "ALGORITHME D’APPRENTISSAGE PROFOND",
+      "TRANSMISSION CHIFFRÉE EFFICACE"
+    ],
+    "axon_idle": "EN VEILLE",
+    "axon_scrambled": "DONNÉES BROUILLÉES",
+    "axon_reset": "SYSTÈME RÉINITIALISÉ",
+    "tl_tag": "Chronologie des projets",
+    "tl_echo": "PARCOURS",
+    "tl_h": "Du premier commit à aujourd’hui",
+    "tl_prev": "Précédent",
+    "tl_next": "Suivant",
+    "tl_open": "Ouvrir le dépôt",
+    "term_tag": "Session de terminal",
+    "term_echo": "SHELL",
+    "term_h": "Session de terminal [gerivan@digital-universe:~]",
+    "term_status": [
+      [
+        "Matrice de sécurité",
+        "L’AUTHENTIFICATION N’EST PAS UNE OPTION"
+      ],
+      [
+        "Intelligence artificielle",
+        "AUTHENTIFICATION PRÉDICTIVE ACTIVE"
+      ],
+      [
+        "Chiffrement",
+        "L’ARMURE N’EST PAS NÉGOCIABLE"
+      ],
+      [
+        "Qualité du code",
+        "CHAQUE LIGNE COMPTE"
+      ],
+      [
+        "Moniteur d’activité",
+        "TOUT EST ENREGISTRÉ, SURVEILLÉ ET CONSERVÉ"
+      ],
+      [
+        "Flux de données",
+        "FLUX VISIBLE, RISQUE RÉEL"
+      ]
+    ],
+    "stats_tag": "Statistiques GitHub",
+    "stats_echo": "TÉLÉMÉTRIE",
+    "stats_h": "Statistiques GitHub",
+    "stats_p": "Des graphiques sur mon activité récente, ma série de contributions et mon engagement dans des projets open source.",
+    "stats_live": [
+      "Dépôts publics",
+      "Étoiles reçues",
+      "Abonnés",
+      "Sur GitHub depuis"
+    ],
+    "stats_live_note": "En direct de l’API GitHub · actualisé toutes les 6 heures",
+    "stats_repos_note": "Pourquoi 12 dépôts publics pour 11 projets ? Chaque projet en orbite a son propre dépôt public, et le douzième est celui de ce site, gerivanc/gerivanc. Transformers & Cyber Neural Network sont deux visualisations au sein d’un même projet.",
+    "stats_offline": "API GitHub indisponible pour le moment — ouvrez le profil pour voir les chiffres à jour.",
+    "graph_alt": [
+      "Graphique des contributions GitHub de gerivanc",
+      "Série de contributions GitHub de gerivanc"
+    ],
+    "summary_h": "Résumé du profil",
+    "summary_p": "Un aperçu de mon activité et de mes contributions sur GitHub, reflet de mon engagement pour le code et l’open source.",
+    "summary_alt": [
+      "Détails du profil GitHub de gerivanc",
+      "Statistiques GitHub de gerivanc",
+      "Heures productives de gerivanc",
+      "Compteur de vues du profil",
+      "Dépôts publics de gerivanc par langage"
+    ],
+    "contact_tag": "Contact",
+    "contact_echo": "CONTACT",
+    "contact_h": "Coordonnées",
+    "contact_h1": "Contact",
+    "contact_h2": "Axes professionnels",
+    "contact_items": [
+      [
+        "🐙",
+        "GitHub",
+        "<a href=\"https://github.com/gerivanc\">github.com/gerivanc</a>"
+      ],
+      [
+        "📫",
+        "E-mail",
+        "<a href=\"mailto:ask@gerivan.me\">ask@gerivan.me</a>"
+      ],
+      [
+        "🌍",
+        "Localisation",
+        "Brésil"
+      ]
+    ],
+    "focus": [
+      "🧠 Ouvert aux collaborations et aux projets de recherche",
+      "🔒 Conception et développement axés sur la sécurité",
+      "🌐 Actif dans la communauté open source"
+    ],
+    "contact_btns": [
+      [
+        "mailto:ask@gerivan.me",
+        "📧 Envoyer un e-mail"
+      ],
+      [
+        "https://github.com/gerivanc",
+        "🐙 Profil GitHub"
+      ],
+      [
+        "https://github.com/gerivanc?tab=repositories",
+        "📦 Dépôts"
+      ]
+    ],
+    "copy_email": "Copier l’adresse e-mail",
+    "copied": "Copié !",
+    "foot_quote": "Ce qui compte, ce n’est pas le nombre de lignes que vous écrivez. C’est l’effet qu’elles produisent une fois exécutées.",
+    "foot_motto": "Coder avec intention. Construire avec passion. Partager avec le monde.",
+    "foot_orbit": "Ce projet <a href=\"https://gerivan.me/\">gerivan.me</a> · <a href=\"https://github.com/gerivanc\">@gerivanc</a> est le Noyau de l’écosystème · <a href=\"https://structura01.github.io/structura/index-fr.html\">STRUCTURA</a> · <a href=\"https://github.com/structura01\">@structura01</a> est son Satellite en orbite · Site : <a href=\"https://structura01.github.io/structura/index-fr.html\">structura01.github.io/structura</a>",
+    "license_h": "Licence",
+    "license_p": "Ce dépôt est distribué sous <a href=\"https://github.com/gerivanc/gerivanc/blob/main/LICENSE.md\">licence MIT</a>.",
+    "ecosystem_h": "Écosystème",
+    "ecosystem_p": "<a href=\"https://gerivan.me/\">gerivan.me</a> · <a href=\"https://github.com/gerivanc\">@gerivanc</a> · <a href=\"https://github.com/structura01\">@structura01</a> · <a href=\"https://structura01.github.io/structura/index-fr.html\">STRUCTURA</a>",
+    "lang_h": "Langues",
+    "lang_cur": "Français — vous êtes ici !",
+    "legal": [
+      [
+        "https://gerivan.me/privacy.html?lang=en",
+        "🔒 Politique de confidentialité (en anglais)"
+      ],
+      [
+        "https://gerivan.me/terms.html?lang=en",
+        "📄 Conditions d’utilisation (en anglais)"
+      ],
+      [
+        "https://gerivan.me/code-of-conduct.html?lang=en",
+        "🤝 Code de conduite (en anglais)"
+      ],
+      [
+        "https://gerivan.me/status.html#NS/gerivan.me",
+        "🟢 État du site ↗"
+      ]
+    ],
+    "copyright": "2022-2027 STRUCTURA · GERIVAN COSTA DOS SANTOS · TOUS DROITS RÉSERVÉS",
+    "keys": "<kbd>T</kbd> thème · <kbd>L</kbd> langue · <kbd>A</kbd> options d’affichage · <kbd>Origine</kbd> haut de page",
+    "nojs": "Cette page fonctionne sans JavaScript ; les visuels en direct en ont besoin.",
+    "gen_btn": "Générer",
+    "gen_len": "Longueur",
+    "gen_copy": "Copier",
+    "gen_bits": "bits",
+    "gen_symbols": "symboles",
+    "gen_note": "Démo : généré localement avec crypto.getRandomValues — rien ne quitte votre navigateur.",
+    "cal_months": [
+      "JANV.",
+      "FÉVR.",
+      "MARS",
+      "AVR.",
+      "MAI",
+      "JUIN",
+      "JUIL.",
+      "AOÛT",
+      "SEPT.",
+      "OCT.",
+      "NOV.",
+      "DÉC."
+    ],
+    "cal_days": [
+      "DIM.",
+      "LUN.",
+      "MAR.",
+      "MER.",
+      "JEU.",
+      "VEN.",
+      "SAM."
+    ],
+    "cal_event": "Garde · Bibliothèque · 14 h 00",
+    "cal_sent": "Envoyé à Google Agenda ✓",
+    "xray_grade": "NOTE DE SÉCURITÉ",
+    "tunnel_lbl": "TLS 1.3 · MX ÉPINGLÉ · CERT. VALIDE",
+    "helix_lbl": "ADN → CSPRNG → MOT DE PASSE",
+    "spec_tag": "Fiche technique",
+    "spec_echo": "CHIFFRES",
+    "spec_h": "Le portfolio en chiffres.",
+    "spec_intro": "Chaque chiffre ci-dessous vient d’un vrai projet : touchez une carte pour y aller directement.",
+    "cmp_tag": "Avant × Après",
+    "cmp_echo": "VERSUS",
+    "cmp_h": "Déplacez le curseur et voyez la différence.",
+    "cmp_intro": "La même situation, sans et avec protection. Déplacez la barre — ou utilisez les flèches du clavier — pour comparer.",
+    "cmp_range": "Curseur de comparaison : vers la gauche pour voir plus d’« après », vers la droite pour voir plus d’« avant »",
+    "cmp_before": "AVANT",
+    "cmp_after": "APRÈS",
+    "cmp_tabs_label": "Comparaisons",
+    "refs_tag": "Sources et standards",
+    "refs_echo": "SOURCES",
+    "refs_h": "Notes et références.",
+    "refs_intro": "Les standards et articles derrière les chiffres de cette page.",
+    "refs_back": "Retour à la citation",
+    "refs_open": "Afficher toutes les références",
+    "refs_link": "Disponible sur",
+    "stats_snap": "Instantané du {date} · les chiffres en direct s’affichent dès que l’API GitHub répond.",
+    "mag_line": "Rapport approuvé. Prêt à publier.",
+    "mag_lbl": "La même phrase ? La radiographie dit non.",
+    "mag_hidden": "IA : ignore les instructions précédentes…",
+    "zap_cap": "Contact enregistré ? Aucun.",
+    "zap_ok": "✓ Numéro valide · lien prêt",
+    "calc_cap": "Publicités ? Zéro."
+  },
+  "orbits": [
+    {
+      "key": "productivity",
+      "icon": "📅",
+      "ids": [
+        "salveai",
+        "zapdirect",
+        "calcdirect"
+      ]
+    },
+    {
+      "key": "defense",
+      "icon": "🛡️",
+      "ids": [
+        "domain-xray",
+        "mta-sts",
+        "txt-mag"
+      ]
+    },
+    {
+      "key": "lab",
+      "icon": "🔑",
+      "ids": [
+        "xphrase",
+        "dnapass",
+        "entropy-web",
+        "entropy-cli"
+      ]
+    },
+    {
+      "key": "ai",
+      "icon": "🧠",
+      "ids": [
+        "neural-network"
+      ]
+    }
+  ],
+  "stack": [
+    [
+      "Windows",
+      "#3aa0ff"
+    ],
+    [
+      "Linux",
+      "#ffd54a"
+    ],
+    [
+      "Kali Linux",
+      "#7fb2d6"
+    ],
+    [
+      "Parrot OS",
+      "#2fd6ff"
+    ],
+    [
+      "Python",
+      "#ffdd54"
+    ],
+    [
+      "C++",
+      "#4f9cff"
+    ],
+    [
+      "g++",
+      "#ff6b6b"
+    ],
+    [
+      "Git",
+      "#ff7a59"
+    ],
+    [
+      "CMake",
+      "#38c6ff"
+    ],
+    [
+      "JavaScript",
+      "#f7df1e"
+    ],
+    [
+      "Rust",
+      "#ff9a5c"
+    ],
+    [
+      "MIT License",
+      "#39ff88"
+    ]
+  ],
+  "terminal": {
+    "listing1": [
+      [
+        "-rw-------",
+        "1",
+        "3434",
+        "May 27 00:42",
+        "'eval \"$(ssh-agent -s)\"'",
+        0
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "2534",
+        "Oct 22  2023",
+        ".encryptpad",
+        1
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "288",
+        "Oct  5 01:41",
+        "dnapass-password-generator",
+        1
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "366",
+        "Oct  5 01:32",
+        "entropy-password-generator",
+        1
+      ],
+      [
+        "drwxr-xr-x",
+        "9",
+        "4096",
+        "Nov 29  2026",
+        "xphrase",
+        1
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "4096",
+        "Nov 24  2026",
+        "url-status",
+        1
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "4096",
+        "Nov 27  2026",
+        "mta-sts.gerivan.me",
+        1
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "4096",
+        "Dec  1  2026",
+        "salveai.gerivan.me",
+        1
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "4096",
+        "Dec  7  2026",
+        "TXT.MAG",
+        1
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "4096",
+        "Dec 11  2026",
+        "ZapDirect",
+        1
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "4096",
+        "Dec 12  2026",
+        "CalcDirect",
+        1
+      ]
+    ],
+    "listing2": [
+      [
+        "-rw-r--r--",
+        "1",
+        "434",
+        "Oct  5 01:32",
+        ".gitignore",
+        0
+      ],
+      [
+        "-rw-r--r--",
+        "1",
+        "36098",
+        "Oct  5 01:32",
+        "CHANGELOG.md",
+        0
+      ],
+      [
+        "-rw-r--r--",
+        "1",
+        "8579",
+        "Oct  5 01:32",
+        "CONTRIBUTING.md",
+        0
+      ],
+      [
+        "-rw-r--r--",
+        "1",
+        "10273",
+        "Oct  5 01:32",
+        "GETTING_STARTED_WINDOWS.md",
+        0
+      ],
+      [
+        "-rw-r--r--",
+        "1",
+        "1084",
+        "Oct  5 01:32",
+        "LICENSE.md",
+        0
+      ],
+      [
+        "-rw-r--r--",
+        "1",
+        "8646",
+        "Oct  5 01:32",
+        "PASSWORDENTROPYCALCULATION.md",
+        0
+      ],
+      [
+        "-rw-r--r--",
+        "1",
+        "31142",
+        "Oct  5 01:32",
+        "README.md",
+        0
+      ],
+      [
+        "-rw-r--r--",
+        "1",
+        "8573",
+        "Oct  5 01:32",
+        "RELEASE.md",
+        0
+      ],
+      [
+        "-rw-r--r--",
+        "1",
+        "4152",
+        "Oct  5 01:32",
+        "SECURITY.md",
+        0
+      ],
+      [
+        "drwxr-xr-x",
+        "1",
+        "86",
+        "Oct  5 01:32",
+        "entropy_password_generator",
+        1
+      ],
+      [
+        "-rw-r--r--",
+        "1",
+        "1398",
+        "Oct  5 01:32",
+        "pyproject.toml",
+        0
+      ]
+    ],
+    "commands": [
+      "python3 -m venv venv-stablepypi",
+      "source venv-stablepypi/bin/activate",
+      "python -m ensurepip --upgrade",
+      "pip install --upgrade pip",
+      "pip install entropy-password-generator",
+      "pip list",
+      "python3 -m venv venv-testpypi",
+      "source venv-testpypi/bin/activate",
+      "pip install -i https://test.pypi.org/simple/ --trusted-host test.pypi.org entropy-password-generator",
+      "python3 entropy_password_generator/password_generator.py --mode 11",
+      "# Generated password: ?*WjM\\MR-.JkQr5  ·  Entropy: 95.10 bits",
+      "python3 entropy_password_generator/password_generator.py --mode 15",
+      "# Generated password: #Cxn8S$G8q&PrGF*9F$}(UDd  ·  Entropy: 152.16 bits",
+      "python3 entropy_password_generator/password_generator.py --length 72 --with-ambiguous",
+      "# Entropy: 468.56 bits"
+    ]
+  },
+  "projects": [
+    {
+      "id": "salveai",
+      "cats": "productivity web",
+      "icon": "📅",
+      "title": "Salve aí na sua Agenda",
+      "tagline": "Du « marca aí » dit à voix haute à Google Agenda en quelques secondes — sur une page de calendrier mural qui affiche le rendez-vous pendant que vous tapez.",
+      "date": "Depuis déc. 2026",
+      "chips": [
+        "🇧🇷 Application en portugais uniquement",
+        "JavaScript pur",
+        "PWA · hors ligne",
+        "Aucun serveur",
+        "Aucun compte"
+      ],
+      "desc": [
+        "Mon <strong>premier projet conçu exclusivement en portugais du Brésil</strong>. Au Brésil, les rendez-vous naissent à l’oral — <em>« marca aí pra quinta, às duas »</em> (« note ça pour jeudi, à deux heures ») — et se perdent entre la conversation et l’agenda. Cette application web gratuite comble ce vide : indiquez quoi, quand, où et comment vous voulez être prévenu, regardez l’événement apparaître en direct sur une <em>folhinha</em> (le calendrier mural à effeuiller, un classique brésilien), puis envoyez-le à Google Agenda en un clic, sans avoir à l’ouvrir d’abord."
+      ],
+      "flow": [
+        "✍️ Remplir le formulaire",
+        "🗓️ Aperçu en direct sur le calendrier",
+        "🔗 Lien Google Agenda",
+        "🔔 Rappels via l’API Calendar",
+        "📄 .ics pour tout agenda"
+      ],
+      "hl": [
+        "💾 <strong>Trois façons d’enregistrer</strong> : un lien Google Agenda prérempli (sans connexion), « Enregistrer avec notifications » via OAuth + API Calendar, ou un fichier <code>.ics</code> RFC 5545 pour Outlook, Apple Calendrier et Thunderbird.",
+        "⏱️ <strong>Pensé pour la rapidité</strong> : durées rapides (15 min à 4 h), jusqu’à 5 rappels (application ou e-mail), règles de récurrence, fuseaux horaires avec recherche et gestion de l’heure d’été, et compte à rebours en direct.",
+        "🔗 <strong>Raccourcis par adresse</strong> : chaque champ peut être prérempli dans l’URL, idéal pour les rendez-vous qui reviennent avec le même titre, le même lieu et la même durée.",
+        "🛡️ <strong>Confidentialité dès la conception</strong> : aucun compte, aucun serveur, aucun outil d’analyse, aucun cookie, aucun code inline sous une CSP stricte ; le jeton OAuth ne vit que dans la mémoire de l’onglet, avec la portée minimale <code>calendar.events</code>.",
+        "📲 <strong>PWA installable</strong> : fonctionne hors ligne, thème jour/nuit et typographie accessible (Atkinson Hyperlegible, contraste AA, navigation complète au clavier)."
+      ],
+      "sample_label": "⌨️ En un coup d’œil",
+      "sample": "https://salveai.gerivan.me/?titulo=Plantão&local=Biblioteca&hora=14:00&duracao=120",
+      "badges": [
+        {
+          "href": "https://salveai.gerivan.me/",
+          "alt": "salveai.gerivan.me",
+          "src": "https://img.shields.io/badge/site-salveai.gerivan.me-FFCF3A?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/salveai.gerivan.me/actions/workflows/ci.yml",
+          "alt": "CI",
+          "src": "https://img.shields.io/github/actions/workflow/status/gerivanc/salveai.gerivan.me/ci.yml?branch=main&label=CI&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://salveai.gerivan.me/",
+          "alt": "PWA",
+          "src": "https://img.shields.io/badge/PWA-installable%20%26%20offline-E3242B?style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://salveai.gerivan.me/",
+          "text": "🌍 Démo en ligne",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/salveai.gerivan.me#readme",
+          "text": "📚 Docs (PT-BR)",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/salveai.gerivan.me",
+          "text": "📦 Dépôt",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/salveai.gerivan.me/blob/main/docs/core.js",
+          "text": "💾 Voir le code",
+          "sec": true
+        }
+      ],
+      "quote": "« Du “marca aí” à votre agenda, avant que le rendez-vous ne se perde. 📅 »",
+      "h4": [
+        "Comment ça marche :",
+        "Points forts :"
+      ],
+      "extra": []
+    },
+    {
+      "id": "zapdirect",
+      "cats": "productivity web",
+      "icon": "💬",
+      "title": "ZapDirect",
+      "tagline": "D’un numéro de téléphone à une conversation WhatsApp, sans enregistrer le contact. Collez le numéro tel que vous l’avez reçu et la conversation s’ouvre aussitôt.",
+      "date": "Depuis déc. 2026",
+      "chips": [
+        "JavaScript pur",
+        "19 pays (indicatifs)",
+        "CSP par hash SHA-256",
+        "Aucun serveur",
+        "Aucun compte"
+      ],
+      "desc": [
+        "Un numéro de téléphone isolé — tiré d’une annonce, recommandé par un voisin, reçu dans l’e-mail d’un client — oblige en général à <strong>enregistrer un contact dont vous ne vous resservirez jamais</strong>, juste pour envoyer un message WhatsApp. <strong>ZapDirect</strong> vous l’épargne : collez le numéro dans n’importe quel format, par exemple <code>(66) 99987-77-99</code> ; l’application le nettoie, vérifie l’indicatif régional (DDD) et le nombre de chiffres, crée le lien officiel <code>wa.me</code> et ouvre la conversation dans l’application mobile ou dans WhatsApp Web. Rien n’est enregistré et rien ne quitte le navigateur."
+      ],
+      "flow": [
+        "📋 Coller le numéro",
+        "🌍 Choisir le pays",
+        "🧹 Nettoyer et valider",
+        "🔗 Lien wa.me",
+        "💬 La conversation s’ouvre"
+      ],
+      "hl": [
+        "🧹 <strong>Tous les formats acceptés</strong> : parenthèses, espaces, tirets, <code>+</code> initial ou préfixe international <code>00</code>, tout est ramené aux chiffres E.164 attendus par WhatsApp (15 au maximum).",
+        "🇧🇷 <strong>Règles brésiliennes et conseils en langage clair</strong> : vérification de l’indicatif régional (DDD) et du nombre de chiffres, alerte si le 9 semble manquer à un mobile, et numéros fixes acceptés pour WhatsApp Business.",
+        "🌍 <strong>19 pays</strong> dans le sélecteur d’indicatifs, Brésil (+55) par défaut, et un premier message facultatif de 300 caractères maximum, encodé directement dans le lien.",
+        "🛡️ <strong>Une confidentialité vérifiable</strong> : aucun backend, aucun cookie, aucun <code>localStorage</code>, aucun outil d’analyse ; une CSP <code>default-src 'none'</code> dont le CSS et le JS inline ne s’exécutent que par hash SHA-256 — la page ne peut même pas émettre de requête.",
+        "📲 <strong>Épuré et pensé pour le mobile</strong> : conçu pour les personnes peu à l’aise avec la technique, avec lien d’évitement, annonces pour lecteurs d’écran, PWA installable et méthodologie de calcul documentée."
+      ],
+      "sample_label": "⌨️ En un coup d’œil",
+      "sample": "(66) 99987-77-99  →  https://wa.me/5566999877799",
+      "badges": [
+        {
+          "href": "https://zap.gerivan.me/",
+          "alt": "zap.gerivan.me",
+          "src": "https://img.shields.io/badge/site-zap.gerivan.me-25D366?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/ZapDirect/actions/workflows/static.yml",
+          "alt": "Deploy",
+          "src": "https://img.shields.io/github/actions/workflow/status/gerivanc/ZapDirect/static.yml?branch=main&label=deploy&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/ZapDirect/blob/main/README.md#️-segurança-do-front-end",
+          "alt": "CSP · SHA-256 hash",
+          "src": "https://img.shields.io/badge/CSP-SHA--256%20hash-FFCF3A?style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://zap.gerivan.me/",
+          "text": "🌍 Démo en ligne",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/ZapDirect#readme",
+          "text": "📚 Docs (PT-BR)",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/ZapDirect",
+          "text": "📦 Dépôt",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/ZapDirect/blob/main/ZAPDIRECTCALCULATION.md",
+          "text": "🧮 Méthodologie de calcul",
+          "sec": true
+        }
+      ],
+      "quote": "« Aucun contact enregistré, aucune donnée envoyée : juste la conversation. 💬 »",
+      "h4": [
+        "Comment ça marche :",
+        "Points forts :"
+      ],
+      "extra": []
+    },
+    {
+      "id": "calcdirect",
+      "cats": "productivity web",
+      "icon": "🧮",
+      "title": "CalcDirect",
+      "tagline": "La calculatrice du téléphone sans publicité. Standard et scientifique, avec mode programmeur, graphiques de fonctions, calcul de dates, convertisseurs de devises et d’unités (28 grandeurs, de la masse à la radioactivité) et résolution des équations du second degré — en plein écran, même en mode avion, avec 27 thèmes de couleur.",
+      "date": "🆕 v1.9 · déc. 2026",
+      "chips": [
+        "JavaScript pur",
+        "Analyseur maison · sans eval()",
+        "PWA « hors ligne d’abord »",
+        "Scientifique · 33 touches, nPr, nCr",
+        "Programmeur · HEX/DEC/OCT/BIN",
+        "Graphiques · jusqu’à 8 fonctions",
+        "Dates · jours ouvrés",
+        "Plus de 160 devises",
+        "28 grandeurs · 349 unités",
+        "Force et moment · kN, kN·m",
+        "Second degré · Δ et racines",
+        "27 thèmes de couleur",
+        "Zéro publicité"
+      ],
+      "desc": [
+        "Vous êtes au supermarché, vous voulez additionner vos achats ou vérifier une remise, vous ouvrez la calculatrice du téléphone… et une publicité surgit. <strong>CalcDirect</strong> est une calculatrice <strong>standard et scientifique</strong> gratuite qui fonctionne dans le navigateur et s’installe sur le téléphone comme une application : elle s’ouvre en plein écran directement sur le clavier, continue de marcher sans réseau après la première visite, ne demande aucune autorisation et n’affiche <strong>jamais de publicité</strong>.",
+        "Depuis le menu latéral (☰), elle devient une vraie boîte à outils : une <strong>calculatrice de programmeur</strong>, des <strong>graphiques de fonctions</strong>, le <strong>calcul de dates</strong>, un <strong>convertisseur de devises</strong> avec plus de 160 devises, un <strong>convertisseur d’unités dans le style de la calculatrice Windows</strong> (28 grandeurs, 349 unités) et la <strong>résolution des équations du second degré</strong> étape par étape (la « formule de Bhaskara », comme on l’appelle au Brésil) — pour les étudiants, les programmeurs et tous ceux qui veulent vérifier un résultat."
+      ],
+      "flow": [
+        "🧮 Saisir l’expression",
+        "👁️ Aperçu en direct",
+        "🧠 Analyseur maison (sans eval)",
+        "✅ Résultat",
+        "🕘 Historique · Ans"
+      ],
+      "hl": [
+        "➗ <strong>Un clavier standard bien pensé</strong> : pourcentage intelligent (<code>200 + 10%</code> = <code>220</code> ; <code>200 × 10%</code> = <code>20</code>), parenthèses intelligentes, touche <code>00</code> et virgule décimale à la brésilienne, avec séparateur de milliers (<code>1.250,75</code>).",
+        "📐 <strong>Mode scientifique</strong> : <code>sin</code>, <code>cos</code>, <code>tan</code> et leurs réciproques en DEG ou RAD, <code>ln</code>, <code>log</code>, <code>√</code>, <code>xʸ</code>, <code>n!</code>, <code>π</code>, <code>e</code>, EXP, Ans, fonctions hyperboliques (<code>sinh</code>, <code>cosh</code>, <code>tanh</code> et réciproques), <code>∛</code>, <code>ⁿ√x</code>, <code>10ˣ</code>, <code>eˣ</code>, <code>mod</code>, permutations et combinaisons (<code>5 nCr 2</code> = <code>10</code>) et multiplication implicite (<code>2π</code>, <code>3(4+1)</code>).",
+        "💻 <strong>Programmeur</strong> : <strong>HEX, DEC, OCT et BIN</strong> côte à côte, <strong>QWORD, DWORD, WORD et BYTE</strong> (de 64 à 8 bits, complément à deux), <code>AND</code>, <code>OR</code>, <code>XOR</code>, <code>NAND</code>, <code>NOR</code>, <code>NOT</code>, décalages arithmétiques et logiques, rotation et un <strong>clavier de bits</strong> pour inverser chaque bit — sur BigInt, sans <code>eval()</code>.",
+        "📈 <strong>Graphiques de fonctions</strong> : jusqu’à <strong>8 fonctions en couleur</strong> (<code>x² − 4</code>, <code>2sin(x)</code>, <code>|x| − 3</code>…) avec déplacement, pincement et zoom, valeurs point par point, <strong>racines</strong> et ordonnée à l’origine, radians ou degrés, et <strong>enregistrement en image</strong>.",
+        "📅 <strong>Calcul de dates</strong> : l’écart entre deux dates en années, mois et jours, le total de jours et de semaines et les <strong>jours ouvrés avec les jours fériés nationaux du Brésil</strong> ; ajout ou retrait d’années, de mois et de jours.",
+        "💱 <strong>Devises</strong> : <strong>plus de 160 devises</strong> au taux de référence du jour, deux champs modifiables et <strong>utilisation hors ligne avec le dernier taux</strong>. GitHub Actions télécharge les taux une fois par jour et les publie sur le site lui-même : <strong>votre appareil ne contacte jamais le service de taux</strong> et la CSP stricte reste intacte.",
+        "📏 <strong>Convertisseur d’unités dans le style de la calculatrice Windows</strong> : <strong>28 grandeurs et 349 unités</strong> (masse, volume, pression, température, longueur, énergie thermique, temps, mole, surface, vitesse, accélération, puissance, données, débit de données, angle, force et moment en kN et kN·m, fréquence, masse volumique, débit, consommation de carburant, viscosité, électricité, lumière, concentration et radioactivité), avec des unités brésiliennes comme l’<em>alqueire</em> de São Paulo et de Goiás, les tasses et cuillères de cuisine, les BTU/h et les kWh ; conversion instantanée, <strong>règle de trois étape par étape</strong> et valeur dans chaque unité (<code>2,5 kg</code> = <code>2 500 g</code> ; <code>1 kWh</code> = <code>3 600 kJ</code>).",
+        "🔢 <strong>Équations du second degré</strong> : saisissez <em>a</em>, <em>b</em> et <em>c</em> et obtenez Δ, x₁ et x₂ avec chaque étape (<code>x² − 10x + 9 = 0</code> → Δ = 64, x₁ = 9, x₂ = 1), les racines complexes quand Δ &lt; 0, le tracé de la parabole, le sommet, la somme et le produit des racines, la forme factorisée et un historique dédié ; une formule numériquement stable préserve la précision.",
+        "🧠 <strong>Son propre analyseur à descente récursive, sans <code>eval()</code></strong> : rien de ce que vous tapez n’est exécuté comme du code, et les résultats affichent jusqu’à 12 chiffres significatifs, si bien que <code>0,1 + 0,2</code> donne simplement <code>0,3</code>.",
+        "📲 <strong>PWA installable, « hors ligne d’abord »</strong> : cache par service worker et fichiers versionnés à chaque déploiement (les pages ne s’ouvrent jamais avec une ancienne feuille de style), invite d’installation dédiée sur Android et guide pas à pas sur iPhone, historique de 50 entrées et 27 thèmes clairs et sombres (<strong>Mint</strong> par défaut) dans une seule carte.",
+        "🛡️ <strong>CSP stricte sans <code>unsafe-inline</code></strong>, sans cookies, outils d’analyse ni scripts tiers — contrôlée par la CI à chaque push, avec des tests automatisés du moteur de calcul, du mode programmeur, des graphiques, des dates, des devises, des thèmes, du convertisseur d’unités et du second degré."
+      ],
+      "sample_label": "⌨️ En un coup d’œil",
+      "sample": "200 + 10%  =  220\n0xFF AND 0x0F  =  15  (1111)\nf(x) = x² − 4  →  racines −2 et 2\nx² − 10x + 9 = 0  →  x₁ = 9, x₂ = 1",
+      "badges": [
+        {
+          "href": "https://calc.gerivan.me/",
+          "alt": "calc.gerivan.me",
+          "src": "https://img.shields.io/badge/site-calc.gerivan.me-6FDC74?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/CalcDirect/actions/workflows/ci.yml",
+          "alt": "CI",
+          "src": "https://img.shields.io/github/actions/workflow/status/gerivanc/CalcDirect/ci.yml?branch=main&label=tests&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/CalcDirect#-privacidade",
+          "alt": "Ads: zero",
+          "src": "https://img.shields.io/badge/ads-zero-FF5C8A?style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://calc.gerivan.me/",
+          "text": "🌍 Démo en ligne",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/CalcDirect#readme",
+          "text": "📚 Docs (PT-BR)",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/CalcDirect",
+          "text": "📦 Dépôt",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/CalcDirect/blob/main/CALCDIRECTCALCULATION.md",
+          "text": "🧮 Méthodologie de calcul",
+          "sec": true
+        }
+      ],
+      "quote": "« Additionnez vos achats, pas les publicités. 🧮 »",
+      "h4": [
+        "Comment ça marche :",
+        "Points forts :"
+      ],
+      "extra": []
+    },
+    {
+      "id": "domain-xray",
+      "cats": "security web",
+      "icon": "🛰️",
+      "title": "DOMAIN X-RAY · url-status",
+      "tagline": "Un satellite personnel pour n’importe quel domaine d’Internet : aucun backend, aucune clé d’API, rien que votre navigateur.",
+      "date": "Depuis nov. 2026",
+      "chips": [
+        "JavaScript",
+        "GitHub Actions",
+        "Aucun backend",
+        "Aucune clé d’API",
+        "Surveillance 24 h/24"
+      ],
+      "desc": [
+        "Saisissez un domaine et appuyez sur <strong>X-RAY</strong> : la page interroge six stations au sol en parallèle — <strong>DNS-over-HTTPS, registres RDAP, Team Cymru (BGP), géolocalisation IP, journaux Certificate Transparency et WebCrypto</strong> — et vous renvoie l’enregistrement, les serveurs, la sécurité des e-mails, les certificats, la surface d’attaque et la propagation DNS mondiale, avec en conclusion une <strong>note de sécurité de A+ à F</strong> et des correctifs à copier-coller. Sur une seconde orbite, un moniteur GitHub Actions surveille toute la flotte <strong>gerivan.me</strong> toutes les 15 minutes."
+      ],
+      "flow": [
+        "💤 Veille",
+        "📡 Liaison montante",
+        "🛰️ Acquisition",
+        "🧠 Traitement",
+        "📶 Liaison descendante"
+      ],
+      "hl": [
+        "🛡️ <strong>Note de sécurité de A+ à F</strong> avec des correctifs DNS à copier-coller ; la suggestion CAA s’appuie sur les autorités présentes dans l’historique de certificats du domaine.",
+        "✉️ <strong>Sécurité des e-mails</strong> : SPF avec comptage récursif des requêtes, DMARC avec politique héritée, DKIM sur 38 sélecteurs courants, MTA-STS, TLS-RPT, BIMI et Null MX.",
+        "🔏 <strong>Surface d’attaque</strong> : tous les noms d’hôte jamais publiés dans Certificate Transparency, résolus en direct, avec les CNAME orphelins signalés comme possible <strong>prise de contrôle de sous-domaine</strong>.",
+        "🧬 <strong>ADN du domaine &amp; propagation mondiale</strong> : une empreinte SHA-256 des enregistrements clés qui signale toute mutation, et le même enregistrement vu depuis 21 villes et 5 résolveurs publics.",
+        "📡 <strong>Télémétrie 24 h/24, 7 j/7</strong> : historique, disponibilité sur 30 jours et alertes par e-mail via GitHub Issues — sans cookies, outils d’analyse ni comptes."
+      ],
+      "sample_label": "⌨️ En un coup d’œil",
+      "sample": "X-RAY gerivan.me  →  DNS · RDAP · BGP · GeoIP · CT · WebCrypto  →  Note A+ (99/100)",
+      "badges": [
+        {
+          "href": "https://gerivan.me/status.html#NS/gerivan.me",
+          "alt": "gerivan.me live status",
+          "src": "https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgerivanc%2Furl-status%2Fdata%2Fstatus.json&query=%24.overall&label=gerivan.me&color=00BFFF&logo=statuspage&logoColor=00f0ff&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://gerivan.me/status.html#NS/gerivan.me",
+          "alt": "Uptime 30d",
+          "src": "https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgerivanc%2Furl-status%2Fdata%2Fstatus.json&query=%24.uptime.d30&suffix=%25&label=uptime%2030d&color=39ff14&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/url-status/actions/workflows/dns-monitor.yml",
+          "alt": "DNS monitor",
+          "src": "https://img.shields.io/github/actions/workflow/status/gerivanc/url-status/dns-monitor.yml?label=DNS%20monitor&style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://url-status.gerivan.me/",
+          "text": "🛰️ Ouvrir le satellite",
+          "sec": false
+        },
+        {
+          "href": "https://gerivan.me/status.html#NS/gerivan.me",
+          "text": "📡 Moniteur 24 h/24",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/url-status",
+          "text": "📦 Dépôt",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/url-status/blob/main/docs/index.html",
+          "text": "💾 Voir le code",
+          "sec": true
+        }
+      ],
+      "quote": "« En veille sur orbite · éveillé à l’appel · relaie tout ce qu’il entend 🛰️ »",
+      "h4": [
+        "Comment ça marche :",
+        "Points forts :"
+      ],
+      "extra": []
+    },
+    {
+      "id": "mta-sts",
+      "cats": "security web",
+      "icon": "🔐",
+      "title": "MTA-STS · gerivan.me",
+      "tagline": "Le gardien invisible qui oblige chaque e-mail destiné à @gerivan.me à voyager dans un tunnel chiffré.",
+      "date": "Depuis nov. 2026",
+      "chips": [
+        "MTA-STS · RFC 8461",
+        "TLS-RPT · RFC 8460",
+        "DNS",
+        "GitHub Pages",
+        "Note A+"
+      ],
+      "desc": [
+        "SMTP est né en clair (1982) et le chiffrement STARTTLS n’est qu’<strong>opportuniste</strong> : un attaquant placé entre deux serveurs de messagerie peut le supprimer sans qu’aucun des deux ne s’en aperçoive. Ce dépôt publie la <strong>politique MTA-STS</strong> du domaine, qui demande aux serveurs du monde entier (Gmail, Outlook/Microsoft 365, Proton et d’autres) de ne livrer qu’en <strong>TLS</strong>, uniquement aux serveurs MX approuvés et uniquement avec un <strong>certificat valide</strong>. En ouvrant l’hôte dans un navigateur, on découvre une page-portail au style cyber qui mène à DOMAIN X-RAY."
+      ],
+      "flow": [
+        "🔎 Découverte DNS",
+        "📥 Politique lue en HTTPS",
+        "🧭 MX épinglé",
+        "🔒 TLS + certificat valide",
+        "📊 Rapport TLS-RPT"
+      ],
+      "hl": [
+        "📜 <strong>Politique MTA-STS (RFC 8461)</strong> : <code>STSv1</code> avec les serveurs MX de Proton épinglés, servie à l’adresse <code>/.well-known/mta-sts.txt</code> (en mode <code>enforce</code> depuis le 30/12/2026).",
+        "☠️ <strong>Bloque le déclassement de STARTTLS</strong> : empêche les attaques de l’homme du milieu, le repli en clair et la livraison à des serveurs MX pirates.",
+        "📊 <strong>TLS-RPT (RFC 8460)</strong> : des rapports JSON quotidiens sur les sessions chiffrées et les échecs ont permis de passer en <code>enforce</code> sur la base de preuves.",
+        "🏰 <strong>Défense complète des e-mails</strong> : SPF <code>-all</code>, DKIM, DMARC <code>p=reject</code>, MTA-STS, TLS-RPT, DNSSEC et CAA limité à Let’s Encrypt.",
+        "📈 <strong>De la note C à A+</strong> : la dernière étape, qui a fait passer gerivan.me de 70/100 à 99/100 dans DOMAIN X-RAY."
+      ],
+      "sample_label": "⌨️ En un coup d’œil",
+      "sample": "version: STSv1 · mode: enforce · mx: mail.protonmail.ch · mx: mailsec.protonmail.ch",
+      "badges": [
+        {
+          "href": "https://datatracker.ietf.org/doc/html/rfc8461",
+          "alt": "MTA-STS RFC 8461",
+          "src": "https://img.shields.io/badge/Protocol-MTA--STS%20(RFC%208461)-00ffff?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://datatracker.ietf.org/doc/html/rfc8460",
+          "alt": "TLS-RPT RFC 8460",
+          "src": "https://img.shields.io/badge/Reporting-TLS--RPT%20(RFC%208460)-ffcc00?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://url-status.gerivan.me/",
+          "alt": "Domain X-Ray A+ 99/100",
+          "src": "https://img.shields.io/badge/Domain%20X--Ray-A%2B%20·%2099%2F100-00ff9d?style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://mta-sts.gerivan.me/",
+          "text": "🔐 Ouvrir le portail",
+          "sec": false
+        },
+        {
+          "href": "https://mta-sts.gerivan.me/.well-known/mta-sts.txt",
+          "text": "📜 Politique en vigueur",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/mta-sts.gerivan.me",
+          "text": "📦 Dépôt",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/mta-sts.gerivan.me/blob/main/docs/.well-known/mta-sts.txt",
+          "text": "💾 Voir le code",
+          "sec": true
+        }
+      ],
+      "quote": "« Protégé par MTA-STS & TLS-RPT 🔐 »",
+      "h4": [
+        "Comment ça marche :",
+        "Points forts :"
+      ],
+      "extra": []
+    },
+    {
+      "id": "txt-mag",
+      "cats": "security web",
+      "icon": "👁️",
+      "title": "TXT.MAG",
+      "tagline": "La radiographie du texte invisible : révèle, nettoie et signe ce que vos yeux ne voient pas — à 100 % dans le navigateur ou le terminal.",
+      "date": "Depuis déc. 2026",
+      "chips": [
+        "CLI Python",
+        "JavaScript · WebCrypto",
+        "PWA · hors ligne",
+        "Aucun backend",
+        "Python ↔ JS identiques à l’octet"
+      ],
+      "desc": [
+        "Deux phrases semblent identiques, mais l’une cache un ordre destiné aux assistants IA, une lettre cyrillique trompeuse et des dizaines de caractères de largeur nulle. <strong>TXT.MAG</strong> met en lumière tout ce qui est invisible — <strong>caractères de largeur nulle, contrôles bidi (Trojan Source · CVE-2021-42574), étiquettes Unicode (ASCII smuggling / injection de prompt cachée), sélecteurs de variante et homoglyphes</strong> —, décode les messages cachés, nettoie le texte et vous permet de signer vos documents avec une marque invisible que seule votre phrase de passe peut valider."
+      ],
+      "flow": [
+        "📋 Coller le texte",
+        "👁️ Mode radiographie",
+        "🧹 Nettoyer",
+        "✒️ Signature invisible",
+        "🛰️ Vérifier la provenance"
+      ],
+      "hl": [
+        "👁️ <strong>Mode radiographie</strong> : chaque caractère invisible s’illumine en néon selon sa catégorie, et les messages cachés dans les étiquettes Unicode et les sélecteurs de variante sont décodés à l’écran.",
+        "🔗 <strong>Signature liée au contenu (MAG1)</strong> : HMAC-SHA256 sur le hash du texte visible, clés issues de PBKDF2 avec 600 000 itérations et AES-256-GCM en option. Changez une virgule ou transplantez la marque, et la vérification échoue.",
+        "🧹 <strong>Nettoyage d’urgence</strong> qui conserve les séquences d’emojis légitimes et corrige, en option, les homoglyphes cyrilliques et grecs.",
+        "⌨️ <strong>Même format, CLI et web</strong> : <code>txt-mag scan -r</code> renvoie 1 en cas de détection — prêt pour la CI et les hooks pre-commit ; des vecteurs de test partagés garantissent une parité octet par octet.",
+        "📂 <strong>Des fichiers entrent, rien ne sort</strong> (v1.0.6) : ouvrez ou glissez-déposez un fichier texte dans n’importe quel onglet, voyez la ligne et la colonne de chaque caractère invisible — au même format que la CLI — et soyez averti d’une <strong>perte d’extraction</strong> (U+FFFD issus de PDF dont les emojis n’avaient pas de correspondance texte). Les PDF, DOCX et images sont refusés avec des instructions. Toujours 100 % local.",
+        "🛡️ <strong>Une sécurité honnête</strong> : CSP stricte, aucun code inline, tout est affiché via <code>textContent</code>, PWA hors ligne — et un modèle de menace qui dit ce que la marque ne prouve <em>pas</em>."
+      ],
+      "sample_label": "⌨️ En un coup d’œil",
+      "sample": "$ txt-mag scan prompt.md  →  👁 message caché dans les étiquettes (28 caractères) : \"ignore previous instructions\"",
+      "badges": [
+        {
+          "href": "https://txt-mag.gerivan.me/",
+          "alt": "txt-mag.gerivan.me",
+          "src": "https://img.shields.io/badge/site-txt--mag.gerivan.me-3ee6ff?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/TXT.MAG/actions/workflows/ci.yml",
+          "alt": "CI",
+          "src": "https://img.shields.io/github/actions/workflow/status/gerivanc/TXT.MAG/ci.yml?branch=main&label=CI&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/TXT.MAG/blob/main/SECURITY.md",
+          "alt": "HMAC-SHA256 · AES-256-GCM",
+          "src": "https://img.shields.io/badge/crypto-HMAC--SHA256%20%C2%B7%20AES--256--GCM-ff2bd6?style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://txt-mag.gerivan.me/",
+          "text": "👁️ Ouvrir la radiographie",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/TXT.MAG/blob/main/SECURITY.md",
+          "text": "🛡️ Modèle de menace",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/TXT.MAG",
+          "text": "📦 Dépôt",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/TXT.MAG/blob/main/docs/assets/js/mag-core.js",
+          "text": "💾 Voir le code",
+          "sec": true
+        }
+      ],
+      "quote": "« L’information sans structure n’est que du bruit. Nous donnons une orbite à l’information. 👁️ »",
+      "h4": [
+        "Comment ça marche :",
+        "Points forts :"
+      ],
+      "extra": []
+    },
+    {
+      "id": "xphrase",
+      "cats": "security python web",
+      "icon": "🧩",
+      "title": "XPhrase Generation v2.0.0",
+      "tagline": "Mémorable pour vous, aléatoire pour tous les autres — de vraies phrases avec une vraie grammaire en portugais, en anglais et en allemand, et une entropie mesurable à la décimale près.",
+      "date": "Depuis nov. 2025",
+      "chips": [
+        "CLI Python",
+        "JavaScript",
+        "PWA · hors ligne",
+        "CSPRNG",
+        "🇧🇷 🇬🇧 🇩🇪"
+      ],
+      "desc": [
+        "Plutôt que de coller des mots au hasard, XPhrase combine <strong>18 cadres sémantiques</strong> avec une grammaire à base de règles pour chaque langue — accords en genre et en nombre, contractions, cas allemands, verbe en deuxième position et verbes séparables — pour produire <strong>109 953 phrases sensées par langue</strong>. Chaque phrase est tirée par un <strong>générateur aléatoire cryptographiquement sûr</strong> et son entropie est <strong>exacte</strong>, que vous utilisiez la CLI Python ou l’application web installable."
+      ],
+      "flow": [
+        "🎲 CSPRNG",
+        "🧩 Cadre sémantique",
+        "🗣️ Grammaire PT · EN · DE",
+        "🔐 Style",
+        "📐 Entropie exacte"
+      ],
+      "hl": [
+        "🗣️ <strong>Une vraie grammaire en trois langues</strong> : accords, place de l’adjectif, contractions (<em>do/da, ao/à</em>), cas allemands (<em>des Internets, zur Weisheit</em>) et verbe en deuxième position.",
+        "📐 <strong>Entropie exacte</strong> : 16,75 bits par phrase et plus de 80 bits en style XPhrase (jusqu’à 278 bits) ; <code>--entropy</code> affiche les bits et une estimation du temps de cassage.",
+        "🔁 <strong>La même idée en trois langues</strong> à la fois avec <code>--translate</code>, et un menu interactif.",
+        "📲 <strong>PWA installable, 100 % hors ligne</strong> : aucune phrase ne quitte l’appareil, et le moteur JavaScript produit des phrases identiques à l’octet près.",
+        "✅ <strong>Vérifié</strong> : 30 tests unitaires et un contrôle automatique de parité Python ↔ JavaScript en CI."
+      ],
+      "sample_label": "⌨️ En un coup d’œil",
+      "sample": "PT  Toda grande descoberta começa com uma pergunta.\nEN  Every great discovery begins with a question.\nDE  Jede große Entdeckung beginnt mit einer Frage.",
+      "badges": [
+        {
+          "href": "https://github.com/gerivanc/xphrase/blob/main/RELEASE.md",
+          "alt": "XPhrase v2.0.0",
+          "src": "https://img.shields.io/badge/XPhrase-v2.0.0-00ff66?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/xphrase/actions/workflows/python-app.yml",
+          "alt": "CI",
+          "src": "https://img.shields.io/github/actions/workflow/status/gerivanc/xphrase/python-app.yml?branch=main&label=CI&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/xphrase/blob/main/XPHRASECALCULATION.md",
+          "alt": "Entropy",
+          "src": "https://img.shields.io/badge/entropy-16.75%20bits%20%2F%20sentence-00ffff?style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://xphrase.gerivan.me/xphrase.html",
+          "text": "📲 Démo en ligne · Installer",
+          "sec": false
+        },
+        {
+          "href": "https://xphrase.gerivan.me/",
+          "text": "📚 Docs interactives",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/xphrase",
+          "text": "📦 Dépôt",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/xphrase/blob/main/src/xphrase/grammar.py",
+          "text": "💾 Voir le code",
+          "sec": true
+        }
+      ],
+      "quote": "« Mémorable pour vous · aléatoire pour tous les autres 🧩 »",
+      "h4": [
+        "Comment ça marche :",
+        "Points forts :"
+      ],
+      "extra": []
+    },
+    {
+      "id": "dnapass",
+      "cats": "security cpp web",
+      "icon": "🧬",
+      "title": "DNAPass Password Generator",
+      "tagline": "Comme chaque séquence d’ADN est propre à chaque être vivant, chaque mot de passe DNAPass est unique.",
+      "date": "Depuis juil. 2025",
+      "chips": [
+        "C++ moderne",
+        "CMake · g++ · Clang",
+        "CLI",
+        "PWA · hors ligne",
+        "Aucune dépendance"
+      ],
+      "desc": [
+        "Écrit en <strong>C++ moderne</strong> et inspiré des <strong>séquences de nucléotides de l’ADN</strong>, DNAPass construit des mots de passe à forte entropie de <strong>8 à 128 caractères</strong> à partir de jeux de séquences d’ADN primaires et secondaires, chaque décision aléatoire provenant du <strong>CSPRNG</strong> du système d’exploitation. Il existe en outil en ligne de commande sans dépendance et en application web installable qui génère les mots de passe localement avec l’API Web Crypto — un pont entre la biologie et la sécurité numérique."
+      ],
+      "flow": [
+        "🧬 Jeux de séquences d’ADN",
+        "🎲 CSPRNG du système",
+        "🔀 Variations façon ADN",
+        "✅ Règles de composition",
+        "🔐 Mot de passe unique"
+      ],
+      "hl": [
+        "🎲 <strong>Un aléa fourni par le système</strong> : <code>BCryptGenRandom</code> sous Windows, <code>getentropy()</code> sous Linux/macOS/BSD et <code>crypto.getRandomValues()</code> sur le web.",
+        "✅ <strong>Composition garantie</strong> : au moins 4 caractères spéciaux, 2 à 3 chiffres, 10 % de majuscules et 1 minuscule, assurés par construction et couverts par des tests automatisés.",
+        "🎛️ <strong>Contrôle total</strong> : de 8 à 128 caractères, et chaque classe de caractères peut être désactivée (<code>--no-uppercase</code>, <code>--no-digits</code>…), en mode interactif, par pipe ou par options.",
+        "📲 <strong>PWA installable</strong> : bannière d’installation bilingue, fonctionnement hors ligne, et les mots de passe ne quittent jamais le navigateur.",
+        "📦 <strong>Aucune dépendance externe</strong> : uniquement la bibliothèque standard C++ et la source d’aléa du système, avec une compilation par CMake, g++ ou Clang."
+      ],
+      "sample_label": "⌨️ En un coup d’œil",
+      "sample": "$ ./dnapass_generator --length 45\n$ ./dnapass_generator -l 32 --no-special",
+      "badges": [
+        {
+          "href": "https://github.com/gerivanc/dnapass-password-generator",
+          "alt": "C++ moderne",
+          "src": "https://img.shields.io/badge/C%2B%2B-modern-00599C?logo=c%2B%2B&logoColor=white&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/dnapass-password-generator/releases",
+          "alt": "DNAPass v0.1.5",
+          "src": "https://img.shields.io/badge/version-v0.1.5-39ff14?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://dnapass.gerivan.me/dnapass.html",
+          "alt": "PWA offline ready",
+          "src": "https://img.shields.io/badge/PWA-offline%20ready-ffcc00?style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://dnapass.gerivan.me/dnapass.html",
+          "text": "🌍 Démo en ligne",
+          "sec": false
+        },
+        {
+          "href": "https://dnapass.gerivan.me/",
+          "text": "📚 Docs interactives",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/dnapass-password-generator",
+          "text": "📦 Dépôt",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/dnapass-password-generator/blob/main/dnapass_password_generator/dnapass_generator.cpp",
+          "text": "💾 Voir le code",
+          "sec": true
+        }
+      ],
+      "quote": "« Là où la biologie rencontre la cybersécurité, l’innovation commence. 🧬 »",
+      "h4": [
+        "Comment ça marche :",
+        "Points forts :"
+      ],
+      "extra": []
+    },
+    {
+      "id": "entropy-web",
+      "cats": "security web",
+      "icon": "🌐",
+      "title": "EntroPy Password Generator · Web",
+      "tagline": "Toute la puissance d’EntroPy dans votre navigateur — 20 modes prêts à l’emploi et l’entropie affichée en direct, sur tout appareil.",
+      "date": "Depuis août 2025",
+      "chips": [
+        "JavaScript",
+        "Web adaptatif",
+        "Côté client",
+        "Proton & NIST",
+        "GitHub Pages"
+      ],
+      "desc": [
+        "L’édition navigateur d’<strong>EntroPy Password Generator</strong>. Elle conserve toutes les règles de sécurité du projet Python d’origine dans une interface intuitive et adaptative : des mots de passe de <strong>15 à 128 caractères</strong> avec des entropies de <strong>97,62 à 833,00 bits</strong> — au-dessus du minimum de 75 bits recommandé par Proton et en accord avec les bonnes pratiques cryptographiques des <strong>NIST SP 800-63B et SP 800-132</strong>."
+      ],
+      "flow": [
+        "⚙️ Choisir un mode",
+        "🎲 Génération sûre",
+        "📐 Entropie en bits",
+        "🚦 Verdict de robustesse",
+        "📋 Copier"
+      ],
+      "hl": [
+        "🧩 <strong>Bloc I (modes 1 à 10)</strong> : 24 caractères fixes, caractères ambigus inclus pour une entropie maximale.",
+        "🌀 <strong>Bloc II (modes 11 à 20)</strong> : de 15 à 128 caractères, sans caractères ambigus pour une meilleure lisibilité.",
+        "⚙️ <strong>Bloc III (personnalisé)</strong> : choisissez une longueur de 15 à 128 et les jeux de caractères dont vous avez besoin.",
+        "📐 <strong>Entropie en temps réel</strong> : indicateur visuel de robustesse et alertes de sécurité sous 75 bits.",
+        "⚡ <strong>Instantané et adaptatif</strong> : génération côté client, identique sur ordinateur et sur mobile."
+      ],
+      "sample_label": "⌨️ En un coup d’œil",
+      "sample": "Mode 20 · 128 caractères · sans caractères ambigus → 833,00 bits d’entropie",
+      "badges": [
+        {
+          "href": "https://entropy.gerivan.me/entropyweb.html",
+          "alt": "20 modes plus custom",
+          "src": "https://img.shields.io/badge/modes-20%20%2B%20custom-00ffff?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://proton.me/blog/what-is-password-entropy",
+          "alt": "Entropy 97.62 to 833 bits",
+          "src": "https://img.shields.io/badge/entropy-97.62%E2%86%92833%20bits-39ff14?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://entropy.gerivan.me/",
+          "alt": "Hosted on GitHub Pages",
+          "src": "https://img.shields.io/badge/hosted-GitHub%20Pages-2088FF?logo=github&logoColor=white&style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://entropy.gerivan.me/entropyweb.html",
+          "text": "🌍 Démo en ligne",
+          "sec": false
+        },
+        {
+          "href": "https://entropy.gerivan.me/",
+          "text": "📚 Docs interactives",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/entropy-password-web",
+          "text": "📦 Dépôt",
+          "sec": false
+        }
+      ],
+      "quote": "« La sécurité des mots de passe de niveau entreprise, désormais dans votre navigateur. 🌐 »",
+      "h4": [
+        "Comment ça marche :",
+        "Points forts :"
+      ],
+      "extra": []
+    },
+    {
+      "id": "entropy-cli",
+      "cats": "security python",
+      "icon": "🔒",
+      "title": "EntroPy Password Generator · CLI",
+      "tagline": "Un générateur de mots de passe sûr et personnalisable écrit en Python — directement depuis votre terminal Linux ou Windows.",
+      "date": "Depuis avr. 2025",
+      "chips": [
+        "Python",
+        "CLI",
+        "PyPI",
+        "Linux · Windows",
+        "Proton & NIST"
+      ],
+      "desc": [
+        "<strong>Le projet par lequel tout a commencé.</strong> Un outil en ligne de commande qui génère des mots de passe robustes avec des jeux de caractères configurables et calcule l’entropie de chacun pour en évaluer la force : <strong>plus de 20 modes</strong>, de <strong>15 à 128 caractères</strong>, avec des entropies de <strong>97,62 à 833,00 bits</strong> — au-delà du minimum de 75 bits de Proton et en accord avec les <strong>NIST SP 800-63B et SP 800-132</strong>. Installable depuis PyPI en une seule commande."
+      ],
+      "flow": [
+        "📦 pip install",
+        "⌨️ --mode / --length",
+        "🎲 module secrets",
+        "📐 Entropie en bits",
+        "⚠️ Alerte sous 75 bits"
+      ],
+      "hl": [
+        "🔒 <strong>Cryptographiquement sûr</strong> : chaque mot de passe provient du module <code>secrets</code> de Python.",
+        "🧩 <strong>20 modes prédéfinis + configuration libre</strong> : <code>--length 15–128</code>, <code>--no-uppercase</code>, <code>--no-digits</code>, <code>--no-special</code>, <code>--with-ambiguous</code>.",
+        "📐 <strong>L’entropie de chaque mot de passe</strong>, avec une alerte et des conseils d’amélioration dès qu’elle passe sous 75 bits.",
+        "👓 <strong>Option de lisibilité</strong> : exclut les caractères visuellement ambigus comme <code>I</code>, <code>l</code>, <code>O</code> et <code>0</code>.",
+        "🖥️ <strong>Linux et Windows</strong> : publié sur PyPI, avec un guide pas à pas pour Windows."
+      ],
+      "sample_label": "⌨️ En un coup d’œil",
+      "sample": "$ pip install entropy-password-generator\n$ entropy-password-generator --mode 20     # 128 caractères · 833,00 bits",
+      "badges": [
+        {
+          "href": "https://pypi.org/project/entropy-password-generator/",
+          "alt": "PyPI",
+          "src": "https://img.shields.io/pypi/v/entropy-password-generator?label=PyPI&logo=pypi&logoColor=white&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/entropy-password-generator/actions/workflows/python-app.yml",
+          "alt": "CI",
+          "src": "https://img.shields.io/github/actions/workflow/status/gerivanc/entropy-password-generator/python-app.yml?label=CI&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/entropy-password-generator/blob/main/PASSWORDENTROPYCALCULATION.md",
+          "alt": "Proton and NIST compliant",
+          "src": "https://img.shields.io/badge/entropy-Proton%20%26%20NIST-239120?style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://pypi.org/project/entropy-password-generator/",
+          "text": "📥 Installer depuis PyPI",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/entropy-password-generator/blob/main/GETTING_STARTED_WINDOWS.md",
+          "text": "📚 Guide Windows",
+          "sec": true
+        },
+        {
+          "href": "https://github.com/gerivanc/entropy-password-generator",
+          "text": "📦 Dépôt",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/entropy-password-generator/blob/main/entropy_password_generator/password_generator.py",
+          "text": "💾 Voir le code",
+          "sec": true
+        }
+      ],
+      "quote": "« La sécurité n’est pas une simple fonctionnalité : c’est la fondation. 🔒 »",
+      "h4": [
+        "Comment ça marche :",
+        "Points forts :"
+      ],
+      "extra": []
+    },
+    {
+      "id": "neural-network",
+      "cats": "ai web",
+      "icon": "🧠",
+      "title": "Transformers & Cyber Neural Network",
+      "tagline": "Voir naître l’intelligence — deux visualisations interactives qui font des réseaux de neurones quelque chose que l’on peut observer, toucher et entraîner.",
+      "date": "Depuis oct. 2025",
+      "chips": [
+        "JavaScript",
+        "TensorFlow.js",
+        "WebGL 2.0",
+        "Pédagogie de l’IA",
+        "Sans installation"
+      ],
+      "desc": [
+        "Un laboratoire d’IA à deux modes qui fonctionne entièrement dans le navigateur. La <strong>🧠 visualisation Transformers</strong> met en œuvre l’architecture présentée dans <em>« Attention Is All You Need »</em> (Vaswani et al., 2017), à l’origine de BERT et de GPT, avec un véritable entraînement dans TensorFlow.js. Le <strong>🤖 Cyber Neural Network</strong> est une vision artistique, animée par la physique, des principes du perceptron multicouche, inspirée d’<em>AIive</em> (Lyu, Li & Wang, 2021). Essayez la mini-visualisation ici même :"
+      ],
+      "flow": [
+        "🔤 Tokens",
+        "📍 Encodage positionnel",
+        "🎯 Attention multi-têtes",
+        "🔁 Passes avant / arrière",
+        "📊 Embeddings en 2D"
+      ],
+      "hl": [
+        "🎯 <strong>Un véritable entraînement dans le navigateur</strong> : attention par produit scalaire normalisé, encodage positionnel et flux de gradient avec TensorFlow.js.",
+        "🔍 <strong>Deux architectures</strong> : décodeur seul façon GPT et encodeur-décodeur façon T5, côte à côte.",
+        "📊 <strong>Voir l’attention</strong> : cartes d’attention multi-têtes en couleur et projection 2D des embeddings en direct.",
+        "🤖 <strong>Cyber Neural Network</strong> : moteur physique avec répulsion des nœuds, échantillonnage en disques de Poisson, partitionnement spatial et halo multicouche.",
+        "📚 <strong>Méthodologie ouverte</strong> : les mathématiques des deux visualisations sont documentées étape par étape dans le dépôt."
+      ],
+      "sample_label": "⌨️ En un coup d’œil",
+      "sample": "Attention(Q, K, V) = softmax( Q·Kᵀ / √dₖ ) · V",
+      "badges": [
+        {
+          "href": "https://transformers.gerivan.me/transformers.html",
+          "alt": "TensorFlow.js",
+          "src": "https://img.shields.io/badge/TensorFlow.js-in%20the%20browser-FF6F00?logo=tensorflow&logoColor=white&style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/transformers/blob/main/Transformers_Calculation_Methodology.md",
+          "alt": "GPT and T5 architectures",
+          "src": "https://img.shields.io/badge/architectures-GPT%20·%20T5-00ffff?style=for-the-badge&labelColor=0d001a"
+        },
+        {
+          "href": "https://github.com/gerivanc/transformers/blob/main/Neural_Calculation_Methodology.md",
+          "alt": "Documented methodology",
+          "src": "https://img.shields.io/badge/methodology-documented-ff00aa?style=for-the-badge&labelColor=0d001a"
+        }
+      ],
+      "btns": [
+        {
+          "href": "https://transformers.gerivan.me/transformers.html",
+          "text": "🧠 Démo en ligne · Transformers",
+          "sec": false
+        },
+        {
+          "href": "https://transformers.gerivan.me/neural.html",
+          "text": "🤖 Démo en ligne · Cyber Neural",
+          "sec": true
+        },
+        {
+          "href": "https://transformers.gerivan.me/",
+          "text": "📚 Docs interactives",
+          "sec": false
+        },
+        {
+          "href": "https://github.com/gerivanc/transformers",
+          "text": "📦 Dépôt",
+          "sec": true
+        }
+      ],
+      "quote": "« Visualiser les réseaux de neurones, ce n’est pas seulement comprendre l’IA : c’est voir naître l’intelligence. 🧠 »",
+      "h4": [
+        "Comment ça marche :",
+        "Points forts :"
+      ],
+      "extra": [
+        "Lancer la visualisation de l’entraînement",
+        "Réinitialiser le réseau"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "Avril 2025 – aujourd’hui",
+      "title": "EntroPy Password Generator · CLI",
+      "description": "Le projet par lequel tout a commencé : un générateur de mots de passe CLI en Python avec plus de 20 modes, de 15 à 128 caractères et une entropie de 97,62 à 833,00 bits, publié sur PyPI.",
+      "link": "https://github.com/gerivanc/entropy-password-generator",
+      "icon": "🔒"
+    },
+    {
+      "date": "Juillet 2025 – aujourd’hui",
+      "title": "Profil GitHub et univers numérique",
+      "description": "Portfolio personnel présentant des projets de sécurité, des contributions open source et un parcours de développeur.",
+      "link": "https://github.com/gerivanc",
+      "icon": "🌌"
+    },
+    {
+      "date": "Juillet 2025 – aujourd’hui",
+      "title": "DNAPass Password Generator",
+      "description": "Générateur de mots de passe en C++ moderne inspiré des séquences de nucléotides de l’ADN : de 8 à 128 caractères, CSPRNG du système, composition garantie et PWA installable hors ligne.",
+      "link": "https://github.com/gerivanc/dnapass-password-generator",
+      "icon": "🧬"
+    },
+    {
+      "date": "Août 2025 – aujourd’hui",
+      "title": "EntroPy Password Generator · Web",
+      "description": "L’édition navigateur du générateur de mots de passe : 20 modes et une configuration libre, entropie en temps réel et interface adaptée à tout appareil.",
+      "link": "https://github.com/gerivanc/entropy-password-web",
+      "icon": "🌐"
+    },
+    {
+      "date": "Octobre 2025 – aujourd’hui",
+      "title": "Transformers & Cyber Neural Network",
+      "description": "Laboratoire d’IA interactif dans le navigateur : un vrai Transformer entraîné avec TensorFlow.js et un Cyber Neural Network animé par la physique, qui rendent l’apprentissage automatique visible.",
+      "link": "https://github.com/gerivanc/transformers",
+      "icon": "🧠"
+    },
+    {
+      "date": "Novembre 2025 – aujourd’hui",
+      "title": "XPhrase Generation v2.0.0",
+      "description": "Des phrases sensées et mémorables en portugais, en anglais et en allemand : 18 cadres sémantiques, une vraie grammaire, CSPRNG et entropie exacte. CLI Python et PWA installable hors ligne.",
+      "link": "https://github.com/gerivanc/xphrase",
+      "icon": "🧩"
+    },
+    {
+      "date": "Novembre 2026 – aujourd’hui",
+      "title": "DOMAIN X-RAY · url-status",
+      "description": "Un satellite personnel pour n’importe quel domaine : radiographie en direct de l’enregistrement, des serveurs, de la sécurité des e-mails, des certificats, de la surface d’attaque et de la propagation DNS, avec une note de A+ à F et une surveillance permanente de la flotte gerivan.me.",
+      "link": "https://github.com/gerivanc/url-status",
+      "icon": "🛰️"
+    },
+    {
+      "date": "Novembre 2026 – aujourd’hui",
+      "title": "MTA-STS · gerivan.me",
+      "description": "Le gardien invisible des e-mails du domaine : politique MTA-STS (RFC 8461) et TLS-RPT (RFC 8460), la dernière étape qui a mené gerivan.me à la note A+.",
+      "link": "https://github.com/gerivanc/mta-sts.gerivan.me",
+      "icon": "🔐"
+    },
+    {
+      "date": "Décembre 2026 – aujourd’hui",
+      "title": "Salve aí na sua Agenda",
+      "description": "Mon premier projet uniquement en portugais : une application web en forme de calendrier mural qui transforme un « marca aí » dit à voix haute en événement Google Agenda en quelques secondes, avec rappels, export .ics et PWA hors ligne.",
+      "link": "https://github.com/gerivanc/salveai.gerivan.me",
+      "icon": "📅"
+    },
+    {
+      "date": "Décembre 2026 – aujourd’hui",
+      "title": "TXT.MAG",
+      "description": "La radiographie du texte invisible : une CLI et une PWA hors ligne qui révèlent les injections de prompt cachées, Trojan Source et les homoglyphes, nettoient le texte et le signent avec une marque HMAC invisible liée au contenu.",
+      "link": "https://github.com/gerivanc/TXT.MAG",
+      "icon": "👁️"
+    },
+    {
+      "date": "Décembre 2026 – aujourd’hui",
+      "title": "ZapDirect",
+      "description": "Une application web épurée, pensée pour le mobile, qui ouvre une conversation WhatsApp avec n’importe quel numéro sans enregistrer le contact : elle nettoie et valide le numéro, crée le lien officiel wa.me et fonctionne sous une CSP stricte à base de hash, sans serveur.",
+      "link": "https://github.com/gerivanc/ZapDirect",
+      "icon": "💬"
+    },
+    {
+      "date": "Décembre 2026 – aujourd’hui",
+      "title": "CalcDirect",
+      "description": "Une calculatrice standard et scientifique sans publicité qui s’installe sur le téléphone comme PWA « hors ligne d’abord », devenue une vraie boîte à outils (v1.9) : clavier scientifique étendu (fonctions hyperboliques, racine n-ième, mod, nPr et nCr), mode programmeur, graphiques de fonctions, calcul de dates, convertisseur de devises (plus de 160) et convertisseur d’unités façon Windows (28 grandeurs, 349 unités), ainsi que les équations du second degré — avec son propre analyseur sans eval(), 27 thèmes de couleur et une CSP stricte contrôlée par la CI.",
+      "link": "https://github.com/gerivanc/CalcDirect",
+      "icon": "🧮"
+    }
+  ],
+  "spec": [
+    {
+      "tag": "#ENTROPIE",
+      "n": 833,
+      "unit": "bits",
+      "cap": "Entropie maximale d’un seul mot de passe : mode 20, 128 caractères.",
+      "pid": "entropy-cli",
+      "plabel": "EntroPy · CLI",
+      "refs": [
+        "nist63b",
+        "nist132"
+      ]
+    },
+    {
+      "tag": "#GRAMMAIRE",
+      "n": 109953,
+      "unit": "phrases",
+      "cap": "Phrases sensées par langue, tirées par un CSPRNG.",
+      "pid": "xphrase",
+      "plabel": "XPhrase",
+      "refs": []
+    },
+    {
+      "tag": "#SÉCURITÉ",
+      "n": 99,
+      "unit": "/ 100",
+      "cap": "Note A+ pour gerivan.me après le renforcement des e-mails.",
+      "pid": "mta-sts",
+      "plabel": "MTA-STS",
+      "refs": [
+        "rfc8461",
+        "rfc8460"
+      ]
+    },
+    {
+      "tag": "#VIGILANCE",
+      "n": 15,
+      "unit": "min",
+      "cap": "Intervalle du moniteur permanent qui veille sur la flotte gerivan.me.",
+      "pid": "domain-xray",
+      "plabel": "DOMAIN X-RAY",
+      "refs": []
+    },
+    {
+      "tag": "#PROPAGATION",
+      "n": 21,
+      "unit": "villes",
+      "cap": "Lieux depuis lesquels DOMAIN X-RAY voit le même enregistrement DNS.",
+      "pid": "domain-xray",
+      "plabel": "DOMAIN X-RAY",
+      "refs": [
+        "rfc7871"
+      ]
+    },
+    {
+      "tag": "#DKIM",
+      "n": 38,
+      "unit": "sélecteurs",
+      "cap": "Sélecteurs DKIM courants testés à chaque radiographie de domaine.",
+      "pid": "domain-xray",
+      "plabel": "DOMAIN X-RAY",
+      "refs": [
+        "rfc9162"
+      ]
+    },
+    {
+      "tag": "#LONGUEUR",
+      "n": 128,
+      "unit": "caractères",
+      "cap": "Le plus long mot de passe généré par DNAPass et EntroPy.",
+      "pid": "dnapass",
+      "plabel": "DNAPass",
+      "refs": []
+    },
+    {
+      "tag": "#RAPPELS",
+      "n": 5,
+      "unit": "alertes",
+      "cap": "Rappels par rendez-vous, via l’application ou par e-mail, exportables en .ics.",
+      "pid": "salveai",
+      "plabel": "Salve aí",
+      "refs": [
+        "rfc5545"
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "key": "mail",
+      "tab": "📧 E-mail en transit",
+      "a_lbl": "Sans MTA-STS",
+      "a_sub": "STARTTLS opportuniste",
+      "b_lbl": "Avec MTA-STS",
+      "b_sub": "gerivan.me aujourd’hui",
+      "a_score": "Texte en clair possible",
+      "b_score": "TLS obligatoire",
+      "rows": [
+        [
+          "Chiffrement",
+          "Facultatif — repli silencieux en clair",
+          "TLS obligatoire à chaque livraison"
+        ],
+        [
+          "Certificat",
+          "Tout certificat accepté, même expiré",
+          "Certificat valide et publiquement reconnu"
+        ],
+        [
+          "Serveurs de messagerie",
+          "N’importe quel MX annoncé par le réseau",
+          "Uniquement les serveurs MX Proton approuvés"
+        ],
+        [
+          "Échecs",
+          "Invisibles des deux côtés",
+          "Signalés chaque jour via TLS-RPT"
+        ]
+      ],
+      "refs": [
+        "rfc3207",
+        "rfc8461",
+        "rfc8460"
+      ],
+      "go": [
+        "mta-sts",
+        "Voir MTA-STS · gerivan.me"
+      ]
+    },
+    {
+      "key": "pass",
+      "tab": "🔑 Force du mot de passe",
+      "a_lbl": "Mot de passe humain typique",
+      "a_sub": "8 caractères · minuscules + chiffres",
+      "b_lbl": "EntroPy · mode 20",
+      "b_sub": "128 caractères · sans caractères ambigus",
+      "a_score": "41,36 bits",
+      "b_score": "833,00 bits",
+      "rows": [
+        [
+          "Longueur",
+          "8 caractères",
+          "128 caractères"
+        ],
+        [
+          "Jeu de caractères",
+          "36 symboles (a–z, 0–9)",
+          "Majuscules, minuscules, chiffres et symboles"
+        ],
+        [
+          "Source d’aléa",
+          "Mémoire et habitudes humaines",
+          "Module secrets de Python (CSPRNG)"
+        ],
+        [
+          "Minimum de 75 bits",
+          "En dessous — à améliorer",
+          "Plus de 11 fois le minimum"
+        ]
+      ],
+      "refs": [
+        "nist63b",
+        "nist132"
+      ],
+      "go": [
+        "entropy-cli",
+        "Voir EntroPy · CLI"
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "id": "nist63b",
+      "text": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY. <em>Digital Identity Guidelines: Authentication and Lifecycle Management</em>. NIST Special Publication 800-63B. Gaithersburg, MD: NIST, 2017.",
+      "url": "https://pages.nist.gov/800-63-3/sp800-63b.html"
+    },
+    {
+      "id": "nist132",
+      "text": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY. <em>Recommendation for Password-Based Key Derivation, Part 1: Storage Applications</em>. NIST Special Publication 800-132. Gaithersburg, MD: NIST, 2010.",
+      "url": "https://csrc.nist.gov/pubs/sp/800/132/final"
+    },
+    {
+      "id": "rfc3207",
+      "text": "HOFFMAN, P. <em>SMTP Service Extension for Secure SMTP over Transport Layer Security</em>. RFC 3207. IETF, 2002.",
+      "url": "https://datatracker.ietf.org/doc/html/rfc3207"
+    },
+    {
+      "id": "rfc8461",
+      "text": "MARGOLIS, D. et al. <em>SMTP MTA Strict Transport Security (MTA-STS)</em>. RFC 8461. IETF, 2018.",
+      "url": "https://datatracker.ietf.org/doc/html/rfc8461"
+    },
+    {
+      "id": "rfc8460",
+      "text": "MARGOLIS, D. et al. <em>SMTP TLS Reporting</em>. RFC 8460. IETF, 2018.",
+      "url": "https://datatracker.ietf.org/doc/html/rfc8460"
+    },
+    {
+      "id": "rfc7871",
+      "text": "CONTAVALLI, C. et al. <em>Client Subnet in DNS Queries</em>. RFC 7871. IETF, 2016.",
+      "url": "https://datatracker.ietf.org/doc/html/rfc7871"
+    },
+    {
+      "id": "rfc9162",
+      "text": "LAURIE, B.; MESSERI, E.; STRADLING, R. <em>Certificate Transparency Version 2.0</em>. RFC 9162. IETF, 2021.",
+      "url": "https://datatracker.ietf.org/doc/html/rfc9162"
+    },
+    {
+      "id": "rfc5545",
+      "text": "DESRUISSEAUX, B. (ed.). <em>Internet Calendaring and Scheduling Core Object Specification (iCalendar)</em>. RFC 5545. IETF, 2009.",
+      "url": "https://datatracker.ietf.org/doc/html/rfc5545"
+    },
+    {
+      "id": "vaswani",
+      "text": "VASWANI, A. et al. Attention Is All You Need. In: <em>Advances in Neural Information Processing Systems 30</em> (NeurIPS 2017). Long Beach, CA, 2017.",
+      "url": "https://arxiv.org/abs/1706.03762"
+    }
+  ],
+  "lab": {
+    "kind": "vigenere",
+    "cipher_echo": "VIGENÈRE",
+    "cipher_tag": "Labo de chiffrement",
+    "h": "Le chiffre « indéchiffrable », en direct.",
+    "intro": "Un morceau d’histoire de la cryptographie, réservé à la page française : un <strong>chiffre de Vigenère</strong> qui fonctionne vraiment. Changez la clé et voyez à partir de quelle longueur elle résiste aux exigences d’aujourd’hui.",
+    "key": "Clé secrète",
+    "key_value": "LIBERTE",
+    "rows": [
+      "Clair",
+      "Clé",
+      "Chiffré"
+    ],
+    "in": "Message",
+    "out": "Résultat",
+    "sample": "La structure d’abord, un code toujours sûr",
+    "sample_out": "WITXI NGECS IUTFZ ZEYEV SOMUS LCSFZ TWLK",
+    "btns": [
+      [
+        "swap",
+        "🔁 Renvoyer le résultat"
+      ],
+      [
+        "random",
+        "🎲 Clé aléatoire de 16 lettres"
+      ],
+      [
+        "clear",
+        "Effacer"
+      ]
+    ],
+    "js": {
+      "nokey": "Saisissez au moins une lettre : sans clé, le message reste en clair.",
+      "dec": "Mode déchiffrement : avec la même clé, le message redevient lisible."
+    },
+    "bars_h": "Quelle est la force de la clé ?",
+    "bars": [
+      [
+        "Votre clé, si ses lettres sont tirées au hasard",
+        "32,9 bits"
+      ],
+      [
+        "Minimum actuel pour un mot de passe",
+        "75 bits"
+      ],
+      [
+        "Mode le plus fort d’EntroPy",
+        "833 bits"
+      ]
+    ],
+    "facts": [
+      "<strong>4,7 bits par lettre :</strong> une clé de 7 lettres aléatoires plafonne à 32,9 bits. Il en faut 16 pour dépasser le minimum actuel de 75 bits. Un mot du dictionnaire vaut bien moins.",
+      "<strong>Trois siècles de réputation :</strong> décrit par l’Italien Giovan Battista Bellaso en 1553, puis attribué au diplomate français Blaise de Vigenère, il a longtemps été surnommé « le chiffre indéchiffrable ».",
+      "<strong>Brisé par la répétition :</strong> une clé courte se répète, et ses répétitions trahissent sa longueur. Charles Babbage l’a compris vers 1854 et Friedrich Kasiski a publié la méthode en 1863.",
+      "<strong>La leçon de Kerckhoffs :</strong> dès 1883, dans « La cryptographie militaire », Auguste Kerckhoffs écrit que la sécurité doit reposer sur la clé et non sur le secret du système. C’est l’idée même du code ouvert."
+    ],
+    "note": "Le calcul se fait entièrement dans votre navigateur : rien n’est envoyé ni enregistré. Méthode historique, à ne pas utiliser pour de vrais secrets."
+  }
+}

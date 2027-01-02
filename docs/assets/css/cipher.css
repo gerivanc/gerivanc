@@ -1,0 +1,42 @@
+/* gerivan.me · cipher lab (German and French pages) */
+.cipher { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; margin-top: 2rem; align-items: start; }
+.ci-rig { padding: 1.5rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.3rem; }
+.ci-set { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+.ci-f { display: grid; gap: .3rem; min-width: 0; }
+.ci-f > span { font-size: .92rem; color: var(--mute); }
+.ci-w { grid-column: 1 / -1; }
+.ci-f select, .ci-f input, .ci-f textarea, .ci-out { width: 100%; min-height: 44px; padding: .5rem .7rem; font: 700 1.05rem/1.5 var(--f-mono); color: var(--text); background: var(--bg2); border: 1.5px solid var(--line); border-radius: 3px; }
+.ci-f input { letter-spacing: .08em; text-transform: uppercase; }
+.ci-f input[aria-invalid="true"] { border-color: var(--bad); }
+.ci-f textarea { resize: vertical; font-weight: 400; }
+.ci-out { display: block; color: var(--c2); min-height: 5.6rem; overflow-wrap: anywhere; letter-spacing: .06em; }
+[data-theme="light"] .ci-out { color: var(--c); }
+.ci-win { display: flex; justify-content: center; gap: .8rem; }
+.ci-win b { width: 3rem; height: 3.6rem; display: grid; place-items: center; font: 900 1.8rem/1 var(--f-disp); color: var(--c); background: var(--bg); border: 1.5px solid var(--line); border-radius: 4px; box-shadow: inset 0 .7rem .7rem -.5rem rgba(0, 0, 0, .6), inset 0 -.7rem .7rem -.5rem rgba(0, 0, 0, .6), var(--glow); }
+[data-theme="light"] .ci-win b { box-shadow: none; }
+.ci-lamps, .ci-keys { display: grid; grid-template-columns: minmax(0, 1fr); gap: .4rem; }
+.ci-lamps p, .ci-keys p { display: flex; justify-content: center; gap: clamp(.2rem, .8vw, .45rem); }
+.ci-lamps i, .ci-keys button { flex: 0 1 2.75rem; min-width: 0; display: grid; place-items: center; border-radius: 50%; aspect-ratio: 1; font-family: var(--f-disp); font-weight: 700; font-style: normal; font-size: .85rem; }
+.ci-lamps i { color: var(--dim); background: var(--bg2); border: 1px solid var(--line-soft); transition: background .15s, color .15s; }
+.ci-lamps i.on { color: #1b1200; background: var(--warn); box-shadow: 0 0 22px var(--warn); }
+[data-theme="light"] .ci-lamps i.on { color: #fff; }
+.ci-keys button { color: var(--text); border: 1.5px solid var(--line); background: var(--panel2); }
+.ci-keys button:hover { border-color: var(--c); color: var(--c); } .ci-keys button:active { background: var(--c); color: #001218; }
+.ci-side { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.1rem; min-width: 0; }
+.ci-btns { display: flex; flex-wrap: wrap; gap: .6rem; }
+.ci-msg { margin: 0; } .ci-msg:empty { display: none; }
+.ci-rows { padding: 1.1rem 1.2rem; display: grid; gap: .5rem; }
+.ci-rows p { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); align-items: baseline; gap: .8rem; }
+.ci-rows span { color: var(--mute); font-size: .92rem; }
+.ci-rows b { font-family: var(--f-mono); white-space: pre; overflow: hidden; }
+.ci-rows p:nth-child(2) b { color: var(--warn); } .ci-rows p:nth-child(3) b { color: var(--c); }
+.ci-bars { display: grid; gap: .9rem; }
+.ci-bars li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .25rem 1rem; }
+.ci-bars li > div { grid-column: 1 / -1; grid-row: 2; height: 10px; background: var(--bg2); border: 1px solid var(--line-soft); }
+.ci-bars i { display: block; height: 100%; width: 0; background: var(--ok); transition: width .5s; }
+.ci-bars i.low { background: var(--bad); }
+.ci-facts { margin-top: 2rem; }
+[data-motion="off"] .ci-bars i, [data-motion="off"] .ci-lamps i { transition: none; }
+@media (max-width: 1080px) { .cipher { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .ci-rig { padding: 1.1rem .9rem; } .ci-rows p { grid-template-columns: 1fr; gap: 0; } .ci-keys button { border-radius: 6px; aspect-ratio: auto; min-height: 44px; } }
+@media print { .ci-keys, .ci-btns, .ci-lamps { display: none; } }

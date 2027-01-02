@@ -1,0 +1,57 @@
+{
+  "name": "Gerivan Costa · gerivan.me",
+  "short_name": "gerivan.me",
+  "description": "Des outils sûrs en open source — l’univers numérique de Gerivan Costa.",
+  "id": "/index-fr.html",
+  "start_url": "/index-fr.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "fr",
+  "categories": [
+    "developer",
+    "security",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/web-app-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Projets",
+      "url": "/index-fr.html#projects"
+    },
+    {
+      "name": "Chronologie",
+      "url": "/index-fr.html#timeline"
+    },
+    {
+      "name": "Contact",
+      "url": "/index-fr.html#contact"
+    }
+  ]
+}

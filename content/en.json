@@ -3,8 +3,6 @@
     "html_lang": "en",
     "og_locale": "en_US",
     "file": "index.html",
-    "alt_file": "index-pt.html",
-    "alt_lang": "pt-BR",
     "title": "Gerivan Costa — Building secure tools with open source",
     "description": "Gerivan Costa — developer passionate about security, science and creativity. Open-source password generators, domain & email defense, AI visualizers and more.",
     "skip": "Skip to content",
@@ -31,9 +29,6 @@
       ]
     ],
     "lang_label": "Language",
-    "lang_here": "EN",
-    "lang_other": "PT",
-    "lang_other_full": "Português",
     "a11y_btn": "Accessibility & display options",
     "theme_btn": "Toggle light / dark theme",
     "install_btn": "Install app",
@@ -388,7 +383,6 @@
     "ecosystem_p": "<a href=\"https://gerivan.me/\">gerivan.me</a> · <a href=\"https://github.com/gerivanc\">@gerivanc</a> · <a href=\"https://github.com/structura01\">@structura01</a> · <a href=\"https://structura01.github.io/structura/index.html\">STRUCTURA</a>",
     "lang_h": "Language Support",
     "lang_cur": "English — you are here!",
-    "lang_alt": "Versão em Português",
     "legal": [
       [
         "https://gerivan.me/privacy.html?lang=en",

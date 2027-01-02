@@ -28,6 +28,7 @@ import shutil
 import sys
 
 import sitekit
+from langs import LANGS, alternates, foot_list, menu
 from sitekit import E
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -92,7 +93,7 @@ def hud(pid, u):
     if pid == "salveai":
         return f'''<div class="hud-cal" data-hud="cal" data-months="{E(','.join(u['cal_months']))}" data-days="{E(','.join(u['cal_days']))}">
   <div class="cal-rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-  <div class="cal-sheet"><div class="cal-month">DEZ · 2026</div><div class="cal-day">14</div><div class="cal-wd">QUI</div>
+  <div class="cal-sheet"><div class="cal-month">{E(u['cal_months'][11])} · 2026</div><div class="cal-day">14</div><div class="cal-wd">{E(u['cal_days'][1])}</div>
   <div class="cal-ev"><span class="cal-dot"></span>{E(u['cal_event'])}</div></div>
   <div class="cal-sheet cal-tear" aria-hidden="true"><div class="cal-month">&nbsp;</div><div class="cal-day">13</div></div>
   <div class="cal-ok">{E(u['cal_sent'])}</div></div>'''
@@ -212,9 +213,9 @@ def asus_blocks(lang, d):
             out += f'<sup class="fn"><a href="#ref-{rid}"{anchor} aria-label="{E(u["refs_tag"])} {n}">[{n}]</a></sup>'
         return out
 
-    loc = "en-US" if lang == "en" else "pt-BR"
+    loc = LANGS[lang]["num"]
     def fmt(n):
-        return f"{n:,}".replace(",", "," if lang == "en" else ".")
+        return f"{n:,}".replace(",", LANGS[lang]["sep"])
 
     tiles = ""
     for s in d["spec"]:
@@ -252,13 +253,64 @@ def asus_blocks(lang, d):
     for r in d["refs"]:
         rid = r["id"]
         back = f' <a class="fn-back" href="#cite-{rid}" aria-label="{E(u["refs_back"])}">↩</a>' if rid in first else ""
-        items += (f'<li id="ref-{rid}">{r["text"]} {E(u["refs_link"])}: '
+        items += (f'<li id="ref-{rid}">{r["text"]} {E(u["refs_link"])}{LANGS[lang]["colon"]} '
                   f'<a href="{E(r["url"])}"{EXT}>{E(r["url"])}</a>.{back}</li>')
     refs = (f'<section class="sec reveal" id="refs" aria-labelledby="refs-title"><div class="wrap">'
             f'{section_head(u, "refs", E(u["refs_h"]), chr(60) + "p class=" + chr(34) + "sec-intro" + chr(34) + ">" + E(u["refs_intro"]) + "</p>")}'
             f'<details class="refs frame" open><summary>{E(u["refs_open"])} ({len(d["refs"])})</summary><ol class="refs-list">{items}</ol></details>'
             f'</div></section>')
     return spec, compare, refs
+
+
+# --------------------------------------------------------------------------- cipher lab (DE: Enigma I · FR: Vigenère)
+def cipher_lab(u, x):
+    """Optional section (content/<lang>.json -> "lab"): a working historic cipher with its key strength
+    measured against the 75-bit minimum used across the site. Runs only in the visitor's browser."""
+    sel = lambda name, label, opts, cur: (
+        f'<label class="ci-f"><span>{E(label)}</span><select data-ci="{name}">'
+        + "".join(f'<option{" selected" if o == cur else ""}>{o}</option>' for o in opts) + "</select></label>")
+    AZ = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    btns = "".join(f'<button type="button" class="btn btn-sm{" btn-ghost" if i else ""}" data-act="{a}">{E(t)}</button>' for i, (a, t) in enumerate(x["btns"]))
+    if x["kind"] == "enigma":
+        rot = "".join(sel(f"r{i}", l, ("I", "II", "III", "IV", "V"), ("I", "II", "III")[i]) for i, l in enumerate(x["rotors"]))
+        pos = "".join(sel(f"p{i}", l, AZ, "A") for i, l in enumerate(x["starts"]))
+        rows = ("QWERTZUIO", "ASDFGHJK", "PYXCVBNML")
+        lamps = "".join("<p>" + "".join(f'<i data-l="{c}">{c}</i>' for c in r_) + "</p>" for r_ in rows)
+        keys = "".join("<p>" + "".join(f'<button type="button" data-k="{c}">{c}</button>' for c in r_) + "</p>" for r_ in rows)
+        rig = (f'<div class="ci-set">{rot}{pos}<label class="ci-f ci-w"><span>{E(x["plug"])}</span><input data-ci="plug" value="AQ EP" maxlength="40" spellcheck="false" autocomplete="off" autocapitalize="characters"></label></div>'
+               f'<p class="ci-win" aria-hidden="true"><b data-w="0">A</b><b data-w="1">A</b><b data-w="2">A</b></p>'
+               f'<div class="ci-lamps" aria-hidden="true">{lamps}</div><div class="ci-keys" role="group" aria-label="{E(x["keys_label"])}">{keys}</div>')
+    else:
+        rig = (f'<div class="ci-set"><label class="ci-f ci-w"><span>{E(x["key"])}</span><input data-ci="key" value="{E(x["key_value"])}" maxlength="64" spellcheck="false" autocomplete="off" autocapitalize="characters"></label></div>'
+               f'<div class="ci-rows frame" aria-hidden="true">' + "".join(f'<p><span>{E(t)}</span><b data-row="{i}"></b></p>' for i, t in enumerate(x["rows"])) + "</div>")
+    bars = "".join(f'<li><span>{E(t)}</span><div><i data-bar="{i}"></i></div><b data-val="{i}">{E(v)}</b></li>' for i, (t, v) in enumerate(x["bars"]))
+    facts = "".join(f"<li>{t}</li>" for t in x["facts"])
+    head = section_head(dict(x), "cipher", E(x["h"]), f'<p class="sec-intro">{x["intro"]}</p>')
+    html_ = f'''
+<section class="sec reveal" id="cipher" aria-labelledby="cipher-title">
+  <div class="wrap">
+    {head}
+    <div class="cipher" data-cipher="{x["kind"]}" data-t=\'{E(json.dumps(x["js"], ensure_ascii=False))}\'>
+      <div class="frame ci-rig">{rig}</div>
+      <div class="ci-side">
+        <label class="ci-f"><span>{E(x["in"])}</span><textarea data-ci="in" rows="3" maxlength="400" spellcheck="false" autocomplete="off">{E(x["sample"])}</textarea></label>
+        <div class="ci-f"><span>{E(x["out"])}</span><output class="ci-out" data-ci="out" aria-live="polite">{E(x["sample_out"])}</output></div>
+        <div class="ci-btns">{btns}</div>
+        <p class="note ci-msg" role="status"></p>
+        <h3 class="h3c">{E(x["bars_h"])}</h3>
+        <ul class="ci-bars">{bars}</ul>
+      </div>
+    </div>
+    <ul class="hl ci-facts">{facts}</ul>
+    <p class="note dim">{E(x["note"])}</p>
+  </div>
+</section>
+'''
+    head_ = f'''
+<link rel="stylesheet" href="{A('/assets/css/cipher.css')}">
+<script src="{A('/assets/js/cipher.js')}" defer></script>'''
+    return html_, head_
+
 
 # --------------------------------------------------------------------------- GitHub numbers snapshot
 SNAP_FILE = os.path.join(ROOT, "content", "gh-snapshot.json")
@@ -299,19 +351,21 @@ PWA = None
 
 def fmt_date(iso, lang):
     y, m, d = (int(x) for x in iso.split("-"))
-    if lang == "pt":
+    if lang in ("pt", "fr"):
         return f"{d:02d}/{m:02d}/{y}"
+    if lang == "de":
+        return f"{d:02d}.{m:02d}.{y}"
     return ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][m - 1] + f" {d}, {y}"
 
 
 def pwa_card(lang):
-    """Top install card (PWA). Texts for both languages; the visitor picks EN or PT on the card."""
+    """Top install card (PWA). Texts for every language; the visitor picks one on the card."""
     p = PWA[lang]
-    langs = "".join(f'<button type="button" data-pl="{l}" aria-pressed="{"true" if l == lang else "false"}">{l.upper()}</button>' for l in ("en", "pt"))
+    langs = "".join(f'<button type="button" data-pl="{l}" data-url="/{x["path"]}" data-hl="{x["tag"]}" title="{x["name"]}" aria-pressed="{"true" if l == lang else "false"}">{l.upper()}</button>' for l, x in LANGS.items())
     return f"""<div class="pwa frame" id="pwa" role="dialog" aria-modal="false" aria-labelledby="pwaT" aria-describedby="pwaP" hidden data-page-lang="{lang}" data-pwa='{E(json.dumps(PWA, ensure_ascii=False))}'>
   <div class="pwa-top">
     <span class="pwa-logo" aria-hidden="true"><svg viewBox="0 0 512 512"><path class="b-f" d="M60 14H404L498 108V452L452 498H108L14 404V60Z"/><path class="b-g" d="M352 172L324 144H188L144 188V324L188 368H324L368 324V262H262"/></svg></span>
-    <div class="pwa-langs" role="group" aria-label="{E(PWA["en"]["lang_label"])} / {E(PWA["pt"]["lang_label"])}">{langs}</div>
+    <div class="pwa-langs" role="group" aria-label="{E(p["lang_label"])}">{langs}</div>
     <button type="button" class="pwa-x" id="pwaX" aria-label="{E(p["close"])}">✕</button>
   </div>
   <p class="pwa-t" id="pwaT">{E(p["title"])}</p>
@@ -334,14 +388,14 @@ def json_ld_graph(lang, d, order, P):
          "sameAs": ["https://github.com/gerivanc", "https://isni.org/isni/0000000530651370"],
          "knowsAbout": ["Cybersecurity", "Password security", "Entropy", "Email authentication", "SPF", "DKIM", "DMARC",
                         "MTA-STS", "FIDO2", "Python", "C++", "JavaScript"]},
-        {"@type": "WebSite", "@id": site_id, "url": SITE, "name": "gerivan.me", "inLanguage": ["en", "pt-BR"],
+        {"@type": "WebSite", "@id": site_id, "url": SITE, "name": "gerivan.me", "inLanguage": [l["tag"] for l in LANGS.values()],
          "author": {"@id": person_id}},
     ]
     for pid in order:
         p = P[pid]
         hrefs = [b["href"] for b in p["btns"]]
         repo = next((h for h in hrefs if re.fullmatch(r"https://github\.com/gerivanc/[^/#?]+", h)), None)
-        node = {"@type": "SoftwareSourceCode", "@id": SITE + ("" if lang == "en" else "index-pt.html") + "#" + pid,
+        node = {"@type": "SoftwareSourceCode", "@id": SITE + LANGS[lang]["path"] + "#" + pid,
                 "name": p["title"], "description": re.sub(r"<[^>]+>", "", p["tagline"]), "url": hrefs[0],
                 "author": {"@id": person_id}, "inLanguage": d["ui"]["html_lang"],
                 "keywords": ", ".join(p["chips"])}
@@ -428,16 +482,17 @@ def render(lang, d):
     axm = "".join(f'<li><span>{E(m)}</span><div class="ax-bar"><i data-axm="{i}"></i></div><b data-axv="{i}">0%</b></li>' for i, m in enumerate(u["axon_meters"]))
 
     sections_rail = [("top", "Gerivan"), ("welcome", u["welcome_tag"]), ("spec", u["spec_tag"]), ("awareness", u["aware_tag"]), ("projects", u["proj_tag"]), ("compare", u["cmp_tag"]),
+                     *([("cipher", d["lab"]["cipher_tag"])] if "lab" in d else []),
                      ("skills", u["skills_tag"]), ("axon", u["axon_tag"]), ("timeline", u["tl_tag"]), ("terminal", u["term_tag"]),
                      ("stats", u["stats_tag"]), ("contact", u["contact_tag"]), ("refs", u["refs_tag"])]
     rail = "".join(f'<li><a href="#{k}" data-sec="{k}"><span class="rl">{E(l)}</span></a></li>' for k, l in sections_rail)
 
     json_ld = json_ld_graph(lang, d, order, P)
 
-    alt_href = "index-pt.html" if lang == "en" else "index.html"
-    canon = SITE if lang == "en" else SITE + "index-pt.html"
-    other_canon = SITE + "index-pt.html" if lang == "en" else SITE
-    og_img = SITE + ("og-image.jpg" if lang == "en" else "og-image-pt.jpg")
+    L = LANGS[lang]
+    canon = SITE + L["path"]
+    og_img = SITE + L["og"]
+    lab_html, lab_head = cipher_lab(u, d["lab"]) if "lab" in d else ("", "")
 
     return f'''<!DOCTYPE html>
 <html lang="{u['html_lang']}" data-theme="dark" class="no-js">
@@ -453,9 +508,7 @@ def render(lang, d):
 <meta name="description" content="{E(u['description'])}">
 <meta name="author" content="Gerivan Costa dos Santos">
 <link rel="canonical" href="{canon}">
-<link rel="alternate" hreflang="{u['html_lang']}" href="{canon}">
-<link rel="alternate" hreflang="{u['alt_lang']}" href="{other_canon}">
-<link rel="alternate" hreflang="x-default" href="{SITE}">
+{alternates(SITE)}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="gerivan.me">
 <meta property="og:url" content="{canon}">
@@ -475,12 +528,12 @@ def render(lang, d):
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="gerivan.me">
-<link rel="manifest" href="/{"site.webmanifest" if lang == "en" else "site-pt.webmanifest"}">
+<link rel="manifest" href="/{L["manifest"]}">
 <link rel="preload" href="/fonts/orbitron-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{A('/assets/css/site.css')}">
 <script src="{A('/assets/js/prefs.js')}"></script>
-<script src="{A('/assets/js/site.js')}" defer></script>
+<script src="{A('/assets/js/site.js')}" defer></script>{lab_head}
 <script type="application/ld+json">{json_ld}</script>
 </head>
 <body>
@@ -501,7 +554,7 @@ def render(lang, d):
     <a class="tb-views" href="https://github.com/gerivanc"{EXT} title="{E(u['summary_alt'][3])}"><img src="https://komarev.com/ghpvc/?username=gerivanc&amp;style=for-the-badge&amp;color=3ee6ff&amp;labelColor=000000" alt="{E(u['summary_alt'][3])}" decoding="async" width="{KOMAREV_W}" height="28"></a>
     <nav class="tb-nav" aria-label="{E(u['rail_label'])}"><ul>{nav}</ul></nav>
     <div class="tb-act">
-      <a class="lang" href="{alt_href}" hreflang="{u['alt_lang']}" lang="{u['alt_lang']}" title="{E(u['lang_other_full'])}"><b>{u['lang_here']}</b><span aria-hidden="true">/</span>{u['lang_other']}<span class="sr"> — {E(u['lang_other_full'])}</span></a>
+      {menu(lang, E(PWA[lang]["lang_label"]))}
       <button class="ibtn" id="a11yBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="a11y" title="{E(u['a11y_btn'])}"><span aria-hidden="true">Aa</span><span class="sr">{E(u['a11y_btn'])}</span></button>
       <button class="ibtn" id="themeBtn" type="button" title="{E(u['theme_btn'])}"><span aria-hidden="true" class="th-i"></span><span class="sr">{E(u['theme_btn'])}</span></button>
       <button class="ibtn" id="installBtn" type="button" hidden title="{E(u['install_btn'])}"><span aria-hidden="true">⤓</span><span class="sr">{E(u['install_btn'])}</span></button>
@@ -544,7 +597,7 @@ def render(lang, d):
   <div class="wrap">
     {section_head(u, 'welcome', E(u['welcome_h']))}
     <div class="welcome-grid">
-      <blockquote class="big-quote frame"><p>“{E(u['welcome_quote'])}”</p></blockquote>
+      <blockquote class="big-quote frame"><p>{L['q'][0]}{E(u['welcome_quote'])}{L['q'][1]}</p></blockquote>
       <div class="prose"><p>{u['welcome_p1']}</p><p>{u['welcome_p2']}</p></div>
     </div>
     <div class="orbit-idx">{oidx}</div>
@@ -585,7 +638,7 @@ def render(lang, d):
 </section>
 
 {cmp_html}
-
+{lab_html}
 <section class="sec reveal" id="skills" aria-labelledby="skills-title">
   <div class="wrap">
     {section_head(u, 'skills', E(u['skills_h']))}
@@ -669,9 +722,9 @@ def render(lang, d):
 
 <footer class="foot">
   <div class="wrap">
-    <p class="foot-quote">“{E(u['foot_quote'])}”</p>
+    <p class="foot-quote">{L['q'][0]}{E(u['foot_quote'])}{L['q'][1]}</p>
     <div class="foot-grid">
-      <div><h2 class="foot-h">{E(u['lang_h'])}</h2><ul class="foot-lang"><li><span aria-current="page">{'🇺🇸' if lang == 'en' else '🇧🇷'} {E(u['lang_cur'])}</span></li><li><a href="{alt_href}" hreflang="{u['alt_lang']}">{'🇧🇷' if lang == 'en' else '🇺🇸'} {E(u['lang_alt'])}</a></li></ul></div>
+      <div><h2 class="foot-h">{E(u['lang_h'])}</h2><ul class="foot-lang">{foot_list(lang, E(u['lang_cur']))}</ul></div>
       <div><h2 class="foot-h">{E(u['license_h'])}</h2><p>{u['license_p']}</p><h2 class="foot-h">{E(u['ecosystem_h'])}</h2><p>{u['ecosystem_p']}</p></div>
       <nav aria-label="Legal"><ul class="foot-legal">{legal}</ul></nav>
     </div>
@@ -817,7 +870,9 @@ def page_404():
   <h1>ACCESS DENIED · ROUTE NOT FOUND</h1>
   <p>This path doesn't exist on gerivan.me — maybe it was never there, maybe it moved. Either way, nothing was leaked. 🔐</p>
   <p lang="pt-BR">Este caminho não existe em gerivan.me — talvez nunca tenha existido, talvez tenha mudado de lugar. De todo modo, nada vazou. 🔐</p>
-  <div class="pj-btns"><a class="btn" href="/">⟵ Return to base</a><a class="btn btn-ghost" href="/index-pt.html" lang="pt-BR">Voltar ao início</a></div>
+  <p lang="de">Diesen Pfad gibt es auf gerivan.me nicht. Vielleicht gab es ihn nie, vielleicht ist er umgezogen. So oder so: Es ist nichts durchgesickert. 🔐</p>
+  <p lang="fr">Ce chemin n’existe pas sur gerivan.me. Peut-être n’a-t-il jamais existé, peut-être a-t-il changé de place. Dans tous les cas, rien n’a fuité. 🔐</p>
+  <div class="pj-btns"><a class="btn" href="/">⟵ Return to base</a><a class="btn btn-ghost" href="/index-pt.html" lang="pt-BR">Voltar ao início</a><a class="btn btn-ghost" href="/index-de.html" lang="de">Zur Startseite</a><a class="btn btn-ghost" href="/index-fr.html" lang="fr">Retour à l’accueil</a></div>
 </main>
 </body>
 </html>
@@ -831,15 +886,10 @@ def robots_txt():
 
 
 def sitemap_xml():
-    pairs = [("", "index-pt.html")]
     legal = ["privacy.html", "terms.html", "code-of-conduct.html", "typing-animation.html"]
-    rows = []
-    for en, pt in pairs:
-        for loc in (en, pt):
-            rows.append(f"  <url><loc>{SITE}{loc}</loc>"
-                        f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{en}"/>'
-                        f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{SITE}{pt}"/>'
-                        f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{en}"/></url>')
+    alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l["tag"]}" href="{SITE}{l["path"]}"/>' for l in LANGS.values())
+    alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}"/>'
+    rows = [f'  <url><loc>{SITE}{l["path"]}</loc>{alts}</url>' for l in LANGS.values()]
     rows += [f"  <url><loc>{SITE}{p}</loc></url>" for p in legal]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
@@ -889,7 +939,7 @@ def main(argv=None):
     SNAP = gh_snapshot()
     with open(os.path.join(ROOT, "content", "pwa.json"), encoding="utf-8") as f:
         PWA = json.load(f)
-    for lang in ("en", "pt"):
+    for lang in ("en", "pt") if natal else LANGS:   # the Christmas texts only exist in EN and PT
         with open(os.path.join(ROOT, "content", lang + ".json"), encoding="utf-8") as f:
             d = json.load(f)
         if natal:
