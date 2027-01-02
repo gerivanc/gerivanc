@@ -26,5 +26,33 @@
     "ios": "No iPhone ou iPad: toque em Compartilhar ⬆️ no Safari e depois em “Adicionar à Tela de Início” ➕.",
     "ios_ok": "Entendi",
     "installed": "Instalado! Procure o gerivan.me entre os seus aplicativos. 🎉"
+  },
+  "de": {
+    "title": "Willkommen auf gerivan.me! 👋",
+    "text": "Installiere diese Website als App und hab Projekte, Sicherheitswerkzeuge und Neuigkeiten nur einen Fingertipp entfernt.",
+    "perks": ["⚡ Öffnet im eigenen Fenster – schnell und ohne Ablenkung", "📌 Ein Symbol auf dem Startbildschirm, in der Taskleiste oder im Startmenü", "🧹 Kein Konto nötig – jederzeit mit einem Klick deinstalliert"],
+    "question": "Möchtest du gerivan.me installieren?",
+    "yes": "⤓ App installieren",
+    "yes_other": "⤓ Auf Deutsch installieren",
+    "no": "Nicht jetzt",
+    "close": "Schließen",
+    "lang_label": "Sprache",
+    "ios": "Auf iPhone oder iPad: Tippe in Safari auf Teilen ⬆️ und dann auf „Zum Home-Bildschirm“ ➕.",
+    "ios_ok": "Verstanden",
+    "installed": "Installiert! Du findest gerivan.me jetzt bei deinen Apps. 🎉"
+  },
+  "fr": {
+    "title": "Bienvenue sur gerivan.me ! 👋",
+    "text": "Installez ce site comme une application et gardez les projets, les outils de sécurité et les nouveautés à portée de main.",
+    "perks": ["⚡ S’ouvre dans sa propre fenêtre — rapide et sans distraction", "📌 Une icône sur l’écran d’accueil, la barre des tâches ou le menu Démarrer", "🧹 Aucun compte nécessaire — désinstallation en un clic à tout moment"],
+    "question": "Voulez-vous installer gerivan.me ?",
+    "yes": "⤓ Installer l’application",
+    "yes_other": "⤓ Installer en français",
+    "no": "Pas maintenant",
+    "close": "Fermer",
+    "lang_label": "Langue",
+    "ios": "Sur iPhone ou iPad : touchez Partager ⬆️ dans Safari, puis « Sur l’écran d’accueil » ➕.",
+    "ios_ok": "Compris",
+    "installed": "C’est installé ! Retrouvez gerivan.me parmi vos applications. 🎉"
   }
 }

@@ -151,8 +151,29 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -3; pointer-even
 .tb-nav a:hover, .tb-nav a.on { color: var(--text); }
 .tb-nav a:hover::after, .tb-nav a.on::after { transform: scaleX(1); }
 .tb-act { display: flex; gap: .5rem; align-items: center; }
-.lang { display: inline-flex; align-items: center; gap: .3rem; height: 44px; padding: 0 .8rem; border: 1.5px solid var(--line); border-radius: 3px; text-decoration: none; color: var(--dim); font-family: var(--f-disp); font-size: .78rem; font-weight: 700; letter-spacing: .1em; }
-.lang b { color: var(--c); } .lang:hover { border-color: var(--c); color: var(--text); }
+/* language menu (DE · EN · FR · PT): <details>, works without JS */
+.lang { position: relative; }
+.lang summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: .45rem; height: 44px; padding: 0 .75rem; border: 1.5px solid var(--line); border-radius: 3px; color: var(--c); font-family: var(--f-disp); font-size: .78rem; font-weight: 700; letter-spacing: .1em; }
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary:hover, .lang[open] summary { border-color: var(--c); background: rgba(62, 230, 255, .12); }
+.lang summary b { color: inherit; }
+.lang svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.lang summary i { width: .45rem; height: .45rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); transition: transform .2s; }
+.lang[open] summary i { transform: translateY(2px) rotate(225deg); }
+.lang ul { position: absolute; right: 0; top: calc(100% + 8px); min-width: 13.5rem; padding: .4rem; background: var(--bg); border: 1.5px solid var(--c); border-radius: 4px; box-shadow: 0 18px 40px rgba(0, 0, 0, .55); }
+.lang li a { display: flex; align-items: center; gap: .9rem; min-height: 46px; padding: .4rem .8rem; border-radius: 3px; text-decoration: none; color: var(--text); font-size: 1.02rem; }
+.lang li b { min-width: 1.9rem; font-family: var(--f-disp); font-size: .78rem; letter-spacing: .1em; color: var(--c); }
+.lang li a:hover, .lang li a:focus-visible { background: rgba(62, 230, 255, .12); }
+.lang li a[aria-current]::after { content: "✓"; margin-left: auto; color: var(--ok); font-weight: 700; }
+@media (max-width: 560px) { .lang { position: static; } .lang ul { right: 12px; top: calc(100% + 6px); } } /* anchored to the bar, so it always fits the screen */
+@media (max-width: 400px) { .lang svg, .lang summary i { display: none; } .lang summary { padding: 0 .5rem; } .tb-act { gap: .15rem; } }
+/* long words (German compounds, large text sizes) wrap instead of leaving a phone screen */
+@media (max-width: 560px) { .hero-stats li { min-width: 0; } .hero-stats li, .prose, .big-quote, .c-card, .sec-title, .sec-intro, .pj-body, .arch li, .btn { hyphens: auto; overflow-wrap: anywhere; } .btn { white-space: normal; } }
+/* one discreet offer when the browser prefers another available language */
+.lang-sug { position: fixed; z-index: 950; left: 16px; bottom: 18px; width: min(23rem, 100vw - 92px); display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .6rem .8rem; padding: .9rem 1rem; background: var(--bg); border: 1.5px solid var(--c); border-radius: 4px; box-shadow: 0 18px 40px rgba(0, 0, 0, .55); font-size: 1rem; line-height: 1.45; }
+.lang-sug .btn { grid-column: 1; justify-self: start; }
+.lang-sug-x { grid-column: 2; grid-row: 1; width: 44px; height: 44px; color: var(--mute); } .lang-sug-x:hover { color: var(--c); }
+@media print { .lang-sug { display: none; } }
 .th-i::before { content: "☀"; font-size: 1.1rem; } [data-theme="light"] .th-i::before { content: "☾"; }
 .prog { position: absolute; left: 0; bottom: -1px; height: 2px; width: 0; background: linear-gradient(90deg, var(--v), var(--c), var(--c2)); box-shadow: var(--glow); }
 
@@ -526,7 +547,7 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -3; pointer-even
 .c-card { --cut: 28px; padding: 2rem; }
 .c-card h3 { font: 700 1.2rem var(--f-disp); color: var(--c); margin-bottom: 1.2rem; }
 .c-list { display: grid; gap: .9rem; margin-bottom: 1.3rem; }
-.c-list li { display: grid; grid-template-columns: 2rem 7rem 1fr; align-items: center; gap: .6rem; }
+.c-list li { display: grid; grid-template-columns: 2rem 8.2rem 1fr; align-items: center; gap: .6rem; }
 .ci-ico { font-size: 1.4rem; } .ci-k { color: var(--dim); font-family: var(--f-disp); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; } .ci-v { font-weight: 700; word-break: break-word; }
 
 /* ---------- footer ---------- */

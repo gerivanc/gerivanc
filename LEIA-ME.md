@@ -7,16 +7,17 @@ O GitHub Pages publica **somente a pasta `docs/`** deste repositório em https:/
 
 ```
 gerivanc/
-├── build_site.py        ← gera index.html, index-pt.html, 404.html, robots.txt, sitemap.xml, .well-known/security.txt
+├── build_site.py        ← gera index.html, index-de.html, index-fr.html, index-pt.html, 404.html, robots.txt, sitemap.xml, .well-known/security.txt
+├── langs.py             ← idiomas da página principal (DE · EN · FR · PT, em ordem alfabética)
 ├── build_legal.py       ← gera privacy.html, terms.html, code-of-conduct.html (EN + PT na mesma página)
 ├── legal_content.py     ← textos jurídicos (EN e PT) e datas de atualização
 ├── sitekit.py           ← funções comuns: versão por hash, verificação de CSP, selos locais
 ├── check_build.py       ← confere se docs/ é exatamente o que as fontes geram (usado no CI)
 ├── tests/test_site.py   ← testes de conteúdo e segurança (unittest, sem instalar nada)
 ├── content/
-│   ├── en.json · pt.json          ← TODOS os textos do site
+│   ├── de · en · fr · pt (.json)  ← TODOS os textos do site, um arquivo por idioma
 │   ├── xmas-en.json · xmas-pt.json← textos da edição de Natal
-│   ├── pwa.json                   ← card de instalação (EN/PT)
+│   ├── pwa.json                   ← card de instalação (4 idiomas)
 │   └── gh-snapshot.json           ← números do GitHub gravados na página
 └── docs/                ← o site publicado (nunca edite os .html gerados à mão)
 ```
@@ -60,7 +61,13 @@ Opções do `build_site.py`:
 
 ## Editar textos
 
-Nunca edite `index.html` / `index-pt.html` direto. Edite `content/en.json` ou `content/pt.json` e gere de novo.
+Nunca edite `index.html` / `index-pt.html` direto. Edite `content/en.json`, `content/pt.json`, `content/de.json` ou `content/fr.json` e gere de novo.
+
+- Mudou um texto em um idioma? Mude nos quatro: os testes conferem se todos têm a mesma estrutura.
+- Alemão usa "du"; francês usa "vous". As páginas jurídicas continuam em EN e PT.
+- A seção `"lab"` (só em `de.json` e `fr.json`) é o laboratório de cifras: Enigma na página alemã e Vigenère na
+  francesa (`docs/assets/js/cipher.js` e `docs/assets/css/cipher.css`).
+- Novo idioma: `langs.py`, `content/<código>.json`, `content/pwa.json` e `docs/site-<código>.webmanifest`.
 
 - Novo projeto: adicione um objeto em `"projects"` e o `id` dele na órbita certa em `"orbits"`.
 - Nova entrada na linha do tempo: adicione em `"timeline"`.

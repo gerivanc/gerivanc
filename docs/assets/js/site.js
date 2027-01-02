@@ -14,7 +14,7 @@
   function moving() { return R.getAttribute('data-motion') !== 'off'; }
   function dark() { return R.getAttribute('data-theme') !== 'light'; }
   function json(el, attr) { try { return JSON.parse(el.getAttribute(attr)); } catch (e) { return []; } }
-  var PT = /^pt/i.test(R.lang);
+  var COPIED = { en: 'Copied!', pt: 'Copiado!', de: 'Kopiert!', fr: 'Copié\u00a0!' }[R.lang.slice(0, 2)] || 'Copied!';
   var rnd = function (a, b) { return a + Math.random() * (b - a); };
 
   /* secure random integer in [0, n) without modulo bias */
@@ -44,6 +44,31 @@
   if (D.fonts && D.fonts.ready) D.fonts.ready.then(fitTopbar);
   var tbImg = $('.tb-views img'); if (tbImg && !tbImg.complete) tbImg.addEventListener('load', fitTopbar);
 
+  /* ---------------------------------------------------------------- language menu (DE · EN · FR · PT)
+     A <details> list, so it works without JS; here it also closes on Esc / outside click and remembers a
+     manual choice. Visitors whose browser prefers another available language get one discreet offer. */
+  var lm = $('#langMenu');
+  function nextLang() { var ls = $$('a', lm), i = ls.findIndex(function (a) { return a.hasAttribute('aria-current'); }); return ls[(i + 1) % ls.length]; }
+  if (lm) {
+    D.addEventListener('click', function (e) { if (lm.open && !lm.contains(e.target)) lm.open = false; });
+    lm.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lm.open) { e.stopPropagation(); lm.open = false; $('summary', lm).focus(); } });
+    $$('.lang a, .foot-lang a').forEach(function (a) { a.addEventListener('click', function () { store('lang-pick', '1'); }); });
+    (function offer() {
+      if (store('lang-pick') === '1') return;
+      var want = null;
+      (navigator.languages || [navigator.language || '']).some(function (l) { return (want = $('a[hreflang^="' + String(l).slice(0, 2).toLowerCase() + '"]', lm)); });
+      if (!want || want.hasAttribute('aria-current')) return;
+      var box = D.createElement('aside'), p = D.createElement('p'), go = D.createElement('a'), x = D.createElement('button');
+      box.className = 'lang-sug'; box.lang = want.lang; p.textContent = want.getAttribute('data-sug');
+      go.className = 'btn btn-sm'; go.href = want.getAttribute('href'); go.hreflang = want.hreflang; go.textContent = want.getAttribute('data-go');
+      x.type = 'button'; x.className = 'lang-sug-x'; x.textContent = '✕'; x.setAttribute('aria-label', want.getAttribute('data-no'));
+      function seen() { store('lang-pick', '1'); box.remove(); }
+      go.addEventListener('click', seen); x.addEventListener('click', seen);
+      box.appendChild(p); box.appendChild(go); box.appendChild(x);
+      setTimeout(function () { D.body.appendChild(box); }, 2500);
+    })();
+  }
+
   /* ---------------------------------------------------------------- toast */
   var toastT;
   function toast(msg) {
@@ -52,7 +77,7 @@
     clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('show'); }, 1800);
   }
   function copy(text, ok) {
-    function done() { toast(ok || (PT ? 'Copiado!' : 'Copied!')); }
+    function done() { toast(ok || COPIED); }
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, function () {});
     else { var ta = D.createElement('textarea'); ta.value = text; D.body.appendChild(ta); ta.select(); try { D.execCommand('copy'); done(); } catch (e) {} ta.remove(); }
   }
@@ -146,7 +171,7 @@
     var k = (e.key || '').toLowerCase();
     if (k === 't') setPref('theme', dark() ? 'light' : 'dark');
     else if (k === 'a') togglePanel();
-    else if (k === 'l') { var l = $('.lang'); if (l) location.href = l.href; }
+    else if (k === 'l' && lm) { store('lang-pick', '1'); location.href = nextLang().href; }
   });
 
   /* ---------------------------------------------------------------- ambient constellation */
@@ -530,9 +555,9 @@
   /* ---------------------------------------------------------------- copy e-mail */
   var cm = $('#copyMail'); if (cm) cm.addEventListener('click', function () { copy(cm.getAttribute('data-mail'), cm.getAttribute('data-ok')); });
 
-  /* ---------------------------------------------------------------- PWA install: top card, EN / PT
+  /* ---------------------------------------------------------------- PWA install: top card, one button per language
      The installed app opens in the language chosen on the card (site.webmanifest = EN,
-     site-pt.webmanifest = PT). Snoozed for 14 days after "Not now". */
+     site-<code>.webmanifest = the others). Snoozed for 14 days after "Not now". */
   (function pwa() {
     var card = $('#pwa'), ib = $('#installBtn'); if (!card) return;
     var T = json(card, 'data-pwa'), page = card.getAttribute('data-page-lang'), cur = page, deferred = null;
@@ -540,10 +565,11 @@
     var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (/macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
     var SNOOZE = 14 * 864e5, wanted = /[?&]install=1\b/.test(location.search);
     if (standalone || store('pwa-installed') === '1') return;
+    function plBtn() { return $('[data-pl="' + cur + '"]', card); }
     function snoozed() { var t = +store('pwa-snooze') || 0; return Date.now() - t < SNOOZE; }
     function fill() {
       var t = T[cur]; if (!t) return;
-      card.setAttribute('lang', cur === 'pt' ? 'pt-BR' : 'en');
+      card.setAttribute('lang', plBtn().getAttribute('data-hl'));
       $('#pwaT').textContent = t.title; $('#pwaP').textContent = t.text;
       $$('.pwa-perks li', card).forEach(function (li, i) { li.textContent = t.perks[i] || ''; });
       $('.pwa-q', card).textContent = t.question;
@@ -574,7 +600,7 @@
     D.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !card.hidden) hide(true); });
     $('#pwaYes').addEventListener('click', function () {
       if (ios) { hide(true); return; }
-      if (cur !== page) { location.href = (cur === 'pt' ? '/index-pt.html' : '/') + '?install=1'; return; }
+      if (cur !== page) { location.href = plBtn().getAttribute('data-url') + '?install=1'; return; }
       if (!deferred) { hide(false); return; }
       deferred.prompt();
       deferred.userChoice.then(function (ch) { hide(ch && ch.outcome !== 'accepted'); }).catch(function () { hide(false); });

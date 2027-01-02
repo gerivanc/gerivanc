@@ -6,9 +6,9 @@
    - Anything from another origin (GitHub API, statistics images) is never touched or stored.
    Kill switch: bump VERSION below — the old caches are deleted on activation. */
 'use strict';
-var VERSION = 'gm-2027-1';
+var VERSION = 'gm-2027-2';
 var PAGES = VERSION + '-pages', ASSETS = VERSION + '-assets';
-var SHELL = ['/', '/index-pt.html', '/privacy.html', '/terms.html', '/code-of-conduct.html', '/404.html'];
+var SHELL = ['/', '/index-de.html', '/index-fr.html', '/index-pt.html', '/privacy.html', '/terms.html', '/code-of-conduct.html', '/404.html'];
 var MAX_ASSETS = 120;
 
 self.addEventListener('install', function (e) {
@@ -45,7 +45,7 @@ self.addEventListener('fetch', function (e) {
     }).catch(function () {
       return caches.open(PAGES).then(function (c) {
         return c.match(url.pathname, { ignoreSearch: true }).then(function (hit) {
-          return hit || c.match(url.pathname.indexOf('-pt') > -1 ? '/index-pt.html' : '/');
+          return hit || c.match((/-(de|fr|pt)\b/.test(url.pathname) ? '/index-' + RegExp.$1 + '.html' : '/'));
         });
       }).then(function (hit) { return hit || Response.error(); });
     }));

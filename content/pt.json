@@ -3,8 +3,6 @@
     "html_lang": "pt-BR",
     "og_locale": "pt_BR",
     "file": "index-pt.html",
-    "alt_file": "index.html",
-    "alt_lang": "en",
     "title": "Gerivan Costa — Construindo ferramentas seguras com código aberto",
     "description": "Gerivan Costa — desenvolvedor apaixonado por segurança, ciência e criatividade. Geradores de senhas open source, defesa de domínio e e-mail, visualizadores de IA e mais.",
     "skip": "Pular para o conteúdo",
@@ -31,9 +29,6 @@
       ]
     ],
     "lang_label": "Idioma",
-    "lang_here": "PT",
-    "lang_other": "EN",
-    "lang_other_full": "English",
     "a11y_btn": "Acessibilidade e opções de exibição",
     "theme_btn": "Alternar tema claro / escuro",
     "install_btn": "Instalar app",
@@ -388,7 +383,6 @@
     "ecosystem_p": "<a href=\"https://gerivan.me/\">gerivan.me</a> · <a href=\"https://github.com/gerivanc\">@gerivanc</a> · <a href=\"https://github.com/structura01\">@structura01</a> · <a href=\"https://structura01.github.io/structura/index.html\">STRUCTURA</a>",
     "lang_h": "Suporte de Idiomas",
     "lang_cur": "Português — você está aqui!",
-    "lang_alt": "English version",
     "legal": [
       [
         "https://gerivan.me/privacy.html?lang=pt",

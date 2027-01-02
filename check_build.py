@@ -22,6 +22,7 @@ import sys
 import tempfile
 
 import sitekit
+from langs import LANGS
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(ROOT, "docs")
@@ -73,7 +74,7 @@ def main():
             fs_path = os.path.join(DOCS, "index.html" if path == "/" else path.lstrip("/"))
             if not os.path.exists(fs_path):
                 problems.append(f"{os.path.relpath(p, DOCS)}: broken local link {target}")
-    for m in ("site.webmanifest", "site-pt.webmanifest"):
+    for m in (l["manifest"] for l in LANGS.values()):
         for icon in json.load(open(os.path.join(DOCS, m), encoding="utf-8")).get("icons", []):
             if not os.path.exists(os.path.join(DOCS, icon["src"].lstrip("/"))):
                 problems.append(f"{m}: icon not found {icon['src']}")

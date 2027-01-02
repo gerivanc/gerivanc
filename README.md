@@ -1,6 +1,6 @@
 # 👋 Welcome to My Digital Universe  
 
-> 🇧🇷 Prefer Portuguese? [Versão em Português](https://github.com/gerivanc/gerivanc/blob/main/README.pt.md)  
+> 🌐 🇩🇪 [Deutsch](https://github.com/gerivanc/gerivanc/blob/main/README.de.md) · 🇺🇸 **English** · 🇫🇷 [Français](https://github.com/gerivanc/gerivanc/blob/main/README.fr.md) · 🇧🇷 [Português](https://github.com/gerivanc/gerivanc/blob/main/README.pt.md)  
 
 I'm **Gerivan Costa** — developer passionate about **security, science, and creativity**.  
 Here you'll find projects that blend innovation with purpose, always focused on **continuous learning** and **open-source contributions**.  
@@ -460,8 +460,10 @@ Licensed under the [MIT License](https://github.com/gerivanc/gerivanc/blob/main/
 ---
 
 ## 🌐 Language Support  
+- 🇩🇪 [Deutsch](https://gerivan.me/index-de.html)  
 - 🇺🇸 English  
-- 🇧🇷 [Portuguese](http://gerivan.me/index-pt.html)  
+- 🇫🇷 [Français](https://gerivan.me/index-fr.html)  
+- 🇧🇷 [Português](https://gerivan.me/index-pt.html)  
 
 ---
 

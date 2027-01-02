@@ -16,6 +16,7 @@ sys.path.insert(0, ROOT)
 import build_site  # noqa: E402
 import legal_content as L  # noqa: E402
 import sitekit  # noqa: E402
+from langs import LANGS  # noqa: E402
 
 
 def load(name):
@@ -24,23 +25,44 @@ def load(name):
 
 
 class ContentParity(unittest.TestCase):
-    """EN and PT must describe the same site."""
+    """Every language must describe the same site as EN."""
 
     @classmethod
     def setUpClass(cls):
-        cls.en, cls.pt = load("en.json"), load("pt.json")
+        cls.en = load("en.json")
+        cls.others = {c: load(c + ".json") for c in LANGS if c != "en"}
+
+    def shape(self, x, path=""):
+        """Structure without the texts: keys, list lengths, ids and links."""
+        if isinstance(x, dict):
+            return {k: (v if k in ("id", "ids", "key", "pid", "refs", "src", "cats", "commands") and path else self.shape(v, path + "/" + k))
+                    for k, v in x.items() if k != "lab"}   # "lab" is an optional section of some languages
+        return [self.shape(v, path) for v in x] if isinstance(x, list) else type(x).__name__
 
     def test_same_ui_keys(self):
-        self.assertEqual(set(self.en["ui"]) ^ set(self.pt["ui"]), set())
+        for c, d in self.others.items():
+            self.assertEqual(set(self.en["ui"]) ^ set(d["ui"]), set(), c)
 
     def test_same_projects_in_same_order(self):
-        self.assertEqual([p["id"] for p in self.en["projects"]], [p["id"] for p in self.pt["projects"]])
+        for c, d in self.others.items():
+            self.assertEqual([p["id"] for p in self.en["projects"]], [p["id"] for p in d["projects"]], c)
 
     def test_same_orbits_spec_refs(self):
-        for key in ("orbits", "spec", "compare", "refs", "timeline"):
-            self.assertEqual(len(self.en[key]), len(self.pt[key]), key)
-        self.assertEqual([o["ids"] for o in self.en["orbits"]], [o["ids"] for o in self.pt["orbits"]])
-        self.assertEqual([r["id"] for r in self.en["refs"]], [r["id"] for r in self.pt["refs"]])
+        for c, d in self.others.items():
+            for key in ("orbits", "spec", "compare", "refs", "timeline"):
+                self.assertEqual(len(self.en[key]), len(d[key]), (c, key))
+            self.assertEqual([o["ids"] for o in self.en["orbits"]], [o["ids"] for o in d["orbits"]], c)
+            self.assertEqual([r["id"] for r in self.en["refs"]], [r["id"] for r in d["refs"]], c)
+
+    def test_de_fr_same_structure_as_en(self):
+        for c in ("de", "fr"):
+            self.assertEqual(self.shape(self.en), self.shape(self.others[c]), c)
+
+    def test_language_registry(self):
+        self.assertEqual(list(LANGS), sorted(LANGS), "languages in alphabetical order")
+        for c, l in LANGS.items():
+            ui = load(c + ".json")["ui"]
+            self.assertEqual((ui["html_lang"], ui["file"]), (l["tag"], l["file"]))
 
     def test_xmas_overlay_parity(self):
         xe, xp = load("xmas-en.json"), load("xmas-pt.json")
@@ -52,12 +74,14 @@ class ContentParity(unittest.TestCase):
 
     def test_pwa_texts_parity(self):
         p = load("pwa.json")
-        self.assertEqual(set(p["en"]), set(p["pt"]))
+        self.assertEqual(set(p), set(LANGS))
+        for c in LANGS:
+            self.assertEqual(set(p["en"]), set(p[c]), c)
 
 
 class ContentIntegrity(unittest.TestCase):
     def test_references_resolve(self):
-        for d in (load("en.json"), load("pt.json")):
+        for d in (load(c + ".json") for c in LANGS):
             pids = {p["id"] for p in d["projects"]}
             in_orbits = [pid for o in d["orbits"] for pid in o["ids"]]
             self.assertEqual(sorted(in_orbits), sorted(pids), "every project in exactly one orbit")
@@ -72,7 +96,7 @@ class ContentIntegrity(unittest.TestCase):
                 self.assertIn(pid, d["ui"]["blurbs"])
 
     def test_external_links_are_https(self):
-        for d in (load("en.json"), load("pt.json")):
+        for d in (load(c + ".json") for c in LANGS):
             for p in d["projects"]:
                 for b in p["btns"] + p["badges"]:
                     self.assertTrue(b["href"].startswith(("https://", "/", "#", "mailto:")), b["href"])
